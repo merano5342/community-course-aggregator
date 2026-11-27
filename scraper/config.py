@@ -8,12 +8,18 @@ FROG_SCHOOLS: dict[str, str] = {
     "beitou":     "https://bt.btcc.org.tw",
     "wanhua":     "https://whcc.twcu.org.tw",
     "xinyi":      "https://xy.twcu.org.tw",
-    "zhongzheng": "https://zzcc.twcc.org.tw",
     "zhongshan":  "https://zscc.twcu.org.tw",
 }
 
-# Which schools to scrape this run (comma-separated env var, defaults to all frog schools)
-_school_env = os.getenv("SCHOOL_LIST", ",".join(FROG_SCHOOLS.keys()))
+# Group 2: 中正社大 moved to its own CMS (JSON search API) in 2026
+ZZCC_SCHOOLS: dict[str, str] = {
+    "zhongzheng": "https://zzcc.twcc.org.tw",
+}
+
+ALL_SCHOOLS: dict[str, str] = {**FROG_SCHOOLS, **ZZCC_SCHOOLS}
+
+# Which schools to scrape this run (comma-separated env var, defaults to all schools)
+_school_env = os.getenv("SCHOOL_LIST", ",".join(ALL_SCHOOLS.keys()))
 SCHOOL_LIST: list[str] = [s.strip() for s in _school_env.split(",") if s.strip()]
 
 DATA_DIR = "public/data/courses"

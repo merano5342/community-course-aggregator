@@ -17,7 +17,6 @@ interface FilterSidebarProps {
   onChange: (f: FilterState) => void;
   availableSchools: string[];
   availableCategories: string[];
-  availableSemesters: string[];
   embedded?: boolean;
 }
 
@@ -89,17 +88,15 @@ function toggle<T>(arr: T[], val: T): T[] {
 const ALL_STATUSES: CourseStatus[] = ['open', 'full', 'cancelled', 'delayed'];
 const ALL_TIME_SLOTS: TimeSlot[] = ['morning', 'afternoon', 'evening'];
 
-export function FilterSidebar({ filters, onChange, availableSchools, availableCategories, availableSemesters, embedded }: FilterSidebarProps) {
+export function FilterSidebar({ filters, onChange, availableSchools, availableCategories, embedded }: FilterSidebarProps) {
   const f = filters;
   const set = (partial: Partial<FilterState>) => onChange({ ...f, ...partial });
 
   const timeSlotsChanged = JSON.stringify([...f.timeSlots].sort()) !== JSON.stringify([...DEFAULT_FILTERS.timeSlots].sort());
   const activeCount = [
-    f.semesters.length, f.schools.length, f.days.length, timeSlotsChanged ? 1 : 0, f.categories.length,
-    f.statuses.length, f.onlyNew ? 1 : 0, !f.excludeSpring ? 1 : 0,
+    f.schools.length, f.days.length, timeSlotsChanged ? 1 : 0, f.categories.length,
+    f.statuses.length, f.onlyNew ? 1 : 0, !f.hideEnded ? 1 : 0,
   ].reduce((a, b) => a + b, 0);
-
-  const displayedSemesters = availableSemesters.filter((s) => !f.excludeSpring || !s.includes('春'));
 
   return (
     <div style={{
@@ -121,7 +118,7 @@ export function FilterSidebar({ filters, onChange, availableSchools, availableCa
         </span>
         {activeCount > 0 && (
           <button
-            onClick={() => onChange(DEFAULT_FILTERS)}
+            onClick={() => onChange({ ...DEFAULT_FILTERS, semesters: f.semesters, search: f.search })}
             style={{
               background: 'none', border: 'none', cursor: 'pointer',
               fontSize: 'var(--text-xs)', color: 'var(--color-text-muted)',
@@ -152,35 +149,6 @@ export function FilterSidebar({ filters, onChange, availableSchools, availableCa
           <option value="school">學校</option>
         </select>
       </div>
-
-      {/* 學期 */}
-      {availableSemesters.length > 0 && (
-        <div>
-          <SectionTitle>學期</SectionTitle>
-          <div style={{ display: 'flex', gap: 4, flexWrap: 'wrap' }}>
-            {displayedSemesters.map((sem) => {
-              const isActive = f.semesters.includes(sem);
-              const bg = sem.includes('暑') ? '#fde8c4' : sem.includes('春') ? '#d4e8cc' : '#f0d8c8';
-              const color = sem.includes('暑') ? '#9a6020' : sem.includes('春') ? '#407840' : '#8a4830';
-              return (
-                <button
-                  key={sem}
-                  onClick={() => set({ semesters: toggle(f.semesters, sem) })}
-                  style={{
-                    padding: '5px 12px', border: 'none', borderRadius: 'var(--radius-pill)',
-                    cursor: 'pointer', fontSize: 'var(--text-sm)', fontWeight: 'var(--weight-medium)',
-                    transition: 'background var(--dur-fast)',
-                    background: isActive ? bg : 'var(--color-surface-card)',
-                    color: isActive ? color : 'var(--color-text-secondary)',
-                  }}
-                >
-                  {sem}
-                </button>
-              );
-            })}
-          </div>
-        </div>
-      )}
 
       {/* 學校 */}
       {availableSchools.length > 0 && (
@@ -282,17 +250,8 @@ export function FilterSidebar({ filters, onChange, availableSchools, availableCa
           <CheckItem checked={f.onlyNew} onClick={() => set({ onlyNew: !f.onlyNew })}>
             僅顯示新課程
           </CheckItem>
-          <CheckItem
-            checked={!f.excludeSpring}
-            onClick={() => {
-              const next = !f.excludeSpring;
-              set({
-                excludeSpring: !next,
-                semesters: !next ? f.semesters.filter((s) => !s.includes('春')) : f.semesters,
-              });
-            }}
-          >
-            顯示春季班
+          <CheckItem checked={f.hideEnded} onClick={() => set({ hideEnded: !f.hideEnded })}>
+            隱藏已結束的課程
           </CheckItem>
         </div>
       </div>

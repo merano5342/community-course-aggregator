@@ -4,6 +4,7 @@ import { useAnnouncementFilterStore } from '@/stores/useAnnouncementFilterStore'
 import { useCourses } from '@/hooks/useCourses';
 import { getSchoolInfo, getUniqueSchools } from '@/lib/courseUtils';
 import type { Announcement } from '@/types/announcement';
+import { PageContainer } from '@/components/layout/PageContainer';
 
 const TYPE_CONFIG: Record<string, { label: string; color: string; bg: string }> = {
   registration: { label: '報名資訊', color: 'var(--color-accent)', bg: 'var(--color-accent-subtle)' },
@@ -158,7 +159,7 @@ export function HomePage() {
   });
 
   return (
-    <div style={{ display: 'flex', flexDirection: 'column', gap: 'var(--space-6)', maxWidth: 760 }}>
+    <PageContainer width="narrow" gap="lg">
       <SemesterBanner />
 
       {/* Quick actions */}
@@ -254,6 +255,6 @@ export function HomePage() {
           </div>
         )}
       </div>
-    </div>
+    </PageContainer>
   );
 }

@@ -1,9 +1,10 @@
 import { useCourses } from '@/hooks/useCourses';
 import { getUniqueSchools, getSchoolInfo } from '@/lib/courseUtils';
+import { PageContainer } from '@/components/layout/PageContainer';
 
 const TECH_STACK = [
   'React 19 + Vite', 'React Router v7', 'TypeScript', 'Tailwind v4 + shadcn/ui',
-  'Zustand', 'TanStack Query', 'Node.js + cheerio（爬蟲）', 'GitHub Actions',
+  'Zustand', 'TanStack Query', 'Python + BeautifulSoup（爬蟲）', 'GitHub Actions',
 ];
 
 function Section({ title, children }: { title: string; children: React.ReactNode }) {
@@ -33,7 +34,7 @@ export function AboutPage() {
   }));
 
   return (
-    <div style={{ maxWidth: 640, display: 'flex', flexDirection: 'column', gap: 'var(--space-7)' }}>
+    <PageContainer width="narrow" gap="xl">
       {/* Hero */}
       <div>
         <h1 style={{ margin: '0 0 var(--space-2)', fontSize: 'var(--text-2xl)', fontWeight: 'var(--weight-bold)' }}>
@@ -55,7 +56,7 @@ export function AboutPage() {
 
       <Section title="平台介紹">
         <p style={{ margin: '0 0 var(--space-3)' }}>
-          台北市各社區大學均採用同一套 frog.tw 課務系統，但各校只有單校查詢介面。使用者若想橫向比較多校課程，必須分開瀏覽多個網站，且現有 UI 在行動裝置上體驗不佳。
+          台北市多所社區大學的課務系統（多數為 frog.tw 平台，中正社大為自建新系統）都只有單校查詢介面。使用者若想橫向比較多校課程，必須分開瀏覽多個網站，且現有 UI 在行動裝置上體驗不佳。
         </p>
         <p style={{ margin: 0 }}>
           鄰學整合多所社大課程資料，讓您一站式搜尋、比較最多 3 門課程並排、收藏候選清單、以週曆視圖確認時段不衝堂，最後點擊報名連結前往原校系統完成報名。
@@ -64,7 +65,7 @@ export function AboutPage() {
 
       <Section title="資料來源">
         <ul style={{ margin: 0, padding: '0 0 0 var(--space-4)', display: 'flex', flexDirection: 'column', gap: 'var(--space-2)' }}>
-          <li>資料來源：各台北市社大課務系統（frog.tw 平台）</li>
+          <li>資料來源：各台北市社大課務系統（frog.tw 平台與中正社大課務系統）</li>
           <li>抓取內容：課程名稱、老師、時間、費用、地點、開課狀態等公開欄位</li>
           <li>不含課程介紹全文、老師照片或任何個人資料</li>
           <li>每門課均附原始報名連結，點擊後導向原校官方系統</li>
@@ -117,7 +118,7 @@ export function AboutPage() {
 
       <Section title="免責聲明">
         <p style={{ margin: '0 0 var(--space-2)', color: 'var(--color-text-secondary)' }}>
-          本平台為社群自主建置之非官方資訊整合工具，與各社大及 frog.tw 無任何官方合作關係。
+          本平台為社群自主建置之非官方資訊整合工具，與各社大及其課務系統廠商無任何官方合作關係。
         </p>
         <p style={{ margin: '0 0 var(--space-2)', color: 'var(--color-text-secondary)' }}>
           課程資訊（尤其名額狀態）可能與原校系統有落差，報名前請以<strong>原校官方課務系統</strong>為準。
@@ -161,6 +162,6 @@ export function AboutPage() {
           </a>
         </div>
       </Section>
-    </div>
+    </PageContainer>
   );
 }

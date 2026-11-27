@@ -14,8 +14,35 @@ const FROG_BASE: Record<string, string> = {
   zhongshan:  'https://zscc.twcu.org.tw',
 };
 
-// eslint-disable-next-line @typescript-eslint/no-explicit-any
-function normalizeScrapedCourse(raw: any, school: string): Course {
+/** Shape of one record in public/data/courses/{list,detail}/*.json (camelCase, from scraper/models.py). */
+interface RawCourse {
+  id?: string;
+  uHash?: string;
+  name?: string;
+  teacher?: string;
+  category?: string;
+  semester?: string;
+  area?: string;
+  startDate?: string;
+  dayOfWeek?: number;
+  timeSlot?: string;
+  isMixed?: boolean;
+  status?: string;
+  imageUrl?: string;
+  detailUrl?: string;
+  fee?: number;
+  weeks?: number;
+  quota?: number;
+  enrolled?: number;
+  location?: string;
+  description?: string;
+  outline?: Array<{ week: string; topic: string; content?: string }>;
+  targetAudience?: string;
+  teacherBio?: string;
+  notes?: string;
+}
+
+function normalizeScrapedCourse(raw: RawCourse, school: string): Course {
   const base = FROG_BASE[school] ?? '';
   const uHash: string = raw.uHash ?? '';
 
@@ -30,8 +57,7 @@ function normalizeScrapedCourse(raw: any, school: string): Course {
   }
 
   // outline: scraper returns {week, topic, content}[] → flatten to string[]
-  const rawOutline = raw.outline as Array<{ week: string; topic: string; content?: string }> | undefined;
-  const outline: string[] | undefined = rawOutline?.map((t) =>
+  const outline: string[] | undefined = raw.outline?.map((t) =>
     t.content ? `${t.week}｜${t.topic}｜${t.content}` : `${t.week}｜${t.topic}`,
   );
 
@@ -42,7 +68,7 @@ function normalizeScrapedCourse(raw: any, school: string): Course {
     id: raw.id ?? `${school}_${uHash}`,
     school,
     name: raw.name ?? '',
-    teacher: raw.teacher ? [raw.teacher as string] : [],
+    teacher: raw.teacher ? raw.teacher.split('、').filter(Boolean) : [],
     category: raw.category ?? '其他',
     dayOfWeek,
     timeSlot,
@@ -53,7 +79,7 @@ function normalizeScrapedCourse(raw: any, school: string): Course {
     weeks: raw.weeks ?? undefined,
     isNew: false,
     isMixed: raw.isMixed ?? false,
-    detailUrl: uHash ? `${base}/course/m_course_detail.php?u=${uHash}` : base,
+    detailUrl: raw.detailUrl ?? (uHash ? `${base}/course/m_course_detail.php?u=${uHash}` : base),
     imageUrl,
     quota: raw.quota ?? undefined,
     enrolled: raw.enrolled ?? undefined,
@@ -71,7 +97,7 @@ async function fetchSchoolCourses(school: string): Promise<Course[]> {
   const res = await fetch(url);
   if (!res.ok) throw new Error(`${school}: HTTP ${res.status}`);
   const raw = await res.json();
-  return (raw as unknown[]).map((c) => normalizeScrapedCourse(c, school));
+  return (raw as RawCourse[]).map((c) => normalizeScrapedCourse(c, school));
 }
 
 async function fetchAllCourses(schools: string[]): Promise<Course[]> {
@@ -112,7 +138,7 @@ async function fetchFullSchoolCourses(school: string): Promise<Course[]> {
   const res = await fetch(url);
   if (!res.ok) throw new Error(`${school}: HTTP ${res.status}`);
   const raw = await res.json();
-  return (raw as unknown[]).map((c) => normalizeScrapedCourse(c, school));
+  return (raw as RawCourse[]).map((c) => normalizeScrapedCourse(c, school));
 }
 
 export function useCourseDetail(school: string, id: string): {

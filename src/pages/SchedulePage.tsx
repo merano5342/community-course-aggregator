@@ -5,6 +5,7 @@ import { useFavoritesStore } from '@/stores/useFavoritesStore';
 import { useCompareStore } from '@/stores/useCompareStore';
 import { useCourses } from '@/hooks/useCourses';
 import { CourseDetailModal } from '@/components/courses/CourseDetailModal';
+import { PageContainer } from '@/components/layout/PageContainer';
 import { getSchoolInfo, DAY_LABELS, TIME_SLOT_LABELS, detectConflicts } from '@/lib/courseUtils';
 
 const TIME_SLOTS: TimeSlot[] = ['morning', 'afternoon', 'evening'];
@@ -56,7 +57,7 @@ export function SchedulePage() {
   const usedSchools = [...new Set(favCourses.map((c) => c.school))];
 
   return (
-    <div style={{ display: 'flex', flexDirection: 'column', gap: 'var(--space-4)' }}>
+    <PageContainer>
       {/* Header */}
       <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between' }}>
         <div>
@@ -95,17 +96,18 @@ export function SchedulePage() {
         </div>
       )}
 
-      {/* Weekly grid */}
-      <div style={{
-        background: 'var(--color-white)', borderRadius: 'var(--radius-xl)',
-        overflow: 'hidden', border: 'var(--border-subtle)',
-      }}>
+      {/* Weekly grid — scrolls sideways on narrow screens; the 時段 column stays pinned */}
+      <div className="overflow-x-auto rounded-(--radius-xl) border border-(--color-surface-border) bg-(--color-white)">
+        <div className="min-w-[640px]">
         {/* Day headers */}
         <div style={{
-          display: 'grid', gridTemplateColumns: '72px repeat(7, 1fr)',
+          display: 'grid', gridTemplateColumns: '64px repeat(7, minmax(0, 1fr))',
           background: 'var(--color-dark)', color: 'var(--color-text-on-dark)',
         }}>
-          <div style={{ padding: 'var(--space-3)', fontSize: 'var(--text-xs)', color: 'rgba(255,255,255,0.4)' }}>
+          <div
+            className="sticky left-0 z-1 bg-(--color-dark)"
+            style={{ padding: 'var(--space-3)', fontSize: 'var(--text-xs)', color: 'rgba(255,255,255,0.4)' }}
+          >
             時段
           </div>
           {DAYS.map((d) => (
@@ -124,13 +126,13 @@ export function SchedulePage() {
           <div
             key={slot}
             style={{
-              display: 'grid', gridTemplateColumns: '72px repeat(7, 1fr)',
+              display: 'grid', gridTemplateColumns: '64px repeat(7, minmax(0, 1fr))',
               borderTop: si > 0 ? 'var(--border-subtle)' : 'none',
               minHeight: 80,
             }}
           >
             {/* Time label */}
-            <div style={{
+            <div className="sticky left-0 z-1" style={{
               padding: 'var(--space-3)', display: 'flex', flexDirection: 'column',
               alignItems: 'center', justifyContent: 'center',
               background: 'var(--color-surface-card)',
@@ -192,6 +194,7 @@ export function SchedulePage() {
             })}
           </div>
         ))}
+        </div>
       </div>
 
       {/* Legend */}
@@ -224,6 +227,6 @@ export function SchedulePage() {
           onToggleCompare={(id) => compare.toggle(id)}
         />
       )}
-    </div>
+    </PageContainer>
   );
 }

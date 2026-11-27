@@ -2,14 +2,8 @@ import type { Course, TimeSlot } from '@/types/course';
 import { Badge } from '@/components/core/Badge';
 import {
   getSchoolInfo, STATUS_INFO, formatFee, formatOriginalFee,
-  formatDaySlot, DISCOUNT_MAP, TIME_SLOT_ICON,
+  formatDaySlot, DISCOUNT_MAP, TIME_SLOT_ICON, getSemesterColors,
 } from '@/lib/courseUtils';
-
-function getSemesterStyle(semester: string): { bg: string; color: string } {
-  if (semester.includes('暑')) return { bg: '#fde8c4', color: '#9a6020' };
-  if (semester.includes('春')) return { bg: '#d4e8cc', color: '#407840' };
-  return { bg: '#f0d8c8', color: '#8a4830' };
-}
 
 function TimeSlotIcon({ slot, size = 13 }: { slot: TimeSlot; size?: number }) {
   const icon = TIME_SLOT_ICON[slot];
@@ -88,7 +82,7 @@ export function CourseCard({
             <Badge variant={status.variant} dot>{status.label}</Badge>
             {course.isNew && <Badge variant="accent">NEW</Badge>}
             {course.semester && (() => {
-              const s = getSemesterStyle(course.semester);
+              const s = getSemesterColors(course.semester);
               return (
                 <span style={{
                   display: 'inline-flex', alignItems: 'center',
@@ -223,7 +217,7 @@ export function CourseCard({
         {course.isNew && <Badge variant="accent">NEW</Badge>}
 
         {course.semester && (() => {
-          const s = getSemesterStyle(course.semester);
+          const s = getSemesterColors(course.semester);
           return (
             <span style={{
               display: 'inline-flex', alignItems: 'center',

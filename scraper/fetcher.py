@@ -23,6 +23,21 @@ async def fetch(session: aiohttp.ClientSession, url: str, *, delay: float = 0.0)
     return ""  # unreachable
 
 
+async def post_json(session: aiohttp.ClientSession, url: str, data: dict[str, str]) -> dict:
+    """POST form data and decode a JSON response, with the same retry policy as fetch()."""
+    async with _semaphore:
+        for attempt in range(3):
+            try:
+                async with session.post(url, data=data, headers=HEADERS, timeout=aiohttp.ClientTimeout(total=30)) as resp:
+                    resp.raise_for_status()
+                    return await resp.json(content_type=None)
+            except (aiohttp.ClientError, asyncio.TimeoutError, ValueError) as exc:
+                if attempt == 2:
+                    raise RuntimeError(f"Failed to POST {url} after 3 attempts: {exc}") from exc
+                await asyncio.sleep(2 ** attempt)
+    return {}  # unreachable
+
+
 def make_session() -> aiohttp.ClientSession:
     connector = aiohttp.TCPConnector(ssl=False, limit=CONCURRENCY)
     return aiohttp.ClientSession(connector=connector)

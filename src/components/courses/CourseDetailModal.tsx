@@ -7,7 +7,7 @@ import { useIsMobile } from '@/hooks/useIsMobile';
 import { useCourseDetail } from '@/hooks/useCourses';
 import {
   getSchoolInfo, STATUS_INFO, DAY_LABELS, TIME_SLOT_LABELS,
-  DISCOUNT_MAP, formatFee, formatOriginalFee,
+  DISCOUNT_MAP, formatFee, formatOriginalFee, formatDate, getSemesterColors,
 } from '@/lib/courseUtils';
 
 interface Props {
@@ -21,12 +21,6 @@ interface Props {
 }
 
 type Tab = 'info' | 'outline';
-
-function getSemesterStyle(semester: string): { bg: string; color: string } {
-  if (semester.includes('暑')) return { bg: '#fde8c4', color: '#9a6020' };
-  if (semester.includes('春')) return { bg: '#d4e8cc', color: '#407840' };
-  return { bg: '#f0d8c8', color: '#8a4830' };
-}
 
 function InfoRow({ icon, children }: { icon: React.ReactNode; children: React.ReactNode }) {
   return (
@@ -60,7 +54,7 @@ export function CourseDetailModal({
   const full: Course = { ...course, ...(detail ?? {}) };
   const school = getSchoolInfo(course.school);
   const status = STATUS_INFO[course.status];
-  const semesterStyle = course.semester ? getSemesterStyle(course.semester) : null;
+  const semesterStyle = course.semester ? getSemesterColors(course.semester) : null;
   const hasDiscount = !!course.discount && !!DISCOUNT_MAP[course.discount];
   const hasRichContent = detailLoading || !!(full.description || full.outline?.length || full.targetAudience || full.teacherBio || full.notes);
   const hasOutline = !!(full.outline && full.outline.length > 0);
@@ -149,7 +143,7 @@ export function CourseDetailModal({
 
       <InfoRow icon={<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>}>
         <span style={{ color: 'var(--color-text-muted)', fontSize: 'var(--text-sm)' }}>開課日期</span><br/>
-        {new Date(course.startDate).toLocaleDateString('zh-TW', { year: 'numeric', month: 'long', day: 'numeric' })}
+        {formatDate(course.startDate, { year: 'numeric', month: 'long', day: 'numeric' })}
         {course.weeks ? `・共 ${course.weeks} 週` : ''}
       </InfoRow>
 

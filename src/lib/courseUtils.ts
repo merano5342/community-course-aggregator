@@ -57,14 +57,14 @@ export function getSchoolInfo(school: string) {
 
 export function formatFee(fee: number, discount?: string | null): string {
   if (fee === 0) return '免費';
-  const base = `NT$ ${fee.toLocaleString()}`;
+  const base = `NT$\u202F${fee.toLocaleString()}`;
   if (!discount || !DISCOUNT_MAP[discount]) return base;
   const discounted = Math.round(fee * DISCOUNT_MAP[discount]);
-  return `NT$ ${discounted.toLocaleString()}`;
+  return `NT$\u202F${discounted.toLocaleString()}`;
 }
 
 export function formatOriginalFee(fee: number): string {
-  return `NT$ ${fee.toLocaleString()}`;
+  return `NT$\u202F${fee.toLocaleString()}`;
 }
 
 export function formatDaySlot(dayOfWeek: number, timeSlot: TimeSlot): string {
@@ -90,16 +90,77 @@ export function getUniqueSchools(courses: Course[]): string[] {
   return [...new Set(courses.map((c) => c.school))];
 }
 
+/**
+ * Formats an ISO date (YYYY-MM-DD) for display. Returns `fallback` when the scraper
+ * had no date (empty string) or the value isn't parseable, instead of "Invalid Date".
+ */
+export function formatDate(
+  dateStr: string | undefined,
+  options: Intl.DateTimeFormatOptions = { year: 'numeric', month: 'numeric', day: 'numeric' },
+  fallback = '未定',
+): string {
+  if (!dateStr) return fallback;
+  const d = new Date(dateStr);
+  return Number.isNaN(d.getTime()) ? fallback : d.toLocaleDateString('zh-TW', options);
+}
+
+/** Terms within one academic year (民國年), in calendar order. */
+const TERM_ORDER = ['春', '暑', '秋', '冬'] as const;
+type Term = (typeof TERM_ORDER)[number];
+
+export const SEMESTER_COLORS: Record<Term | 'other', { color: string; bg: string }> = {
+  春: { color: '#407840', bg: '#d4e8cc' },
+  暑: { color: '#9a6020', bg: '#fde8c4' },
+  秋: { color: '#8a4830', bg: '#f0d8c8' },
+  冬: { color: '#4a6a8a', bg: '#d4e0ec' },
+  other: { color: '#6e6c69', bg: '#e6e4e1' },
+};
+
+/** "115-秋季班" → { year: 115, term: '秋' } */
+export function parseSemester(label: string): { year: number; term: Term | null } {
+  const year = Number(label.match(/^(\d+)/)?.[1] ?? 0);
+  const term = TERM_ORDER.find((t) => label.includes(t)) ?? null;
+  return { year, term };
+}
+
+export function getSemesterColors(label: string) {
+  return SEMESTER_COLORS[parseSemester(label).term ?? 'other'];
+}
+
+function semesterSortKey(label: string): number {
+  const { year, term } = parseSemester(label);
+  return year * 10 + (term ? TERM_ORDER.indexOf(term) : 9);
+}
+
+/** Unique semesters, newest first (e.g. 116-春季班, 115-冬季班, 115-秋季班, 115-暑期班). */
 export function getUniqueSemesters(courses: Course[]): string[] {
-  const seen = new Set<string>();
-  const result: string[] = [];
-  for (const c of courses) {
-    if (c.semester && !seen.has(c.semester)) {
-      seen.add(c.semester);
-      result.push(c.semester);
-    }
+  const set = new Set<string>();
+  for (const c of courses) if (c.semester) set.add(c.semester);
+  return [...set].sort((a, b) => semesterSortKey(b) - semesterSortKey(a));
+}
+
+/** Latest month (YYYY-MM) a term can still be running, for courses with no start date. */
+const TERM_LAST_MONTH: Record<Term, (year: number) => string> = {
+  春: (y) => `${y}-07`,
+  暑: (y) => `${y}-09`,
+  秋: (y) => `${y + 1}-02`,
+  冬: (y) => `${y + 1}-04`,
+};
+
+/**
+ * True when the course has certainly finished: start date + weeks is before `today` (YYYY-MM-DD).
+ * Without a start date, falls back to the semester label (民國年 + term); otherwise not ended.
+ */
+export function isCourseEnded(course: Course, today: string): boolean {
+  const start = new Date(course.startDate);
+  if (!course.startDate || Number.isNaN(start.getTime())) {
+    const { year, term } = parseSemester(course.semester ?? '');
+    if (!year || !term) return false;
+    return TERM_LAST_MONTH[term](year + 1911) < today.slice(0, 7);
   }
-  return result;
+  const end = new Date(start);
+  end.setDate(end.getDate() + (course.weeks ?? 18) * 7);
+  return end.toISOString().slice(0, 10) < today;
 }
 
 /** Returns a merged school order: stored keys first (filtered to known schools), then any new schools appended. */

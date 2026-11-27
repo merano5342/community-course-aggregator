@@ -31,6 +31,8 @@ class Course(BaseModel):
     is_mixed: bool = False
     status: str = 'open'                 # 'open' | 'full'
     image_url: str = ''
+    detail_url: Optional[str] = None     # set when the school's detail URL isn't the frog.tw pattern
+    category: Optional[str] = None
 
     # From detail page (after first scrape)
     code: Optional[str] = None           # course code e.g. "1152A1001"

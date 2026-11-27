@@ -11,6 +11,7 @@ import {
   getSchoolInfo, STATUS_INFO, detectConflicts, formatFee, formatDaySlot, DISCOUNT_MAP,
   DAY_LABELS, TIME_SLOT_LABELS, SCHOOL_INFO, normalizeSchoolOrder,
 } from '@/lib/courseUtils';
+import { PageContainer } from '@/components/layout/PageContainer';
 
 export function FavoritesPage() {
   const favorites = useFavoritesStore();
@@ -21,13 +22,13 @@ export function FavoritesPage() {
   const [showSchoolOrder, setShowSchoolOrder] = useState(false);
 
   // Remove stale favorite IDs (e.g. from mock data) once real course data is available.
+  const { ids: favoriteIds, remove: removeFavorite } = favorites;
   useEffect(() => {
     if (!isRealData) return;
-    favorites.ids
+    favoriteIds
       .filter((id) => !allCourses.some((c) => c.id === id))
-      .forEach((id) => favorites.remove(id));
-  // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [isRealData]);
+      .forEach(removeFavorite);
+  }, [isRealData, allCourses, favoriteIds, removeFavorite]);
 
   const normalizedOrder = useMemo(() => normalizeSchoolOrder(schoolOrder), [schoolOrder]);
 
@@ -65,7 +66,7 @@ export function FavoritesPage() {
   }
 
   return (
-    <div style={{ display: 'flex', flexDirection: 'column', gap: 'var(--space-4)', maxWidth: 720 }}>
+    <PageContainer>
       {/* Header */}
       <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between' }}>
         <div>
@@ -380,6 +381,6 @@ export function FavoritesPage() {
           onToggleCompare={(id) => compare.toggle(id)}
         />
       )}
-    </div>
+    </PageContainer>
   );
 }

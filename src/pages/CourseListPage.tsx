@@ -6,12 +6,14 @@ import { useCompareStore } from '@/stores/useCompareStore';
 import { useFilterStore } from '@/stores/useFilterStore';
 import { useSchoolOrderStore } from '@/stores/useSchoolOrderStore';
 import { useIsMobile } from '@/hooks/useIsMobile';
+import { useToday } from '@/hooks/useToday';
 import { Input } from '@/components/core/Input';
 import { CourseCard } from '@/components/courses/CourseCard';
 import { CourseDetailModal } from '@/components/courses/CourseDetailModal';
 import { FilterSidebar } from '@/components/courses/FilterSidebar';
+import { SemesterTabs } from '@/components/courses/SemesterTabs';
 import { DEFAULT_FILTERS } from '@/components/courses/filterState';
-import { getUniqueCategories, getUniqueSchools, getUniqueSemesters, normalizeSchoolOrder, applySchoolOrder } from '@/lib/courseUtils';
+import { getUniqueCategories, getUniqueSchools, getUniqueSemesters, normalizeSchoolOrder, applySchoolOrder, isCourseEnded } from '@/lib/courseUtils';
 
 export function CourseListPage() {
   const { courses, isLoading } = useCourses();
@@ -20,6 +22,7 @@ export function CourseListPage() {
   const { filters, setFilters, reset: resetFilters } = useFilterStore();
   const { schoolOrder } = useSchoolOrderStore();
   const isMobile = useIsMobile();
+  const today = useToday();
   const [selectedCourse, setSelectedCourse] = useState<Course | null>(null);
   const [showMobileFilter, setShowMobileFilter] = useState(false);
 
@@ -31,7 +34,8 @@ export function CourseListPage() {
   const availableCategories = useMemo(() => getUniqueCategories(courses), [courses]);
   const availableSemesters = useMemo(() => getUniqueSemesters(courses), [courses]);
 
-  const filtered = useMemo(() => {
+  // Every filter except the semester one, so the semester tabs can show live counts.
+  const filteredExceptSemester = useMemo(() => {
     let result = [...courses];
 
     if (filters.search.trim()) {
@@ -40,14 +44,28 @@ export function CourseListPage() {
         (c) => c.name.toLowerCase().includes(q) || c.teacher.some((t) => t.toLowerCase().includes(q))
       );
     }
-    if (filters.excludeSpring) result = result.filter((c) => !c.semester?.includes('春'));
-    if (filters.semesters.length > 0) result = result.filter((c) => c.semester != null && filters.semesters.includes(c.semester));
+    if (filters.hideEnded && today) result = result.filter((c) => !isCourseEnded(c, today));
     if (filters.schools.length > 0) result = result.filter((c) => filters.schools.includes(c.school));
     if (filters.days.length > 0) result = result.filter((c) => filters.days.includes(c.dayOfWeek));
     if (filters.timeSlots.length > 0) result = result.filter((c) => filters.timeSlots.includes(c.timeSlot));
     if (filters.categories.length > 0) result = result.filter((c) => filters.categories.includes(c.category));
     if (filters.statuses.length > 0) result = result.filter((c) => filters.statuses.includes(c.status));
     if (filters.onlyNew) result = result.filter((c) => c.isNew);
+    return result;
+  }, [courses, filters, today]);
+
+  const semesterCounts = useMemo(() => {
+    const counts: Record<string, number> = {};
+    for (const c of filteredExceptSemester) if (c.semester) counts[c.semester] = (counts[c.semester] ?? 0) + 1;
+    return counts;
+  }, [filteredExceptSemester]);
+  // Hide semesters that have nothing left (e.g. an ended summer term while 隱藏已結束 is on)
+  const visibleSemesters = availableSemesters.filter((s) => (semesterCounts[s] ?? 0) > 0 || filters.semesters.includes(s));
+
+  const filtered = useMemo(() => {
+    const result = filters.semesters.length > 0
+      ? filteredExceptSemester.filter((c) => c.semester != null && filters.semesters.includes(c.semester))
+      : [...filteredExceptSemester];
 
     switch (filters.sortBy) {
       case 'fee-asc': return result.sort((a, b) => a.fee - b.fee);
@@ -57,9 +75,10 @@ export function CourseListPage() {
         const bi = normalizedSchoolOrder.indexOf(b.school);
         return (ai === -1 ? 9999 : ai) - (bi === -1 ? 9999 : bi);
       });
-      default: return result.sort((a, b) => a.startDate.localeCompare(b.startDate));
+      // Courses without a start date go last
+      default: return result.sort((a, b) => (a.startDate || '9999').localeCompare(b.startDate || '9999'));
     }
-  }, [courses, filters, normalizedSchoolOrder]);
+  }, [filteredExceptSemester, filters.semesters, filters.sortBy, normalizedSchoolOrder]);
 
   const handleToggleCompare = (id: string) => {
     return compare.toggle(id);
@@ -74,7 +93,7 @@ export function CourseListPage() {
     filters.categories.length > 0,
     filters.statuses.length > 0,
     filters.onlyNew,
-    !filters.excludeSpring,
+    !filters.hideEnded,
     filters.search.trim() !== '',
   ].filter(Boolean).length;
 
@@ -152,7 +171,17 @@ export function CourseListPage() {
             </button>
           )}
         </div>
-        <div style={{ fontSize: 'var(--text-sm)', color: 'var(--color-text-muted)', paddingTop: 'var(--space-1)' }}>
+        {visibleSemesters.length > 0 && (
+          <div className="pt-3">
+            <SemesterTabs
+              semesters={visibleSemesters}
+              counts={semesterCounts}
+              selected={filters.semesters}
+              onChange={(semesters) => setFilters({ ...filters, semesters })}
+            />
+          </div>
+        )}
+        <div style={{ fontSize: 'var(--text-sm)', color: 'var(--color-text-muted)', paddingTop: 'var(--space-2)' }}>
           {isLoading ? '載入中…' : `共找到 ${filtered.length} 門課程`}
         </div>
       </div>
@@ -163,9 +192,9 @@ export function CourseListPage() {
         {!isMobile && (
           <div style={{
             position: 'sticky',
-            top: 'calc(var(--header-height) + 92px)',
+            top: 'calc(var(--header-height) + 136px)',
             alignSelf: 'flex-start',
-            maxHeight: 'calc(100vh - var(--header-height) - 92px - var(--space-6))',
+            maxHeight: 'calc(100vh - var(--header-height) - 136px - var(--space-6))',
             overflowY: 'auto',
             flexShrink: 0,
           }}>
@@ -174,7 +203,6 @@ export function CourseListPage() {
               onChange={setFilters}
               availableSchools={availableSchools}
               availableCategories={availableCategories}
-              availableSemesters={availableSemesters}
             />
           </div>
         )}
@@ -268,8 +296,7 @@ export function CourseListPage() {
                 onChange={(f) => { setFilters(f); }}
                 availableSchools={availableSchools}
                 availableCategories={availableCategories}
-                availableSemesters={availableSemesters}
-                embedded
+                  embedded
               />
             </div>
             <div style={{ padding: 'var(--space-4)', borderTop: 'var(--border-subtle)' }}>

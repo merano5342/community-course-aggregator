@@ -7,9 +7,10 @@ import { useCourses } from '@/hooks/useCourses';
 import { CourseDetailModal } from '@/components/courses/CourseDetailModal';
 import {
   getSchoolInfo, STATUS_INFO, DAY_LABELS, TIME_SLOT_LABELS,
-  formatFee, formatOriginalFee, DISCOUNT_MAP,
+  formatFee, formatOriginalFee, DISCOUNT_MAP, formatDate,
 } from '@/lib/courseUtils';
 import { Badge } from '@/components/core/Badge';
+import { PageContainer } from '@/components/layout/PageContainer';
 
 const COMPARE_ROWS: { key: keyof Course | '_fee' | '_day'; label: string }[] = [
   { key: 'school', label: '學校' },
@@ -36,7 +37,7 @@ function getCellValue(course: Course, key: string): string {
     }
     case 'dayOfWeek': return `每週${DAY_LABELS[course.dayOfWeek]}`;
     case 'timeSlot': return TIME_SLOT_LABELS[course.timeSlot];
-    case 'startDate': return new Date(course.startDate).toLocaleDateString('zh-TW');
+    case 'startDate': return formatDate(course.startDate);
     case 'weeks': return course.weeks ? `${course.weeks} 週` : '—';
     case 'status': return STATUS_INFO[course.status].label;
     case 'isMixed': return course.isMixed ? '是' : '否';
@@ -86,7 +87,7 @@ export function ComparePage() {
   const colWidth = `${Math.floor(100 / (courses.length + 1))}%`;
 
   return (
-    <div style={{ display: 'flex', flexDirection: 'column', gap: 'var(--space-4)' }}>
+    <PageContainer>
       {/* Header */}
       <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between' }}>
         <div>
@@ -279,6 +280,6 @@ export function ComparePage() {
           onToggleCompare={(id) => compare.toggle(id)}
         />
       )}
-    </div>
+    </PageContainer>
   );
 }
