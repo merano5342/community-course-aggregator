@@ -14,12 +14,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/6a892850e82fa.jpg",
+    "category": "資訊科技",
     "code": "1152C1011",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
-    "quota": 25,
-    "schedule": "每星期一 下午 2點30分~5點0分"
+    "quota": 40,
+    "schedule": "每星期一 下午 2點30分~5點0分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_6738d36bca40bdfe31fe1bfb3acc2355",
@@ -36,12 +40,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/6502af6cf193f.JPG",
+    "category": "日語",
     "code": "1152C2002",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 25,
-    "schedule": "每星期一 下午 2點30分~5點0分"
+    "schedule": "每星期一 下午 2點30分~5點0分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_5cd881050f947a8de5b1e5b2577bc06d",
@@ -58,12 +66,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/69b76c5e300d9.JPG",
+    "category": "工藝生活美學",
     "code": "1152C3009",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 20,
-    "schedule": "每星期一 下午 2點30分~5點0分"
+    "schedule": "每星期一 下午 2點30分~5點0分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_5edb446760b5cc1d0e413c0dd7e4f6f7",
@@ -80,12 +92,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "images_course/xy/thumb/698f4a8535594.jpg",
+    "category": "養生保健",
     "code": "1152C7003",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 22,
-    "schedule": "每星期一 下午 2點0分~4點30分"
+    "schedule": "每星期一 下午 2點0分~4點30分",
+    "location": "校外 第一週校內",
+    "address": "台北市信義區松仁路158巷1號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "xinyi_91a85600f60c0f603134629df5b82c85",
@@ -102,12 +118,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "images_course/xy/thumb/67e3ff2dd8a59.jpg",
+    "category": "知性成長與人文自然",
     "code": "1152B2002",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 25,
-    "schedule": "每星期一 早上 9點0分~12點0分"
+    "schedule": "每星期一 早上 9點0分~12點0分",
+    "location": "校外 第一週校內",
+    "address": "台北市信義區松仁路158巷1號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "xinyi_bb5f4a705747ddcb855a4f8c9faf9a6a",
@@ -124,12 +144,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "images_course/xy/thumb/65e096ad8b987.jpg",
+    "category": "知性成長與人文自然",
     "code": "1152B2003",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 25,
-    "schedule": "每星期一 早上 9點0分~12點0分"
+    "schedule": "每星期一 早上 9點0分~12點0分",
+    "location": "校外 校外教室或集合地點",
+    "address": "若開學前三天未收到簡訊通知，請與辦公室聯絡02-87897316",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "xinyi_b18a89fc14195fb47ec62434a61bf213",
@@ -146,12 +170,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "images_course/xy/thumb/65e0a361a54ad.jpg",
+    "category": "知性成長與人文自然",
     "code": "1152B2023",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期一 早上 9點0分~12點0分"
+    "schedule": "每星期一 早上 9點0分~12點0分",
+    "location": "校外 校外教室或集合地點",
+    "address": "若開學前三天未收到簡訊通知，請與辦公室聯絡02-87897316",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "xinyi_feb08cbcab0a9ef96998d0adc96acc72",
@@ -168,12 +196,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/698f4ba10f9be.jpg",
+    "category": "養生保健",
     "code": "1152C7002",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期一 早上 9點0分~11點40分"
+    "schedule": "每星期一 早上 9點0分~11點40分",
+    "location": "校外 第一週校內",
+    "address": "台北市信義區松仁路158巷1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_f52e1bb364787127baadba226f84f842",
@@ -190,12 +222,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "images_course/xy/thumb/621e08394e794.jpg",
+    "category": "書畫藝術",
     "code": "1152A1001",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 25,
-    "schedule": "每星期一 晚上 7點0分~9點30分"
+    "schedule": "每星期一 晚上 7點0分~9點30分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "xinyi_235ae5afe6cf0854315aff605b72ea82",
@@ -212,12 +248,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/623db8aacf719.jpeg",
+    "category": "工藝生活美學",
     "code": "1152A1009",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 25,
-    "schedule": "每星期一 晚上 7點0分~9點30分"
+    "schedule": "每星期一 晚上 7點0分~9點30分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_1fc258ff8961fca40e4a88a0ac5b3f38",
@@ -234,12 +274,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/617b6a1420d39.jpg",
+    "category": "知性成長與人文自然",
     "code": "1152A3003",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 25,
-    "schedule": "每星期一 晚上 7點0分~9點30分"
+    "schedule": "每星期一 晚上 7點0分~9點30分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_4c7635eab287ca757230da829fbfe727",
@@ -256,12 +300,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/68dbe3e922400.jpg",
+    "category": "樂器演奏",
     "code": "1152B2046",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
-    "quota": 25,
-    "schedule": "每星期一 晚上 7點0分~9點30分"
+    "quota": 99,
+    "schedule": "每星期一 晚上 7點0分~9點30分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "停招"
   },
   {
     "id": "xinyi_d9098893fd86059a5fb699344a69343c",
@@ -278,12 +326,16 @@
     "isMixed": true,
     "status": "full",
     "imageUrl": "images_course/xy/thumb/623ad256d62db.jpg",
+    "category": "知性成長與人文自然",
     "code": "1152B2047",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期一 晚上 7點0分~9點30分"
+    "schedule": "每星期一 晚上 7點0分~9點30分",
+    "location": "校外 校外教室或集合地點",
+    "address": "若開學前三天未收到簡訊通知，請與辦公室聯絡02-87897316",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "xinyi_51ecefdbae8e3bb114660333a6363906",
@@ -300,12 +352,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "images_course/xy/thumb/6a3ab3584e359.jpg",
+    "category": "資訊科技",
     "code": "1152C1005",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期一 晚上 7點0分~9點30分"
+    "schedule": "每星期一 晚上 7點0分~9點30分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "xinyi_f4e964859036ce3e6eb072da61294bb5",
@@ -322,12 +378,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/542276a63735e.JPG",
+    "category": "英語",
     "code": "1152C2001",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期一 晚上 7點0分~9點30分"
+    "schedule": "每星期一 晚上 7點0分~9點30分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_50fba78409f49adf0eb151c5242ec5fe",
@@ -344,12 +404,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/69aadb5f55ee9.png",
+    "category": "其他語言",
     "code": "1152C2006",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期一 晚上 7點0分~9點30分"
+    "schedule": "每星期一 晚上 7點0分~9點30分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_877014854480d27d63f41fff222868fa",
@@ -366,12 +430,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/6502af6cf193f.JPG",
+    "category": "日語",
     "code": "1152C2010",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 25,
-    "schedule": "每星期一 晚上 7點0分~9點30分"
+    "schedule": "每星期一 晚上 7點0分~9點30分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_637a888bdb9b6de89356f24e92c1b5ec",
@@ -388,12 +456,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/NONE",
+    "category": "日語",
     "code": "1152C2012",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期一 晚上 7點0分~9點30分"
+    "schedule": "每星期一 晚上 7點0分~9點30分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_e2f0b31af7a9b9acf5cd56ff9e4b26bf",
@@ -410,12 +482,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/",
+    "category": "日語",
     "code": "1152C2015",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 28,
-    "schedule": "每星期一 晚上 7點0分~9點30分"
+    "schedule": "每星期一 晚上 7點0分~9點30分",
+    "location": "信義社大 國中仁愛2樓805",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_5f040b4ad95fc787be25b02e7c5a3329",
@@ -432,12 +508,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/58e8fb7d661c5.jpg",
+    "category": "工藝生活美學",
     "code": "1152C3003",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期一 晚上 7點0分~9點30分"
+    "schedule": "每星期一 晚上 7點0分~9點30分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_6bea7e87c2ff3b5d7980bef5dfc93740",
@@ -454,12 +534,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/69c3fe1327a3e.jpg",
+    "category": "美術美學",
     "code": "1152C3004",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 20,
-    "schedule": "每星期一 晚上 7點0分~9點30分"
+    "schedule": "每星期一 晚上 7點0分~9點30分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_8364a87a00d42e55497eb3583e951d1f",
@@ -476,12 +560,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/69bc1f6c53031.jpg",
+    "category": "美術美學",
     "code": "1152C3016",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 28,
-    "schedule": "每星期一 晚上 7點0分~9點30分"
+    "schedule": "每星期一 晚上 7點0分~9點30分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_57029156bead8cb2c67f7bef60adaa7e",
@@ -498,12 +586,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/68d78714d5ed1.jpg",
+    "category": "美術美學",
     "code": "1152C3022",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期一 晚上 7點0分~9點30分"
+    "schedule": "每星期一 晚上 7點0分~9點30分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_114b72a322c05a06556aeb64d813ae7b",
@@ -520,12 +612,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/55190eb6e668f.jpg",
+    "category": "樂器演奏",
     "code": "1152C4001",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 25,
-    "schedule": "每星期一 晚上 7點0分~9點30分"
+    "schedule": "每星期一 晚上 7點0分~9點30分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_ea55b79a4729d953d57a2c6d12aa4252",
@@ -542,12 +638,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "images_course/xy/thumb/543bdc9e4d5b0.jpg",
+    "category": "樂器演奏",
     "code": "1152C4002",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期一 晚上 7點0分~9點30分"
+    "schedule": "每星期一 晚上 7點0分~9點30分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "xinyi_5d398ea575c00196c21ca04e9c4046cf",
@@ -564,12 +664,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/69bbd5dc15155.jpg",
+    "category": "樂器演奏",
     "code": "1152C4003",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 25,
-    "schedule": "每星期一 晚上 7點0分~9點30分"
+    "schedule": "每星期一 晚上 7點0分~9點30分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_1868ba0abbb108ce02260b3201e03045",
@@ -586,12 +690,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/59d2550b13c79.JPG",
+    "category": "樂器演奏",
     "code": "1152C4015",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 22,
-    "schedule": "每星期一 晚上 7點0分~9點30分"
+    "schedule": "每星期一 晚上 7點0分~9點30分",
+    "location": "信義社大 12週",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_1cb9099eed26d7f539b5d0b136b29c9f",
@@ -608,12 +716,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/5d8e39eedb697.jpg",
+    "category": "樂器演奏",
     "code": "1152C4027",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 25,
-    "schedule": "每星期一 晚上 7點0分~9點30分"
+    "schedule": "每星期一 晚上 7點0分~9點30分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_48dd39edafe6deac776760238c4687ee",
@@ -630,12 +742,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/",
+    "category": "演唱表演",
     "code": "1152C4028",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期一 晚上 7點0分~9點30分"
+    "schedule": "每星期一 晚上 7點0分~9點30分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_852d52554ee25e650c5c3b24b4f2828b",
@@ -652,12 +768,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/64239883ee939.jpg",
+    "category": "影像藝術",
     "code": "1152C5005",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期一 晚上 7點0分~9點30分"
+    "schedule": "每星期一 晚上 7點0分~9點30分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_da1cce1c2f88950218b46f7bd8e28275",
@@ -674,12 +794,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "images_course/xy/thumb/",
+    "category": "舞蹈藝術",
     "code": "1152C6001",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 26,
-    "schedule": "每星期一 晚上 7點0分~9點30分"
+    "schedule": "每星期一 晚上 7點0分~9點30分",
+    "location": "信義社大 國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "xinyi_2f597dd2f731ec58655e6bb75f0f7ada",
@@ -696,12 +820,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/69baa517c391a.jpg",
+    "category": "瑜珈有氧",
     "code": "1152C6021",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期一 晚上 7點0分~9點30分"
+    "schedule": "每星期一 晚上 7點0分~9點30分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_e25accc77fae7b17600b1db9cbde0ebf",
@@ -718,12 +846,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "images_course/xy/thumb/6322f4d5c7756.jpg",
+    "category": "舞蹈藝術",
     "code": "1152C6023",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 22,
-    "schedule": "每星期一 晚上 7點0分~9點30分"
+    "schedule": "每星期一 晚上 7點0分~9點30分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "xinyi_75f69ba1f4590655779333b77f30b1a7",
@@ -740,12 +872,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "images_course/xy/thumb/64253ee6c0402.jpg",
+    "category": "養生保健",
     "code": "1152C7008",
     "credits": 2,
     "fee": 2000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期一 晚上 7點0分~8點50分"
+    "schedule": "每星期一 晚上 7點0分~8點50分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "xinyi_c564646c63d0af2a98912f8d3ecf61e9",
@@ -762,12 +898,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/669222f86fac9.jpg",
+    "category": "養生保健",
     "code": "1152C7009",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
-    "quota": 25,
-    "schedule": "每星期一 晚上 7點0分~9點30分"
+    "quota": 99,
+    "schedule": "每星期一 晚上 7點0分~9點30分",
+    "location": "信義社大 國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "停招"
   },
   {
     "id": "xinyi_a83e7af79519754563690b3b0d1f1b22",
@@ -784,12 +924,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/560789e18ce36.jpg",
+    "category": "養生保健",
     "code": "1152C7013",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 20,
-    "schedule": "每星期一 晚上 7點0分~9點30分"
+    "schedule": "每星期一 晚上 7點0分~9點30分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_280e53436ea19beaa7cf9805690d80cc",
@@ -806,12 +950,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/6a360f514679d.jpg",
+    "category": "烹飪美食",
     "code": "1152C9006",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 20,
-    "schedule": "每星期一 晚上 7點0分~9點30分"
+    "schedule": "每星期一 晚上 7點0分~9點30分",
+    "location": "信義社大 國中忠孝2樓烹飪教室",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_9c95eb2b27cbb3093d0727c33a2032e2",
@@ -828,12 +976,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/67eb93bbc695d.jpg",
+    "category": "在地遊學",
     "code": "1152B2037",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期二 下午 2點0分~4點40分"
+    "schedule": "每星期二 下午 2點0分~4點40分",
+    "location": "校外 第一週校內",
+    "address": "台北市信義區松仁路158巷1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_0ed6e12fe291bc728f8234a673e6c8e9",
@@ -850,12 +1002,16 @@
     "isMixed": true,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/67e2115758c62.png",
+    "category": "資訊科技",
     "code": "1152C1002",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
-    "quota": 20,
-    "schedule": "每星期二 下午 2點30分~5點0分"
+    "quota": 30,
+    "schedule": "每星期二 下午 2點30分~5點0分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_20323a16ef2e91add46b0b3e4e3c8f36",
@@ -872,12 +1028,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/68d6475a7ac58.png",
+    "category": "資訊科技",
     "code": "1152C1003",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期二 下午 2點30分~5點0分"
+    "schedule": "每星期二 下午 2點30分~5點0分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_d26d95b8cbca0b89e2a4c176ae454fed",
@@ -894,12 +1054,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/68da6499079a0.jpg",
+    "category": "瑜珈有氧",
     "code": "1152C6007",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期二 下午 2點30分~5點0分"
+    "schedule": "每星期二 下午 2點30分~5點0分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_70886a9f347d2fbd891fab77cc99254a",
@@ -916,12 +1080,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/66f287d40abfc.JPG",
+    "category": "舞蹈藝術",
     "code": "1152C6009",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 25,
-    "schedule": "每星期二 下午 2點30分~5點0分"
+    "schedule": "每星期二 下午 2點30分~5點0分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_df7571fa25d67a99f9f15b4743b9c57c",
@@ -938,12 +1106,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/68d17b0cf360c.jpg",
+    "category": "養生保健",
     "code": "1152C7005",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
-    "quota": 20,
-    "schedule": "每星期二 下午 2點30分~5點0分"
+    "quota": 99,
+    "schedule": "每星期二 下午 2點30分~5點0分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "停招"
   },
   {
     "id": "xinyi_7f5dce2ee5a927c41b68513be46ca6d6",
@@ -960,12 +1132,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "images_course/xy/thumb/67e3f67b93552.jpg",
+    "category": "知性成長與人文自然",
     "code": "1152B2001",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期二 早上 9點0分~12點0分"
+    "schedule": "每星期二 早上 9點0分~12點0分",
+    "location": "校外 第一週校內",
+    "address": "台北市信義區松仁路158巷1號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "xinyi_b485228a7aaf7800ec48b6240f2f714c",
@@ -982,12 +1158,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "images_course/xy/thumb/",
+    "category": "知性成長與人文自然",
     "code": "1152B2006",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期二 早上 9點0分~11點30分"
+    "schedule": "每星期二 早上 9點0分~11點30分",
+    "location": "校外 校外教室或集合地點",
+    "address": "若開學前三天未收到簡訊通知，請與辦公室聯絡02-87897316",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "xinyi_8186a62fb8f179f0b0c22bad13ec1971",
@@ -1004,12 +1184,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "images_course/xy/thumb/",
+    "category": "知性成長與人文自然",
     "code": "1152B2008",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期二 早上 9點0分~11點30分"
+    "schedule": "每星期二 早上 9點0分~11點30分",
+    "location": "校外 校外教室或集合地點",
+    "address": "若開學前三天未收到簡訊通知，請與辦公室聯絡02-87897316",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "xinyi_05de2f8c5ab954010869311fabfff72e",
@@ -1026,12 +1210,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "images_course/xy/thumb/65956b6b5908e.jpg",
+    "category": "在地遊學",
     "code": "1152B2009",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期二 早上 9點0分~11點30分"
+    "schedule": "每星期二 早上 9點0分~11點30分",
+    "location": "信義社大 國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "xinyi_7949963bcb8289355fefc242de33eb1d",
@@ -1048,12 +1236,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "images_course/xy/thumb/69a4611f85ea4.jpg",
+    "category": "知性成長與人文自然",
     "code": "1152B2013",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 22,
-    "schedule": "每星期二 早上 9點0分~12點0分"
+    "schedule": "每星期二 早上 9點0分~12點0分",
+    "location": "校外 第一週校內",
+    "address": "台北市信義區松仁路158巷1號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "xinyi_d1d54d3fcab93682af5b213af8111d69",
@@ -1070,12 +1262,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "images_course/xy/thumb/66ef7380eaf4d.jpg",
+    "category": "知性成長與人文自然",
     "code": "1152B2021",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 23,
-    "schedule": "每星期二 早上 9點0分~12點0分"
+    "schedule": "每星期二 早上 9點0分~12點0分",
+    "location": "校外 校外教室或集合地點",
+    "address": "若開學前三天未收到簡訊通知，請與辦公室聯絡02-87897316",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "xinyi_df7429e08cdd01a6c59d460e3949916d",
@@ -1092,12 +1288,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/541fceb1313dc.jpg",
+    "category": "知性成長與人文自然",
     "code": "1152B2030",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 35,
-    "schedule": "每星期二 早上 9點30分~12點0分"
+    "schedule": "每星期二 早上 9點30分~12點0分",
+    "location": "校外 第一週校內",
+    "address": "台北市信義區松仁路158巷1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_801c5716bf850cdce739cdfc4d6fa6b2",
@@ -1114,12 +1314,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/58db991fa9a38.jpg",
+    "category": "知性成長與人文自然",
     "code": "1152A3004",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 25,
-    "schedule": "每星期二 晚上 7點0分~9點30分"
+    "schedule": "每星期二 晚上 7點0分~9點30分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_c087dfd9e84fb6dc7b79f2ab8f249172",
@@ -1136,12 +1340,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/5a30239469e9f.jpg",
+    "category": "樂器演奏",
     "code": "1152B2045",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 22,
-    "schedule": "每星期二 晚上 7點0分~9點30分"
+    "schedule": "每星期二 晚上 7點0分~9點30分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_0755b7a674db6f5cf94825e2e0257010",
@@ -1158,12 +1366,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/68d6475a7ac58.png",
+    "category": "資訊科技",
     "code": "1152C1006",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期二 晚上 7點0分~9點30分"
+    "schedule": "每星期二 晚上 7點0分~9點30分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_2b4502f836b05c140ae835ca35daba5c",
@@ -1180,12 +1392,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/69b80e4e9f824.png",
+    "category": "資訊科技",
     "code": "1152C1007",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期二 晚上 7點0分~9點30分"
+    "schedule": "每星期二 晚上 7點0分~9點30分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_50d33d1bc024b78047a79498532fd924",
@@ -1202,12 +1418,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/57f7433478fdb.jpg",
+    "category": "其他語言",
     "code": "1152C2008",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
-    "quota": 25,
-    "schedule": "每星期二 晚上 7點0分~9點30分"
+    "quota": 99,
+    "schedule": "每星期二 晚上 7點0分~9點30分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "停招"
   },
   {
     "id": "xinyi_b423b19a9d11255895ae123448855f7f",
@@ -1224,12 +1444,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/NONE",
+    "category": "日語",
     "code": "1152C2013",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 25,
-    "schedule": "每星期二 晚上 7點0分~9點30分"
+    "schedule": "每星期二 晚上 7點0分~9點30分",
+    "location": "信義社大 國中仁愛3樓806",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_c6a15e15b39e9eed8f31c9d09723f9c1",
@@ -1246,12 +1470,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/6a3c04e763e62.jpg",
+    "category": "英語",
     "code": "1152C2018",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 40,
-    "schedule": "每星期二 晚上 7點0分~9點30分"
+    "schedule": "每星期二 晚上 7點0分~9點30分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_68ccaf941c7255498bcfc66f4fcd2852",
@@ -1268,12 +1496,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/5f4ca47b0d6e6.JPG",
+    "category": "工藝生活美學",
     "code": "1152C3002",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 25,
-    "schedule": "每星期二 晚上 7點0分~9點30分"
+    "schedule": "每星期二 晚上 7點0分~9點30分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_69dbf17cbddf7b91821e04463e38c985",
@@ -1290,12 +1522,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/5b7e5c60144c7.jpg",
+    "category": "工藝生活美學",
     "code": "1152C3013",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期二 晚上 7點0分~9點30分"
+    "schedule": "每星期二 晚上 7點0分~9點30分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_52e81e054da0b66feb06e586481d2f27",
@@ -1312,12 +1548,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/68c3d3266a8f0.jpg",
+    "category": "工藝生活美學",
     "code": "1152C3014",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
-    "quota": 30,
-    "schedule": "每星期二 晚上 7點0分~9點30分"
+    "quota": 99,
+    "schedule": "每星期二 晚上 7點0分~9點30分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "停招"
   },
   {
     "id": "xinyi_4c75b5548c655e381124c7fae99b0b58",
@@ -1334,12 +1574,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "images_course/xy/thumb/67bd6a57a3973.jpg",
+    "category": "美術美學",
     "code": "1152C3015",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 25,
-    "schedule": "每星期二 晚上 7點0分~9點30分"
+    "schedule": "每星期二 晚上 7點0分~9點30分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "xinyi_a542162cac9ef395595ae9d644d64f1b",
@@ -1356,12 +1600,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "images_course/xy/thumb/69bf8fde1588f.jpg",
+    "category": "工藝生活美學",
     "code": "1152C3023",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期二 晚上 7點0分~9點30分"
+    "schedule": "每星期二 晚上 7點0分~9點30分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "xinyi_bd44fc814bcec992570905c8251a5d84",
@@ -1378,12 +1626,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/69b2830f52448.png",
+    "category": "工藝生活美學",
     "code": "1152C3026",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
-    "quota": 15,
-    "schedule": "每星期二 晚上 7點0分~9點30分"
+    "quota": 99,
+    "schedule": "每星期二 晚上 7點0分~9點30分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "停招"
   },
   {
     "id": "xinyi_ebe807c9b7a46d2206eaa6eea94ff760",
@@ -1400,12 +1652,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/64659df264dc3.jpg",
+    "category": "演唱表演",
     "code": "1152C4012",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 20,
-    "schedule": "每星期二 晚上 7點0分~9點30分"
+    "schedule": "每星期二 晚上 7點0分~9點30分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_5689244f3b70cfe4e9fde5743f7caa29",
@@ -1422,12 +1678,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/5aa914d94d3d0.jpg",
+    "category": "演唱表演",
     "code": "1152C4013",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 50,
-    "schedule": "每星期二 晚上 7點0分~9點30分"
+    "schedule": "每星期二 晚上 7點0分~9點30分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_cc9d20764a7b22714204429a491e75e4",
@@ -1444,12 +1704,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/NONE",
+    "category": "演唱表演",
     "code": "1152C4029",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 25,
-    "schedule": "每星期二 晚上 7點0分~9點30分"
+    "schedule": "每星期二 晚上 7點0分~9點30分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_d146a4e7b5edf8a34b6f79499a1b842a",
@@ -1466,12 +1730,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "images_course/xy/thumb/66fa9fa2d90cb.jpg",
+    "category": "影像藝術",
     "code": "1152C5001",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 22,
-    "schedule": "每星期二 晚上 7點0分~9點30分"
+    "schedule": "每星期二 晚上 7點0分~9點30分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "xinyi_ee9f937013b2761454b98c5178a62ff6",
@@ -1488,12 +1756,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/69a6fbf8b4a8b.jpg",
+    "category": "舞蹈藝術",
     "code": "1152C6011",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期二 晚上 7點0分~9點30分"
+    "schedule": "每星期二 晚上 7點0分~9點30分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_dc0c6baa1907fe9c97e62405c9b37c19",
@@ -1510,12 +1782,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/543688cf1f52e.JPG",
+    "category": "舞蹈藝術",
     "code": "1152C6015",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期二 晚上 7點0分~9點30分"
+    "schedule": "每星期二 晚上 7點0分~9點30分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_226decde11e9a98705f597c2c3e7063c",
@@ -1532,12 +1808,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/66f573b283ca5.jpg",
+    "category": "舞蹈藝術",
     "code": "1152C6025",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 25,
-    "schedule": "每星期二 晚上 7點0分~9點30分"
+    "schedule": "每星期二 晚上 7點0分~9點30分",
+    "location": "信義社大 國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_ef5c45cbfd1525f0a4b4f1c37b49c4b3",
@@ -1554,12 +1834,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/69c61a0764d29.jpg",
+    "category": "瑜珈有氧",
     "code": "1152C6026",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期二 晚上 7點0分~9點30分"
+    "schedule": "每星期二 晚上 7點0分~9點30分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_953031a881ffbc1ef01e2a9df7c6c307",
@@ -1576,12 +1860,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/6646178ebfebc.jpg",
+    "category": "養生保健",
     "code": "1152C7010",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期二 晚上 7點0分~9點30分"
+    "schedule": "每星期二 晚上 7點0分~9點30分",
+    "location": "信義社大 國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_ae97e07f4cb744d69604bc8e1330e592",
@@ -1598,12 +1886,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/68cd0b50c474a.jpg",
+    "category": "養生保健",
     "code": "1152C7014",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 24,
-    "schedule": "每星期二 晚上 7點0分~9點30分"
+    "schedule": "每星期二 晚上 7點0分~9點30分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_45e52db086c8c5ff05b216f922a88d3d",
@@ -1620,12 +1912,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/551f3bd270cd4.JPG",
+    "category": "養生保健",
     "code": "1152C7019",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 20,
-    "schedule": "每星期二 晚上 7點0分~9點30分"
+    "schedule": "每星期二 晚上 7點0分~9點30分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_37906a4f5be567e40fabe5ffa59ec47c",
@@ -1642,12 +1938,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "images_course/xy/thumb/69bec66af1ccb.jpg",
+    "category": "工藝生活美學",
     "code": "1152C8006",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期二 晚上 7點0分~9點30分"
+    "schedule": "每星期二 晚上 7點0分~9點30分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "xinyi_aa60557745bcd35adf97c2f1f45af158",
@@ -1664,12 +1964,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/67e3d87f6a741.JPG",
+    "category": "生活應用",
     "code": "1152C8007",
     "credits": 2,
     "fee": 2000,
     "weeks": 12,
-    "quota": 24,
-    "schedule": "每星期二 晚上 7點0分~9點30分"
+    "quota": 99,
+    "schedule": "每星期二 晚上 7點0分~9點30分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "停招"
   },
   {
     "id": "xinyi_109cf146080bf3571961ead60f9fefd5",
@@ -1686,12 +1990,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/69fc8120ca0f1.jpeg",
+    "category": "烹飪美食",
     "code": "1152C9012",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 25,
-    "schedule": "每星期二 晚上 7點0分~9點30分"
+    "schedule": "每星期二 晚上 7點0分~9點30分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_8a0e9bcc299acb99fbcfd5ac235c52c5",
@@ -1708,12 +2016,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/670e79c4d8535.JPG",
+    "category": "烹飪美食",
     "code": "1152C9013",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
-    "quota": 25,
-    "schedule": "每星期二 晚上 7點0分~9點30分"
+    "quota": 99,
+    "schedule": "每星期二 晚上 7點0分~9點30分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "停招"
   },
   {
     "id": "xinyi_b6dd42e38c4828b77f05026553f1e1ae",
@@ -1730,12 +2042,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/69bb6b48a335c.jpg",
+    "category": "知性成長與人文自然",
     "code": "1152A1004",
     "credits": 2,
     "fee": 2000,
     "weeks": 12,
-    "quota": 30,
-    "schedule": "每星期三 下午 2點30分~5點0分"
+    "quota": 99,
+    "schedule": "每星期三 下午 2點30分~5點0分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "停招"
   },
   {
     "id": "xinyi_3d8bc5bae9a29fc14e4cc9c92c515671",
@@ -1752,12 +2068,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "images_course/xy/thumb/",
+    "category": "書畫藝術",
     "code": "1152A1005",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 22,
-    "schedule": "每星期三 下午 2點30分~5點0分"
+    "schedule": "每星期三 下午 2點30分~5點0分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "xinyi_080623825793fce0a97c579bd8414451",
@@ -1774,12 +2094,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/64f29e0d70e0a.jpg",
+    "category": "生活應用",
     "code": "1152A2001",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
-    "quota": 30,
-    "schedule": "每星期三 下午 2點30分~5點0分"
+    "quota": 99,
+    "schedule": "每星期三 下午 2點30分~5點0分",
+    "location": "信義社大 國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "停招"
   },
   {
     "id": "xinyi_c78b536c178e235a2412e6eb9ac85f60",
@@ -1796,12 +2120,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "images_course/xy/thumb/",
+    "category": "生活應用",
     "code": "1152B1001",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 20,
-    "schedule": "每星期三 下午 2點30分~5點0分"
+    "schedule": "每星期三 下午 2點30分~5點0分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "xinyi_ec451e61fd651bc2f53f379163f190c2",
@@ -1818,12 +2146,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/5a30239469e9f.jpg",
+    "category": "樂器演奏",
     "code": "1152B2042",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 22,
-    "schedule": "每星期三 下午 2點30分~5點0分"
+    "schedule": "每星期三 下午 2點30分~5點0分",
+    "location": "信義社大 國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_a978e8039ddcdf23f9c18f70d846967d",
@@ -1840,12 +2172,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/632e8089ebca1.jpg",
+    "category": "日語",
     "code": "1152C2003",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期三 下午 2點30分~5點0分"
+    "schedule": "每星期三 下午 2點30分~5點0分",
+    "location": "信義社大 國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_68ec54f0ed3285f28ee2825000d4bde1",
@@ -1862,12 +2198,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/65deed4857f7d.JPG",
+    "category": "工藝生活美學",
     "code": "1152C3006",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
-    "quota": 22,
-    "schedule": "每星期三 下午 2點30分~5點0分"
+    "quota": 99,
+    "schedule": "每星期三 下午 2點30分~5點0分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "停招"
   },
   {
     "id": "xinyi_b91ced61198a5e96a66d65e65f44ab85",
@@ -1884,12 +2224,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/65d2f4becf21b.jpeg",
+    "category": "樂器演奏",
     "code": "1152C4008",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期三 下午 2點30分~5點0分"
+    "schedule": "每星期三 下午 2點30分~5點0分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_4de8815645980da550e09b64aaa3b521",
@@ -1906,12 +2250,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/69c68389684c4.jpg",
+    "category": "養生保健",
     "code": "1152C7006",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
-    "quota": 30,
-    "schedule": "每星期三 下午 2點30分~5點0分"
+    "quota": 99,
+    "schedule": "每星期三 下午 2點30分~5點0分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "停招"
   },
   {
     "id": "xinyi_75b171f91412bcebcee9843e406f4455",
@@ -1928,12 +2276,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "images_course/xy/thumb/",
+    "category": "知性成長與人文自然",
     "code": "1152B2012",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
-    "quota": 38,
-    "schedule": "每星期三 早上 9點0分~12點0分"
+    "quota": 30,
+    "schedule": "每星期三 早上 9點0分~12點0分",
+    "location": "校外 第一週校內",
+    "address": "台北市信義區松仁路158巷1號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "xinyi_7f8f136a562074c1f47372f2863832ff",
@@ -1950,12 +2302,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "images_course/xy/thumb/67e553b7ae21c.jpg",
+    "category": "知性成長與人文自然",
     "code": "1152B2018",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期三 早上 9點0分~12點0分"
+    "schedule": "每星期三 早上 9點0分~12點0分",
+    "location": "校外 第一週校內",
+    "address": "台北市信義區松仁路158巷1號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "xinyi_2de4b9de29167a5c943c71e5a75ec4f3",
@@ -1972,12 +2328,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "images_course/xy/thumb/65e08c319dbf8.jpg",
+    "category": "知性成長與人文自然",
     "code": "1152B2024",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 25,
-    "schedule": "每星期三 早上 9點0分~12點0分"
+    "schedule": "每星期三 早上 9點0分~12點0分",
+    "location": "校外 校外教室或集合地點",
+    "address": "若開學前三天未收到簡訊通知，請與辦公室聯絡02-87897316",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "xinyi_49a12123219953ee7e47e1ab728ff027",
@@ -1994,12 +2354,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "images_course/xy/thumb/",
+    "category": "知性成長與人文自然",
     "code": "1152B2048",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 22,
-    "schedule": "每星期三 早上 9點0分~11點30分"
+    "schedule": "每星期三 早上 9點0分~11點30分",
+    "location": "校外 校外教室或集合地點",
+    "address": "若開學前三天未收到簡訊通知，請與辦公室聯絡02-87897316",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "xinyi_d25652a6fcac1888a5f31e271fb43ee2",
@@ -2016,12 +2380,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/69d3c91d0cc37.png",
+    "category": "在地遊學",
     "code": "1152B2049",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期三 早上 9點0分~11點30分"
+    "schedule": "每星期三 早上 9點0分~11點30分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_544c356a279c33f56d2d6ba2063aa6a6",
@@ -2038,12 +2406,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/69c1bda548e26.JPG",
+    "category": "知性成長與人文自然",
     "code": "1152A1008",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期三 晚上 7點0分~9點30分"
+    "schedule": "每星期三 晚上 7點0分~9點30分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_bcb38624c85661fcf97cdc542d3ebba9",
@@ -2060,12 +2432,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/69bf5683c37bb.jpg",
+    "category": "知性成長與人文自然",
     "code": "1152A3002",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 15,
-    "schedule": "每星期三 晚上 7點0分~9點30分"
+    "schedule": "每星期三 晚上 7點0分~9點30分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_4c0c5da7709aa99617c24e8aaaddb61a",
@@ -2082,12 +2458,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "images_course/xy/thumb/641d3798aca0a.jpg",
+    "category": "工藝生活美學",
     "code": "1152B1002",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 15,
-    "schedule": "每星期三 晚上 7點0分~9點30分"
+    "schedule": "每星期三 晚上 7點0分~9點30分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "xinyi_0f3f1000e1ca252d9e60bf679cc62a2b",
@@ -2104,12 +2484,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/5f5e27c4bdaad.jpg",
+    "category": "樂器演奏",
     "code": "1152B2043",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期三 晚上 7點0分~9點30分"
+    "schedule": "每星期三 晚上 7點0分~9點30分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_67e3f3a85d2b0ccb526e94b5bcf2eea5",
@@ -2126,12 +2510,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "images_course/xy/thumb/65055fdb79d08.jpeg",
+    "category": "資訊科技",
     "code": "1152C1009",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 25,
-    "schedule": "每星期三 晚上 7點0分~9點30分"
+    "schedule": "每星期三 晚上 7點0分~9點30分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "xinyi_babed8b18f6a5e3c51c8ea898f5a0cf1",
@@ -2148,12 +2536,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/67e4123220258.jpg",
+    "category": "資訊科技",
     "code": "1152C1010",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
-    "quota": 30,
-    "schedule": "每星期三 晚上 7點0分~9點30分"
+    "quota": 25,
+    "schedule": "每星期三 晚上 7點0分~9點30分",
+    "location": "信義社大 12週",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_e4ebf96524880ba962e1e1161c458d61",
@@ -2170,12 +2562,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/66fd41870118b.jpeg",
+    "category": "英語",
     "code": "1152C2004",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 25,
-    "schedule": "每星期三 晚上 7點0分~9點30分"
+    "schedule": "每星期三 晚上 7點0分~9點30分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_d62c4e3f523778d4e42683a898a60416",
@@ -2192,12 +2588,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/6502af6cf193f.JPG",
+    "category": "日語",
     "code": "1152C2011",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 25,
-    "schedule": "每星期三 晚上 7點0分~9點30分"
+    "schedule": "每星期三 晚上 7點0分~9點30分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_90f39a37dcd648514edf7878d2bd2ba9",
@@ -2214,12 +2614,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "images_course/xy/thumb/542250fdebdb8.JPG",
+    "category": "日語",
     "code": "1152C2014",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期三 晚上 7點0分~9點30分"
+    "schedule": "每星期三 晚上 7點0分~9點30分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "xinyi_bde03bc2bf45786be60aadbf0325c723",
@@ -2236,12 +2640,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/",
+    "category": "日語",
     "code": "1152C2016",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
-    "quota": 30,
-    "schedule": "每星期三 晚上 7點0分~9點30分"
+    "quota": 99,
+    "schedule": "每星期三 晚上 7點0分~9點30分",
+    "location": "信義社大 國中仁愛1樓801",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "停招"
   },
   {
     "id": "xinyi_75b42f95e440e7adf8c71ffc258f618a",
@@ -2258,34 +2666,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/5aa92b0ec8719.jpg",
+    "category": "美術美學",
     "code": "1152C3010",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 20,
-    "schedule": "每星期三 晚上 7點0分~9點30分"
-  },
-  {
-    "id": "xinyi_6804981ccb3dcc855fa66d16f4c63358",
-    "school": "xinyi",
-    "uHash": "6804981ccb3dcc855fa66d16f4c63358",
-    "name": "愛現。愛線 手鉤織線",
-    "teacher": "粘淑蕊",
-    "semester": "115-秋季班",
-    "area": "信義",
-    "startDate": "2026-09-02",
-    "dayOfWeek": 3,
-    "timeSlot": "evening",
-    "hasVideo": false,
-    "isMixed": false,
-    "status": "open",
-    "imageUrl": "images_course/xy/thumb/623414e14e77a.JPG",
-    "code": "1152C3019",
-    "credits": 3,
-    "fee": 3000,
-    "weeks": 18,
-    "quota": 22,
-    "schedule": "每星期三 晚上 7點0分~9點30分"
+    "schedule": "每星期三 晚上 7點0分~9點30分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_b4a57cfd01ebd51a78f51462e0e068f2",
@@ -2302,12 +2692,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "images_course/xy/thumb/6a59bef26d5a3.jpg",
+    "category": "工藝生活美學",
     "code": "1152C3020",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 18,
-    "schedule": "每星期三 晚上 7點0分~9點30分"
+    "schedule": "每星期三 晚上 7點0分~9點30分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "xinyi_2bc042fd5b89ea34fb510521a9a35aaa",
@@ -2324,12 +2718,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/65d2f4becf21b.jpeg",
+    "category": "樂器演奏",
     "code": "1152C4010",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期三 晚上 7點0分~9點30分"
+    "schedule": "每星期三 晚上 7點0分~9點30分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_f765c9acdffae2d4649f41474d3ff495",
@@ -2346,12 +2744,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/64659df264dc3.jpg",
+    "category": "演唱表演",
     "code": "1152C4011",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 20,
-    "schedule": "每星期三 晚上 7點0分~9點30分"
+    "schedule": "每星期三 晚上 7點0分~9點30分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_39f6072280a7a1f5413f2946f653d672",
@@ -2368,12 +2770,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/",
+    "category": "樂器演奏",
     "code": "1152C4025",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
-    "quota": 25,
-    "schedule": "每星期三 晚上 7點0分~9點30分"
+    "quota": 99,
+    "schedule": "每星期三 晚上 7點0分~9點30分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "停招"
   },
   {
     "id": "xinyi_ab2dd0f984702fd669611dcff33328f4",
@@ -2390,12 +2796,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/65181af763cb1.jpg",
+    "category": "影像藝術",
     "code": "1152C5006",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 25,
-    "schedule": "每星期三 晚上 7點0分~9點30分"
+    "schedule": "每星期三 晚上 7點0分~9點30分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_9e774161592579f44701be75917728c9",
@@ -2412,12 +2822,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/5c8b7a852ad6f.jpg",
+    "category": "瑜珈有氧",
     "code": "1152C6012",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 35,
-    "schedule": "每星期三 晚上 7點0分~9點30分"
+    "schedule": "每星期三 晚上 7點0分~9點30分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_01d3cec206ef2a962e04ab0e1db463e6",
@@ -2434,12 +2848,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/",
+    "category": "舞蹈藝術",
     "code": "1152C6013",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期三 晚上 7點0分~9點30分"
+    "schedule": "每星期三 晚上 7點0分~9點30分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_468e727bc3b8e09ff2dcf988f1dde3a3",
@@ -2456,12 +2874,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/69d341d11490d.png",
+    "category": "舞蹈藝術",
     "code": "1152C6014",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
-    "quota": 25,
-    "schedule": "每星期三 晚上 7點0分~9點30分"
+    "quota": 99,
+    "schedule": "每星期三 晚上 7點0分~9點30分",
+    "location": "信義社大 國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "停招"
   },
   {
     "id": "xinyi_f3b669a4b9a41cca559aefcbb9cebd97",
@@ -2478,19 +2900,23 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "images_course/xy/thumb/542926b0a0be9.jpg",
+    "category": "瑜珈有氧",
     "code": "1152C7011",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
-    "quota": 45,
-    "schedule": "每星期三 晚上 7點0分~9點30分"
+    "quota": 52,
+    "schedule": "每星期三 晚上 7點0分~9點30分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "xinyi_b1474a3d1c84cd98196a648d4fe42fde",
     "school": "xinyi",
     "uHash": "b1474a3d1c84cd98196a648d4fe42fde",
     "name": "打氣經絡拳-週三",
-    "teacher": "賴素",
+    "teacher": "yun",
     "semester": "115-秋季班",
     "area": "信義",
     "startDate": "2026-09-02",
@@ -2500,12 +2926,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "images_course/xy/thumb/5436503885307.JPG",
+    "category": "養生保健",
     "code": "1152C7012",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 22,
-    "schedule": "每星期三 晚上 7點0分~9點30分"
+    "schedule": "每星期三 晚上 7點0分~9點30分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "xinyi_32a9a0844b395018d8cb7a88dbff374c",
@@ -2522,12 +2952,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/5a96d2743dd3d.JPG",
+    "category": "養生保健",
     "code": "1152C7015",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 40,
-    "schedule": "每星期三 晚上 7點0分~9點30分"
+    "schedule": "每星期三 晚上 7點0分~9點30分",
+    "location": "信義社大 國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_a343032a440ddb11a11a651700341268",
@@ -2544,12 +2978,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/585c9e22d2abe.jpg",
+    "category": "養生保健",
     "code": "1152C7017",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期三 晚上 7點0分~9點30分"
+    "schedule": "每星期三 晚上 7點0分~9點30分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_98ded1161e640e1528d5e07c939bf332",
@@ -2566,12 +3004,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/677b7795dd796.jpg",
+    "category": "瑜珈有氧",
     "code": "1152C7022",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 22,
-    "schedule": "每星期三 晚上 7點0分~9點30分"
+    "schedule": "每星期三 晚上 7點0分~9點30分",
+    "location": "信義社大 12週",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_7e9f3aa27cdccd65be94dbe252d932e6",
@@ -2588,12 +3030,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/69ba7c572bd54.jpg",
+    "category": "生活應用",
     "code": "1152C8005",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期三 晚上 7點0分~9點30分"
+    "schedule": "每星期三 晚上 7點0分~9點30分",
+    "location": "信義社大 國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_6e9aa9c882057f3951007051e27385cf",
@@ -2610,12 +3056,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/",
+    "category": "生活應用",
     "code": "1152C8008",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
-    "quota": 30,
-    "schedule": "每星期三 晚上 7點0分~9點30分"
+    "quota": 99,
+    "schedule": "每星期三 晚上 7點0分~9點30分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "停招"
   },
   {
     "id": "xinyi_4a44f4439d9cea09cf8894a53d5ab206",
@@ -2632,12 +3082,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/63ff99587021e.jpg",
+    "category": "烹飪美食",
     "code": "1152C9008",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 22,
-    "schedule": "每星期三 晚上 7點0分~9點30分"
+    "schedule": "每星期三 晚上 7點0分~9點30分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_329ad57458be559654cb50cc68366ef9",
@@ -2654,12 +3108,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/66f6983b96ed4.jpg",
+    "category": "烹飪美食",
     "code": "1152C9010",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 25,
-    "schedule": "每星期三 晚上 7點0分~9點30分"
+    "schedule": "每星期三 晚上 7點0分~9點30分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_270131672e38b440fa1a6f6a1bd4f15d",
@@ -2676,12 +3134,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/69af5a0ea64ae.jpg",
+    "category": "書畫藝術",
     "code": "1152A1003",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
-    "quota": 25,
-    "schedule": "每星期四 下午 2點30分~5點0分"
+    "quota": 99,
+    "schedule": "每星期四 下午 2點30分~5點0分",
+    "location": "信義社大 國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "停招"
   },
   {
     "id": "xinyi_8efe98794421766cb6ac6d024efb4483",
@@ -2698,12 +3160,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/6963b0707ee16.jpg",
+    "category": "資訊科技",
     "code": "1152C1004",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
-    "quota": 30,
-    "schedule": "每星期四 下午 2點30分~5點0分"
+    "quota": 99,
+    "schedule": "每星期四 下午 2點30分~5點0分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "停招"
   },
   {
     "id": "xinyi_34a9e0eb1c0ddc665eb5df515c93c7df",
@@ -2720,12 +3186,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/6a2cfb984116f.jpeg",
+    "category": "工藝生活美學",
     "code": "1152C3007",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
-    "quota": 15,
-    "schedule": "每星期四 下午 2點30分~5點0分"
+    "quota": 99,
+    "schedule": "每星期四 下午 2點30分~5點0分",
+    "location": "信義社大 國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "停招"
   },
   {
     "id": "xinyi_633abcce95f96a1c5db9d8676dd67738",
@@ -2742,12 +3212,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/",
+    "category": "瑜珈有氧",
     "code": "1152C6006",
     "credits": 2,
     "fee": 2000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期四 下午 2點30分~4點30分"
+    "schedule": "每星期四 下午 2點30分~4點30分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_f7e6b2359718fa02bdf9efb919718dc7",
@@ -2764,12 +3238,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "images_course/xy/thumb/68ce9e3a6ab18.jpg",
+    "category": "舞蹈藝術",
     "code": "1152C6008",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 22,
-    "schedule": "每星期四 下午 2點30分~5點0分"
+    "schedule": "每星期四 下午 2點30分~5點0分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "xinyi_5b3230a275febe1045547940afe3ff23",
@@ -2786,12 +3264,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/6a449cb765cff.jpg",
+    "category": "烹飪美食",
     "code": "1152C9001",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
-    "quota": 20,
-    "schedule": "每星期四 下午 2點30分~5點0分"
+    "quota": 99,
+    "schedule": "每星期四 下午 2點30分~5點0分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "停招"
   },
   {
     "id": "xinyi_623c48ae205f022809d9e2bfe588558f",
@@ -2808,12 +3290,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/69fc857002331.jpeg",
+    "category": "烹飪美食",
     "code": "1152C9003",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 25,
-    "schedule": "每星期四 下午 2點30分~5點0分"
+    "schedule": "每星期四 下午 2點30分~5點0分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_d3e84322e905f0c97fa00c9bb9db4abd",
@@ -2830,12 +3316,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "images_course/xy/thumb/",
+    "category": "知性成長與人文自然",
     "code": "1152B2005",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期四 早上 9點0分~11點30分"
+    "schedule": "每星期四 早上 9點0分~11點30分",
+    "location": "校外 校外教室或集合地點",
+    "address": "若開學前三天未收到簡訊通知，請與辦公室聯絡02-87897316",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "xinyi_3009c650592068797dc635d6ce09ee43",
@@ -2852,12 +3342,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "images_course/xy/thumb/6241a5f180330.jpg",
+    "category": "知性成長與人文自然",
     "code": "1152B2014",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 23,
-    "schedule": "每星期四 早上 9點0分~12點0分"
+    "schedule": "每星期四 早上 9點0分~12點0分",
+    "location": "校外 第一週校內",
+    "address": "台北市信義區松仁路158巷1號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "xinyi_c0c53ac5c016c2b9b3169dabdcb9f6d7",
@@ -2874,12 +3368,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "images_course/xy/thumb/641db184999f1.jpg",
+    "category": "知性成長與人文自然",
     "code": "1152B2016",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 24,
-    "schedule": "每星期四 早上 9點0分~12點0分"
+    "schedule": "每星期四 早上 9點0分~12點0分",
+    "location": "校外 校外教室或集合地點",
+    "address": "若開學前三天未收到簡訊通知，請與辦公室聯絡02-87897316",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "xinyi_66280cf177f993459449cc320c902e1b",
@@ -2896,12 +3394,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "images_course/xy/thumb/66bc4f61a6d29.jpg",
+    "category": "知性成長與人文自然",
     "code": "1152B2019",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 22,
-    "schedule": "每星期四 早上 9點0分~12點0分"
+    "schedule": "每星期四 早上 9點0分~12點0分",
+    "location": "校外 第一週校內",
+    "address": "台北市信義區松仁路158巷1號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "xinyi_12764ec488dfa1962ecc2db2114664c3",
@@ -2918,12 +3420,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "images_course/xy/thumb/65e09d1a7925f.jpg",
+    "category": "知性成長與人文自然",
     "code": "1152B2020",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 27,
-    "schedule": "每星期四 早上 9點0分~12點0分"
+    "schedule": "每星期四 早上 9點0分~12點0分",
+    "location": "校外 校外教室或集合地點",
+    "address": "若開學前三天未收到簡訊通知，請與辦公室聯絡02-87897316",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "xinyi_c9b8e2ffe2d102d5c8c374c76b486e91",
@@ -2940,12 +3446,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "images_course/xy/thumb/66ef64f4c5ca1.jpg",
+    "category": "知性成長與人文自然",
     "code": "1152B2022",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 27,
-    "schedule": "每星期四 早上 9點0分~12點0分"
+    "schedule": "每星期四 早上 9點0分~12點0分",
+    "location": "校外 校外教室或集合地點",
+    "address": "若開學前三天未收到簡訊通知，請與辦公室聯絡02-87897316",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "xinyi_735e63387ed7a44df5ff8a98b451b379",
@@ -2962,12 +3472,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "images_course/xy/thumb/650ba1aa5a9e4.jpg",
+    "category": "在地遊學",
     "code": "1152B2033",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
-    "quota": 30,
-    "schedule": "每星期四 早上 9點30分~12點30分"
+    "quota": 42,
+    "schedule": "每星期四 早上 9點30分~12點30分",
+    "location": "校外 第一週校內",
+    "address": "台北市信義區松仁路158巷1號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "xinyi_a669224051a5e8140b81216289056c53",
@@ -2984,12 +3498,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "images_course/xy/thumb/6426dd69cb650.jpg",
+    "category": "影像藝術",
     "code": "1152C5002",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期四 早上 9點0分~12點0分"
+    "schedule": "每星期四 早上 9點0分~12點0分",
+    "location": "校外 第一週校內",
+    "address": "台北市信義區松仁路158巷1號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "xinyi_407d1185ba747cd891cbb2215f91cf62",
@@ -3006,12 +3524,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "images_course/xy/thumb/5f647f335a28e.jpg",
+    "category": "書畫藝術",
     "code": "1152A1007",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 20,
-    "schedule": "每星期四 晚上 7點0分~9點30分"
+    "schedule": "每星期四 晚上 7點0分~9點30分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "xinyi_5d885afe53fb428e771b8b8680473a14",
@@ -3028,12 +3550,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/66655110c5cc5.png",
+    "category": "知性成長與人文自然",
     "code": "1152A2003",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 22,
-    "schedule": "每星期四 晚上 7點0分~9點30分"
+    "schedule": "每星期四 晚上 7點0分~9點30分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_ffb4f273ab816b03f7cd1289e3b729de",
@@ -3050,12 +3576,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/69c26bd5b353c.png",
+    "category": "知性成長與人文自然",
     "code": "1152A2004",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期四 晚上 7點0分~9點30分"
+    "schedule": "每星期四 晚上 7點0分~9點30分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_0d6e0bd3380b3019c28cb05fc3675087",
@@ -3072,12 +3602,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/5b923b4bb47e3.JPG",
+    "category": "影像藝術",
     "code": "1152B1003",
     "credits": 2,
     "fee": 2000,
     "weeks": 12,
-    "quota": 24,
-    "schedule": "每星期四 晚上 7點0分~9點30分"
+    "quota": 99,
+    "schedule": "每星期四 晚上 7點0分~9點30分",
+    "location": "信義社大 12週",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "停招"
   },
   {
     "id": "xinyi_57e6df6cf52e2b8aa91fd473da0624fe",
@@ -3094,12 +3628,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "images_course/xy/thumb/67bc131965e88.png",
+    "category": "資訊科技",
     "code": "1152C1008",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 25,
-    "schedule": "每星期四 晚上 7點0分~9點30分"
+    "schedule": "每星期四 晚上 7點0分~9點30分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "xinyi_9e5ca416c3de57761aa949efe5c9068d",
@@ -3116,12 +3654,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/6605cae5d0f7a.jpeg",
+    "category": "日語",
     "code": "1152C2005",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
-    "quota": 25,
-    "schedule": "每星期四 晚上 7點0分~9點30分"
+    "quota": 99,
+    "schedule": "每星期四 晚上 7點0分~9點30分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "停招"
   },
   {
     "id": "xinyi_ceea5856fbe3b8551cd84f37b07a0b15",
@@ -3138,12 +3680,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/57f7433478fdb.jpg",
+    "category": "其他語言",
     "code": "1152C2007",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期四 晚上 7點0分~9點30分"
+    "schedule": "每星期四 晚上 7點0分~9點30分",
+    "location": "信義社大 國中忠孝1樓生科教室1",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_a175175d21b6886adf1e1a8372feadb5",
@@ -3160,12 +3706,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/69c0c5c202f85.jpeg",
+    "category": "工藝生活美學",
     "code": "1152C3011",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期一 晚上 7點0分~9點30分"
+    "schedule": "每星期四 晚上 7點0分~9點30分",
+    "location": "信義社大 國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_b7ff26334076288da0de43781cb538bc",
@@ -3182,12 +3732,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/69be45b3c1d9e.JPEG",
+    "category": "美術美學",
     "code": "1152C3017",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期四 晚上 7點0分~9點30分"
+    "schedule": "每星期四 晚上 7點0分~9點30分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_7933acb2b6d8453249da564621d0688d",
@@ -3204,12 +3758,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/650ec14d4497e.JPG",
+    "category": "美術美學",
     "code": "1152C3018",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 25,
-    "schedule": "每星期四 晚上 7點0分~9點30分"
+    "schedule": "每星期四 晚上 7點0分~9點30分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_ae2d80a92a685fca458e66b23b1908db",
@@ -3226,12 +3784,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/57d8c4f27aed6.JPG",
+    "category": "美術美學",
     "code": "1152C3024",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
-    "quota": 25,
-    "schedule": "每星期四 晚上 7點0分~9點30分"
+    "quota": 99,
+    "schedule": "每星期四 晚上 7點0分~9點30分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "停招"
   },
   {
     "id": "xinyi_bf5e85f44fa58bf9d32391cb17e77823",
@@ -3248,12 +3810,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/5aa914d94d3d0.jpg",
+    "category": "演唱表演",
     "code": "1152C4014",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 50,
-    "schedule": "每星期四 晚上 7點0分~9點30分"
+    "schedule": "每星期四 晚上 7點0分~9點30分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_80c2f17e551716fbe5af8aa026bea046",
@@ -3270,12 +3836,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/68c63d7376ccf.jpg",
+    "category": "樂器演奏",
     "code": "1152C4019",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期四 晚上 7點0分~9點30分"
+    "schedule": "每星期四 晚上 7點0分~9點30分",
+    "location": "信義社大 國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_1f37298c8137ccc1ba71fcd5b5dde12b",
@@ -3292,12 +3862,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/66e95cefba171.jpg",
+    "category": "演唱表演",
     "code": "1152C4020",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 25,
-    "schedule": "每星期四 晚上 7點0分~9點30分"
+    "schedule": "每星期四 晚上 7點0分~9點30分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_3e619d54baf5ac7cd4b0643cdd24774d",
@@ -3314,12 +3888,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/69c38cd613aee.jpg",
+    "category": "樂器演奏",
     "code": "1152C4024",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期四 晚上 7點0分~9點30分"
+    "schedule": "每星期四 晚上 7點0分~9點30分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_c36966a4629bb5c420bdad96cc018914",
@@ -3336,12 +3914,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/",
+    "category": "樂器演奏",
     "code": "1152C4026",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 20,
-    "schedule": "每星期四 晚上 7點0分~9點30分"
+    "schedule": "每星期四 晚上 7點0分~9點30分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_7e0719052e5da1eb806c8bd969394ede",
@@ -3358,12 +3940,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/66221064254c4.jpg",
+    "category": "舞蹈藝術",
     "code": "1152C6010",
     "credits": 2,
     "fee": 2000,
     "weeks": 18,
     "quota": 25,
-    "schedule": "每星期四 晚上 7點0分~8點50分"
+    "schedule": "每星期四 晚上 7點0分~8點50分",
+    "location": "信義社大 國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_ba73b1d50fd28899296a39674ae86303",
@@ -3380,12 +3966,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/6516ab8dacbc3.jpg",
+    "category": "舞蹈藝術",
     "code": "1152C6016",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期四 晚上 7點0分~9點30分"
+    "schedule": "每星期四 晚上 7點0分~9點30分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_f6f97d118cb9aa8d93e4e59a06c2daf7",
@@ -3402,12 +3992,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/68da6499079a0.jpg",
+    "category": "瑜珈有氧",
     "code": "1152C6018",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期四 晚上 7點0分~9點30分"
+    "schedule": "每星期四 晚上 7點0分~9點30分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_eb541c34f365a456701fbe7d637d577c",
@@ -3424,12 +4018,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/69c413350455a.jpg",
+    "category": "舞蹈藝術",
     "code": "1152C6022",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 25,
-    "schedule": "每星期四 晚上 7點0分~9點30分"
+    "schedule": "每星期四 晚上 7點0分~9點30分",
+    "location": "信義社大 國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_e404e41aba624921d3ba39f473933636",
@@ -3446,12 +4044,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/5a96d2743dd3d.JPG",
+    "category": "養生保健",
     "code": "1152C7016",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 40,
-    "schedule": "每星期四 晚上 7點0分~9點30分"
+    "schedule": "每星期四 晚上 7點0分~9點30分",
+    "location": "信義社大 國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_965550a07a1975a17f244d4049b4912b",
@@ -3468,12 +4070,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/67ea37bf16412.png",
+    "category": "養生保健",
     "code": "1152C7021",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期四 晚上 7點0分~9點30分"
+    "schedule": "每星期四 晚上 7點0分~9點30分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_d32bad334898708429efb528bcdcb1d5",
@@ -3490,12 +4096,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/551799e1d9eee.jpg",
+    "category": "生活應用",
     "code": "1152C8003",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 24,
-    "schedule": "每星期四 晚上 7點0分~9點30分"
+    "schedule": "每星期四 晚上 7點0分~9點30分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_ae05784b44458fdefefd3a349ad74e86",
@@ -3512,12 +4122,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/69b81a44e76fd.jpg",
+    "category": "生活應用",
     "code": "1152C8004",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期四 晚上 7點0分~9點30分"
+    "schedule": "每星期四 晚上 7點0分~9點30分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_f64216beaa4cd78eccac05d9795a7608",
@@ -3534,12 +4148,15 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/",
+    "category": "生活應用",
     "code": "1152C8009",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
-    "quota": 20,
-    "schedule": "每星期四 晚上 7點0分~9點30分"
+    "quota": 30,
+    "schedule": "每星期四 晚上 7點0分~9點30分",
+    "location": "信義社大",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_6eaeefc7486fadeff8f1fda153bf8d19",
@@ -3556,34 +4173,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/56fb2d5c10d5c.jpg",
+    "category": "烹飪美食",
     "code": "1152C9007",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
-    "quota": 40,
-    "schedule": "每星期四 晚上 7點0分~9點30分"
-  },
-  {
-    "id": "xinyi_1350ddd7a66093261ccfd87a29192e96",
-    "school": "xinyi",
-    "uHash": "1350ddd7a66093261ccfd87a29192e96",
-    "name": "咖啡達人-萃取、烘豆、產地",
-    "teacher": "林麗菽",
-    "semester": "115-秋季班",
-    "area": "信義",
-    "startDate": "2026-09-03",
-    "dayOfWeek": 4,
-    "timeSlot": "evening",
-    "hasVideo": false,
-    "isMixed": false,
-    "status": "open",
-    "imageUrl": "images_course/xy/thumb/69bfbb8479eb3.png",
-    "code": "1152C9011",
-    "credits": 3,
-    "fee": 3000,
-    "weeks": 18,
-    "quota": 30,
-    "schedule": "每星期四 晚上 7點0分~9點30分"
+    "quota": 99,
+    "schedule": "每星期四 晚上 7點0分~9點30分",
+    "location": "信義社大 國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "停招"
   },
   {
     "id": "xinyi_9a19d0ef1503aefbf8bfb179b505455b",
@@ -3600,12 +4199,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/69c4cf968884f.jpg",
+    "category": "知性成長與人文自然",
     "code": "1152A3001",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期五 下午 2點30分~5點0分"
+    "schedule": "每星期五 下午 2點30分~5點0分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_f503b16ff5d722b47fe3f639386d30fa",
@@ -3622,12 +4225,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "images_course/xy/thumb/5e78e395abb40.jpg",
+    "category": "知性成長與人文自然",
     "code": "1152B2040",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 33,
-    "schedule": "每星期五 下午 2點0分~5點0分"
+    "schedule": "每星期五 下午 2點0分~5點0分",
+    "location": "校外 校外教室或集合地點",
+    "address": "若開學前三天未收到簡訊通知，請與辦公室聯絡02-87897316",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "xinyi_81d71609230fca3d945a3dd1bcaa455e",
@@ -3644,12 +4251,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/69c5f54f167f3.JPG",
+    "category": "美術美學",
     "code": "1152C3025",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
-    "quota": 30,
-    "schedule": "每星期五 下午 2點30分~5點0分"
+    "quota": 99,
+    "schedule": "每星期五 下午 2點30分~5點0分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "停招"
   },
   {
     "id": "xinyi_dfad5f66fa3fd53dcd0c6c7b899a9c1b",
@@ -3666,12 +4277,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/69c448bb2c413.jpg",
+    "category": "樂器演奏",
     "code": "1152C4009",
-    "credits": 3,
-    "fee": 3000,
-    "weeks": 18,
+    "credits": 2,
+    "fee": 2000,
+    "weeks": 12,
     "quota": 30,
-    "schedule": "每星期五 下午 2點30分~5點0分"
+    "schedule": "每星期五 下午 14點30分~17點0分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_8708c19c05105a29a6e3d244b470f1c2",
@@ -3688,12 +4303,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/69d3c9f04071e.png",
+    "category": "工藝生活美學",
     "code": "1152C8002",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
-    "quota": 30,
-    "schedule": "每星期五 下午 2點30分~5點0分"
+    "quota": 99,
+    "schedule": "每星期五 下午 2點30分~5點0分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "停招"
   },
   {
     "id": "xinyi_b06a8778ae9b66283ddb9e84aa0046ee",
@@ -3710,12 +4329,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/5f5e3324a4b68.jpg",
+    "category": "烹飪美食",
     "code": "1152C9002",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 20,
-    "schedule": "每星期五 下午 2點30分~5點0分"
+    "schedule": "每星期五 下午 2點30分~5點0分",
+    "location": "信義社大 國中忠孝2樓烹飪教室",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_0ad85302f483436c3095554245a9a03c",
@@ -3732,12 +4355,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "images_course/xy/thumb/67e00953dcfe2.jpg",
+    "category": "知性成長與人文自然",
     "code": "1152B2004",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期五 早上 8點30分~11點30分"
+    "schedule": "每星期五 早上 8點30分~11點30分",
+    "location": "校外 校外教室或集合地點",
+    "address": "若開學前三天未收到簡訊通知，請與辦公室聯絡02-87897316",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "xinyi_561a8ee4749d02eabca57ab04e492463",
@@ -3754,12 +4381,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "images_course/xy/thumb/",
+    "category": "知性成長與人文自然",
     "code": "1152B2007",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 22,
-    "schedule": "每星期五 早上 9點0分~11點30分"
+    "schedule": "每星期五 早上 9點0分~11點30分",
+    "location": "校外 校外教室或集合地點",
+    "address": "若開學前三天未收到簡訊通知，請與辦公室聯絡02-87897316",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "xinyi_b1e8b0e55d7a9c7e9234725d72c724ef",
@@ -3776,12 +4407,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/6241a5f180330.jpg",
+    "category": "知性成長與人文自然",
     "code": "1152B2015",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
-    "quota": 23,
-    "schedule": "每星期五 早上 9點0分~12點0分"
+    "quota": 99,
+    "schedule": "每星期五 早上 9點0分~12點0分",
+    "location": "校外 第一週校內",
+    "address": "台北市信義區松仁路158巷1號",
+    "enrollmentStatus": "停招"
   },
   {
     "id": "xinyi_e5399a3f051aea912c2b7f422b963e48",
@@ -3798,12 +4433,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "images_course/xy/thumb/5e7ca5be721b9.jpg",
+    "category": "知性成長與人文自然",
     "code": "1152B2017",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期五 早上 9點0分~12點0分"
+    "schedule": "每星期五 早上 9點0分~12點0分",
+    "location": "校外 第一週校內",
+    "address": "台北市信義區松仁路158巷1號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "xinyi_b3444ec0d65d8e84e881e9cffba83c16",
@@ -3820,12 +4459,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/69bf97c6b47de.jpg",
+    "category": "知性成長與人文自然",
     "code": "1152B2027",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 35,
-    "schedule": "每星期五 早上 9點0分~12點10分"
+    "schedule": "每星期五 早上 9點0分~12點10分",
+    "location": "校外 校外教室或集合地點",
+    "address": "若開學前三天未收到簡訊通知，請與辦公室聯絡02-87897316",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_ee49c7b6b0b17d4451e1c1e0ffdd1d01",
@@ -3842,12 +4485,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/69fc7b61bc03b.jpeg",
+    "category": "在地遊學",
     "code": "1152B2031",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 25,
-    "schedule": "每星期五 早上 9點30分~12點0分"
+    "schedule": "每星期五 早上 9點30分~12點0分",
+    "location": "校外 第一週校內",
+    "address": "台北市信義區松仁路158巷1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_cdea2d1fe454dc253139816b21dc3014",
@@ -3864,12 +4511,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "images_course/xy/thumb/69bcf393e9d2f.jpg",
+    "category": "書畫藝術",
     "code": "1152A1006",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 20,
-    "schedule": "每星期五 晚上 7點0分~9點30分"
+    "schedule": "每星期五 晚上 7點0分~9點30分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "xinyi_a7d773f9348a1c5d172da89cce0a7ad6",
@@ -3886,12 +4537,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/64f29e0d70e0a.jpg",
+    "category": "生活應用",
     "code": "1152A2002",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
-    "quota": 30,
-    "schedule": "每星期五 晚上 7點0分~9點30分"
+    "quota": 99,
+    "schedule": "每星期五 晚上 7點0分~9點30分",
+    "location": "信義社大 國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "停招"
   },
   {
     "id": "xinyi_3f906ce0bb0f03ccde365b02d526058e",
@@ -3908,12 +4563,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/69d3567901f21.jpg",
+    "category": "工藝生活美學",
     "code": "1152B2044",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 25,
-    "schedule": "每星期五 晚上 7點0分~9點30分"
+    "schedule": "每星期五 晚上 7點0分~9點30分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_de051825bba1903e43bf0e362f105b02",
@@ -3930,12 +4589,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/542276a63735e.JPG",
+    "category": "英語",
     "code": "1152C2009",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期五 晚上 7點0分~9點30分"
+    "schedule": "每星期五 晚上 7點0分~9點30分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_7d2afb6067ad5ceb5979a2ab4fbe4a64",
@@ -3952,12 +4615,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/",
+    "category": "日語",
     "code": "1152C2017",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期五 晚上 7點0分~9點30分"
+    "schedule": "每星期五 晚上 7點0分~9點30分",
+    "location": "信義社大 國中仁愛1樓801",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_900d09bae18ec28e6cc1abb1a63b1c3b",
@@ -3974,12 +4641,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/69b3e796d2ace.png",
+    "category": "其他語言",
     "code": "1152C2019",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
-    "quota": 30,
-    "schedule": "每星期三 晚上 7點0分~9點30分"
+    "quota": 99,
+    "schedule": "每星期三 晚上 7點0分~9點30分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "停招"
   },
   {
     "id": "xinyi_b1166b018f392722684c7a3f64acd39b",
@@ -3996,12 +4667,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/68c3bf53748e8.jpg",
+    "category": "工藝生活美學",
     "code": "1152C3008",
-    "credits": 3,
-    "fee": 3000,
-    "weeks": 18,
+    "credits": 2,
+    "fee": 2000,
+    "weeks": 12,
     "quota": 30,
-    "schedule": "每星期五 晚上 7點0分~9點30分"
+    "schedule": "每星期五 晚上 7點0分~9點30分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_34d70f37c2b62cc1e0219de88ffb614c",
@@ -4018,12 +4693,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/68d5d9a394735.jpg",
+    "category": "美術美學",
     "code": "1152C3012",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 25,
-    "schedule": "每星期五 晚上 7點0分~9點30分"
+    "schedule": "每星期五 晚上 7點0分~9點30分",
+    "location": "信義社大 國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_5ae3fcf03ac48c0278261ca99fe42134",
@@ -4040,12 +4719,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "images_course/xy/thumb/5e78f3c4b0e3c.jpg",
+    "category": "工藝生活美學",
     "code": "1152C3021",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期五 晚上 7點0分~9點30分"
+    "schedule": "每星期五 晚上 7點0分~9點30分",
+    "location": "信義社大 國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "xinyi_d9089e448efa6ddf370a2832f86f6441",
@@ -4062,12 +4745,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/59cb02be117c5.jpg",
+    "category": "樂器演奏",
     "code": "1152C4016",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 25,
-    "schedule": "每星期五 晚上 7點0分~9點30分"
+    "schedule": "每星期五 晚上 7點0分~9點30分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_9de497f68b4c0ab450ded352b956a864",
@@ -4084,12 +4771,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/604f754794b38.jpg",
+    "category": "演唱表演",
     "code": "1152C4017",
-    "credits": 3,
-    "fee": 3000,
-    "weeks": 18,
+    "credits": 2,
+    "fee": 2000,
+    "weeks": 12,
     "quota": 25,
-    "schedule": "每星期五 晚上 7點0分~9點30分"
+    "schedule": "每星期五 晚上 7點0分~9點30分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_0ebe3f6ba753c43271596ba6f79fb310",
@@ -4106,12 +4797,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/5412fceaca8c4.jpg",
+    "category": "演唱表演",
     "code": "1152C4018",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 60,
-    "schedule": "每星期五 晚上 7點0分~9點30分"
+    "schedule": "每星期五 晚上 7點0分~9點30分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_ca57230ba9971979f54fd30f7d392466",
@@ -4128,12 +4823,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/65fcd9dc09ba7.jpg",
+    "category": "演唱表演",
     "code": "1152C4021",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 25,
-    "schedule": "每星期五 晚上 7點0分~9點30分"
+    "schedule": "每星期五 晚上 7點0分~9點30分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_0dd28dc05509a17d634fb8f9683b698b",
@@ -4150,12 +4849,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/5427a4bd8adf6.jpg",
+    "category": "樂器演奏",
     "code": "1152C4022",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 25,
-    "schedule": "每星期五 晚上 7點0分~9點30分"
+    "schedule": "每星期五 晚上 7點0分~9點30分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_4edc70559a83f96e0d37f6b34c6d5ca6",
@@ -4172,12 +4875,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/69c1347b9d3a2.jpg",
+    "category": "樂器演奏",
     "code": "1152C4023",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
-    "quota": 25,
-    "schedule": "每星期五 晚上 7點0分~9點30分"
+    "quota": 99,
+    "schedule": "每星期五 晚上 7點0分~9點30分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "停招"
   },
   {
     "id": "xinyi_e509fbc4ed8431c689c2053865be2b71",
@@ -4194,12 +4901,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/69bd050bcab4f.jpeg",
+    "category": "影像藝術",
     "code": "1152C5004",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
-    "quota": 30,
-    "schedule": "每星期五 晚上 7點0分~9點30分"
+    "quota": 99,
+    "schedule": "每星期五 晚上 7點0分~9點30分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "停招"
   },
   {
     "id": "xinyi_cc24c9fdbaa0660e4ea7d371be57ec23",
@@ -4216,12 +4927,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/54367d4f9288b.JPG",
+    "category": "舞蹈藝術",
     "code": "1152C6017",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期五 晚上 7點0分~9點30分"
+    "schedule": "每星期五 晚上 7點0分~9點30分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_05d951628b427b0c936a521ae8cb10c2",
@@ -4238,12 +4953,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/66163187a0929.jpeg",
+    "category": "舞蹈藝術",
     "code": "1152C6019",
-    "credits": 3,
-    "fee": 3000,
-    "weeks": 18,
+    "credits": 2,
+    "fee": 2000,
+    "weeks": 12,
     "quota": 22,
-    "schedule": "每星期五 晚上 7點0分~9點30分"
+    "schedule": "每星期五 晚上 7點0分~9點30分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_48bb532c75debd59611eb48bbd50c1bc",
@@ -4260,12 +4979,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/",
+    "category": "舞蹈藝術",
     "code": "1152C6020",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 26,
-    "schedule": "每星期五 晚上 7點0分~9點30分"
+    "schedule": "每星期五 晚上 7點0分~9點30分",
+    "location": "信義社大 國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_d27f3266ec35b61fc5fa00709ed7002f",
@@ -4282,12 +5005,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/69c522cfda62a.jpg",
+    "category": "舞蹈藝術",
     "code": "1152C6024",
-    "credits": 3,
-    "fee": 3000,
-    "weeks": 18,
+    "credits": 2,
+    "fee": 2000,
+    "weeks": 12,
     "quota": 22,
-    "schedule": "每星期五 晚上 7點0分~9點30分"
+    "schedule": "每星期五 晚上 7點0分~9點30分",
+    "location": "信義社大 國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_c0f86efdac0c3a85c7991f2ce80af190",
@@ -4304,12 +5031,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "images_course/xy/thumb/57f777d254e6b.jpg",
+    "category": "養生保健",
     "code": "1152C7007",
     "credits": 2,
     "fee": 2000,
     "weeks": 18,
     "quota": 25,
-    "schedule": "每星期五 晚上 7點0分~8點50分"
+    "schedule": "每星期五 晚上 7點0分~8點50分",
+    "location": "校外 松山文創園區",
+    "address": "11072台北市信義區光復南路133號_藝趣空間(E201)",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "xinyi_8aaff35e5145d3bcf591d2238939e271",
@@ -4326,12 +5057,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/66ec18c686c0d.jpg",
+    "category": "養生保健",
     "code": "1152C7018",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期五 晚上 7點0分~9點30分"
+    "schedule": "每星期五 晚上 7點0分~9點30分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_19023e9ed023cc59aaa7a078a6fabe43",
@@ -4348,12 +5083,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/551f3fe41143f.JPG",
+    "category": "養生保健",
     "code": "1152C7020",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 22,
-    "schedule": "每星期五 晚上 7點0分~9點30分"
+    "schedule": "每星期五 晚上 7點0分~9點30分",
+    "location": "信義社大 國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_de5716d51e85cd4c00c283cda8df0285",
@@ -4370,12 +5109,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/67e02445b7b7f.jpg",
+    "category": "生活應用",
     "code": "1152C8010",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 25,
-    "schedule": "每星期五 晚上 7點0分~9點30分"
+    "schedule": "每星期五 晚上 7點0分~9點30分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_e38d8b0f1846f880354af5dfde90407a",
@@ -4392,34 +5135,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/65e8757f7826b.jpeg",
+    "category": "烹飪美食",
     "code": "1152C9005",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 25,
-    "schedule": "每星期五 晚上 7點0分~9點30分"
-  },
-  {
-    "id": "xinyi_30d7c172564b0a6a666cb326847b652a",
-    "school": "xinyi",
-    "uHash": "30d7c172564b0a6a666cb326847b652a",
-    "name": "五星限定西點麵包",
-    "teacher": "湯尼",
-    "semester": "115-秋季班",
-    "area": "信義",
-    "startDate": "2026-09-04",
-    "dayOfWeek": 5,
-    "timeSlot": "evening",
-    "hasVideo": false,
-    "isMixed": false,
-    "status": "full",
-    "imageUrl": "images_course/xy/thumb/58c516520be84.jpg",
-    "code": "1152C9009",
-    "credits": 3,
-    "fee": 3000,
-    "weeks": 12,
-    "quota": 20,
-    "schedule": "每星期五 晚上 7點0分~9點30分"
+    "schedule": "每星期五 晚上 7點0分~9點30分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_6ea4af0f748da57c5cc89670deab0454",
@@ -4436,12 +5161,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/69c34cda06942.jpg",
+    "category": "知性成長與人文自然",
     "code": "1152B2036",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 28,
-    "schedule": "每星期六 下午 2點0分~5點0分"
+    "schedule": "每星期六 下午 2點0分~5點0分",
+    "location": "校外 校外教室或集合地點",
+    "address": "若開學前三天未收到簡訊通知，請與辦公室聯絡02-87897316",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_83ec6379edcca236f300665ef9c43185",
@@ -4458,19 +5187,23 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "images_course/xy/thumb/6507c6fd18a69.jpeg",
+    "category": "美術美學",
     "code": "1152B2038",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期六 下午 2點0分~5點0分"
+    "schedule": "每星期六 下午 2點0分~5點0分",
+    "location": "校外 第一週校內",
+    "address": "台北市信義區松仁路158巷1號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "xinyi_1915541a1e3f01370a712692b8585fe7",
     "school": "xinyi",
     "uHash": "1915541a1e3f01370a712692b8585fe7",
     "name": "打氣經絡拳-週六",
-    "teacher": "賴素",
+    "teacher": "yun",
     "semester": "115-秋季班",
     "area": "信義",
     "startDate": "2026-09-05",
@@ -4480,12 +5213,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "images_course/xy/thumb/5436503885307.JPG",
+    "category": "養生保健",
     "code": "1152C7004",
-    "credits": 3,
-    "fee": 3000,
-    "weeks": 18,
+    "credits": 2,
+    "fee": 2000,
+    "weeks": 12,
     "quota": 22,
-    "schedule": "每星期六 下午 2點0分~5點0分"
+    "schedule": "每星期六 下午 2點0分~5點0分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "xinyi_12f8fff30cc1d6878ee61c078c7ad850",
@@ -4502,12 +5239,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/",
+    "category": "知性成長與人文自然",
     "code": "1152A1002",
     "credits": 2,
     "fee": 2000,
     "weeks": 12,
     "quota": 30,
-    "schedule": "每星期六 早上 9點0分~11點30分"
+    "schedule": "每星期六 早上 9點0分~11點30分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_d0e8b0b884a39b2506fd3e3a4a42c24f",
@@ -4524,12 +5265,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/",
+    "category": "知性成長與人文自然",
     "code": "1152B2025",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 25,
-    "schedule": "每星期六 早上 9點0分~12點0分"
+    "schedule": "每星期六 早上 9點0分~12點0分",
+    "location": "校外 第一週校內",
+    "address": "台北市信義區松仁路158巷1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_1fbe9c31989551d8316b678c711a3452",
@@ -4546,12 +5291,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "images_course/xy/thumb/6601b05758b74.jpg",
+    "category": "知性成長與人文自然",
     "code": "1152B2026",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期六 早上 9點0分~12點0分"
+    "schedule": "每星期六 早上 9點0分~12點0分",
+    "location": "校外 校外教室或集合地點",
+    "address": "若開學前三天未收到簡訊通知，請與辦公室聯絡02-87897316",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "xinyi_463048b723cdc1b57fca42dec61a8103",
@@ -4568,12 +5317,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "images_course/xy/thumb/69c343a0ace7c.jpg",
+    "category": "知性成長與人文自然",
     "code": "1152B2032",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 28,
-    "schedule": "每星期六 早上 9點30分~12點30分"
+    "schedule": "每星期六 早上 9點30分~12點30分",
+    "location": "校外 校外教室或集合地點",
+    "address": "若開學前三天未收到簡訊通知，請與辦公室聯絡02-87897316",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "xinyi_2a7cf4ad8de7eb7b6dd797a57440c53e",
@@ -4590,12 +5343,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/",
+    "category": "知性成長與人文自然",
     "code": "1152B2050",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 22,
-    "schedule": "每星期六 早上 9點30分~12點10分"
+    "schedule": "每星期六 早上 9點30分~12點10分",
+    "location": "校外 校外教室或集合地點",
+    "address": "若開學前三天未收到簡訊通知，請與辦公室聯絡02-87897316",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_583b8035cbd0962f3bdaccf34597406a",
@@ -4612,12 +5369,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/69aefe7293095.jpg",
+    "category": "資訊科技",
     "code": "1152C1001",
     "credits": 2,
     "fee": 2000,
     "weeks": 12,
-    "quota": 30,
-    "schedule": "每星期六 早上 9點30分~12點10分"
+    "quota": 99,
+    "schedule": "每星期六 早上 9點30分~12點10分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "停招"
   },
   {
     "id": "xinyi_01358e920f1bcf75af34a2ebfa2a68e0",
@@ -4634,12 +5395,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/5b7e5ace96864.jpg",
+    "category": "工藝生活美學",
     "code": "1152C3005",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期六 早上 9點0分~11點30分"
+    "schedule": "每星期六 早上 9點0分~11點30分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_2ad8a44157aa41270b2e5c1ca460bdf6",
@@ -4656,12 +5421,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/630da4ec49c8d.jpg",
+    "category": "樂器演奏",
     "code": "1152C4004",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期六 早上 9點0分~11點30分"
+    "schedule": "每星期六 早上 9點0分~11點30分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_ee4a7b7802983198ab9700ac8b0cc32f",
@@ -4678,12 +5447,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/",
+    "category": "樂器演奏",
     "code": "1152C4005",
     "credits": 2,
     "fee": 2000,
     "weeks": 12,
     "quota": 25,
-    "schedule": "每星期六 早上 9點0分~11點30分"
+    "schedule": "每星期六 早上 9點0分~11點30分",
+    "location": "信義社大 12週",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_db508c7f315a0fd170ef8ca6558ac03e",
@@ -4700,12 +5473,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/642142daa6c65.jpg",
+    "category": "樂器演奏",
     "code": "1152C4006",
     "credits": 2,
     "fee": 2000,
     "weeks": 12,
     "quota": 20,
-    "schedule": "每星期六 早上 9點0分~11點30分"
+    "schedule": "每星期六 早上 9點0分~11點30分",
+    "location": "信義社大 國中仁愛3樓810",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_99a6350d6ff265a99a250cb83209c68c",
@@ -4722,12 +5499,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/69c0d6fff3833.jpg",
+    "category": "演唱表演",
     "code": "1152C4007",
-    "credits": 3,
-    "fee": 3000,
-    "weeks": 18,
+    "credits": 2,
+    "fee": 2000,
+    "weeks": 12,
     "quota": 20,
-    "schedule": "每星期六 早上 9點0分~11點30分"
+    "schedule": "每星期六 早上 9點0分~11點30分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_14d1047f6935d91d790b50978bea5882",
@@ -4744,12 +5525,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "images_course/xy/thumb/6148055b78fa5.jpg",
+    "category": "養生保健",
     "code": "1152C6002",
     "credits": 2,
     "fee": 2000,
     "weeks": 12,
     "quota": 22,
-    "schedule": "每星期六 早上 9點0分~11點30分"
+    "schedule": "每星期六 早上 9點0分~11點30分",
+    "location": "信義社大 12週",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "xinyi_2535c14f78d65fd16343eeb3ec2d09d9",
@@ -4766,12 +5551,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/",
+    "category": "舞蹈藝術",
     "code": "1152C6003",
     "credits": 2,
     "fee": 2000,
     "weeks": 12,
     "quota": 30,
-    "schedule": "每星期六 早上 9點0分~11點30分"
+    "schedule": "每星期六 早上 9點0分~11點30分",
+    "location": "信義社大 國中仁愛樓地下室A",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_d4867f8c91ba2e1970e424b82db1e211",
@@ -4788,12 +5577,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/68de9301833a6.JPG",
+    "category": "舞蹈藝術",
     "code": "1152C6004",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 25,
-    "schedule": "每星期六 早上 9點0分~11點30分"
+    "schedule": "每星期六 早上 9點0分~11點30分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_c293378383fa5e16da2aeb06c959cf61",
@@ -4810,12 +5603,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/",
+    "category": "舞蹈藝術",
     "code": "1152C6005",
     "credits": 2,
     "fee": 2000,
     "weeks": 12,
     "quota": 30,
-    "schedule": "每星期六 早上 9點0分~11點30分"
+    "schedule": "每星期六 早上 9點0分~11點30分",
+    "location": "信義社大 國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_d573355653a5438d75e4bfc98acd5ffc",
@@ -4832,12 +5629,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/5a96d2743dd3d.JPG",
+    "category": "養生保健",
     "code": "1152C7001",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 40,
-    "schedule": "每星期六 早上 9點0分~11點30分"
+    "schedule": "每星期六 早上 9點0分~11點30分",
+    "location": "信義社大 國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_2b23b71ad861f8045e3404165ba26853",
@@ -4854,12 +5655,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "images_course/xy/thumb/69b6a6b1cf9f5.jpg",
+    "category": "知性成長與人文自然",
     "code": "1153B2005",
     "credits": 1,
     "fee": 1000,
     "weeks": 6,
     "quota": 22,
-    "schedule": "每星期一 下午 3點30分~6點0分"
+    "schedule": "每星期一 下午 3點30分~6點0分",
+    "location": "校外 校外教室或集合地點",
+    "address": "若開學前三天未收到簡訊通知，請與辦公室聯絡02-87897316",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "xinyi_c0b5fcfb95a29754c0f3570d2f815c0d",
@@ -4876,12 +5681,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/69be9c981d3f8.jpg",
+    "category": "生活應用",
     "code": "1153A2001",
     "credits": 1,
     "fee": 1000,
     "weeks": 6,
     "quota": 30,
-    "schedule": "每星期一 下午 2點30分~5點0分"
+    "schedule": "每星期一 下午 2點30分~5點0分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "停招"
   },
   {
     "id": "xinyi_17416f367469851bd7116ae4121b10aa",
@@ -4898,12 +5707,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/551a3f021a468.jpg",
+    "category": "樂器演奏",
     "code": "1153C4015",
     "credits": 1,
     "fee": 1000,
     "weeks": 6,
     "quota": 25,
-    "schedule": "每星期一 晚上 7點0分~9點30分"
+    "schedule": "每星期一 晚上 7點0分~9點30分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "停招"
   },
   {
     "id": "xinyi_1845f86aa4e1a5981d72d221b2c75049",
@@ -4920,12 +5733,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/6a3ab318564e0.jpg",
+    "category": "資訊科技",
     "code": "1153C1002",
     "credits": 1,
     "fee": 1000,
     "weeks": 6,
     "quota": 30,
-    "schedule": "每星期一 晚上 7點0分~9點30分"
+    "schedule": "每星期一 晚上 7點0分~9點30分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_cbad96decef276f596428dc31b45235d",
@@ -4942,12 +5759,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/",
+    "category": "日語",
     "code": "1153C2001",
     "credits": 1,
     "fee": 1000,
     "weeks": 6,
     "quota": 25,
-    "schedule": "每星期一 晚上 7點0分~9點30分"
+    "schedule": "每星期一 晚上 7點0分~9點30分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "停招"
   },
   {
     "id": "xinyi_ba40210ba19802410d90c25fbd72b79c",
@@ -4964,12 +5785,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/NONE",
+    "category": "日語",
     "code": "1153C2006",
     "credits": 1,
     "fee": 1000,
     "weeks": 6,
     "quota": 30,
-    "schedule": "每星期一 晚上 7點0分~9點30分"
+    "schedule": "每星期一 晚上 7點0分~9點30分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_261079c2a9d87119c745c16d48cceb1e",
@@ -4986,12 +5811,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/69bbcf2280b7c.jpg",
+    "category": "樂器演奏",
     "code": "1153B2006",
     "credits": 1,
     "fee": 1000,
     "weeks": 6,
     "quota": 60,
-    "schedule": "每星期一 晚上 7點0分~9點30分"
+    "schedule": "每星期一 晚上 7點0分~9點30分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_71c8fced6a08ef88441ba779a3a39c70",
@@ -5008,12 +5837,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/5d8e39eedb697.jpg",
+    "category": "樂器演奏",
     "code": "1153C4006",
     "credits": 1,
     "fee": 1000,
     "weeks": 6,
     "quota": 25,
-    "schedule": "每星期一 晚上 7點0分~9點30分"
+    "schedule": "每星期一 晚上 7點0分~9點30分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_c72f67bda226daa74e73dbc9f686b54a",
@@ -5030,12 +5863,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/604f754794b38.jpg",
+    "category": "演唱表演",
     "code": "1153C4007",
     "credits": 1,
     "fee": 1000,
     "weeks": 6,
     "quota": 25,
-    "schedule": "每星期五 晚上 7點0分~9點30分"
+    "schedule": "每星期五 晚上 7點0分~9點30分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_53efdaae03875bc5ef723fcdd609aeb7",
@@ -5052,12 +5889,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/",
+    "category": "演唱表演",
     "code": "1153C4009",
     "credits": 1,
     "fee": 1000,
     "weeks": 6,
     "quota": 30,
-    "schedule": "每星期一 晚上 7點0分~9點30分"
+    "schedule": "每星期一 晚上 7點0分~9點30分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_49c3a3834e619ea118576f166f6ea9ff",
@@ -5074,12 +5915,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/",
+    "category": "舞蹈藝術",
     "code": "1153C6011",
     "credits": 1,
     "fee": 1000,
     "weeks": 6,
     "quota": 28,
-    "schedule": "每星期一 晚上 7點0分~9點30分"
+    "schedule": "每星期一 晚上 7點0分~9點30分",
+    "location": "信義社大 國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_59263b4bde5209a2b18a4d557f048433",
@@ -5096,12 +5941,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/6322f4d5c7756.jpg",
+    "category": "舞蹈藝術",
     "code": "1153C6013",
     "credits": 1,
     "fee": 1000,
     "weeks": 6,
     "quota": 23,
-    "schedule": "每星期一 晚上 7點0分~9點30分"
+    "schedule": "每星期一 晚上 7點0分~9點30分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_6d6435303c275f76cce5fcb2ffaa6fd8",
@@ -5118,12 +5967,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/669222f86fac9.jpg",
+    "category": "養生保健",
     "code": "1153C7002",
     "credits": 1,
     "fee": 1000,
     "weeks": 6,
     "quota": 25,
-    "schedule": "每星期一 晚上 7點0分~9點30分"
+    "schedule": "每星期一 晚上 7點0分~9點30分",
+    "location": "信義社大 國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "停招"
   },
   {
     "id": "xinyi_5352ba1b1e1038aa691ab3436c10039e",
@@ -5140,12 +5993,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/64253ee6c0402.jpg",
+    "category": "養生保健",
     "code": "1153C7005",
     "credits": 1,
     "fee": 1000,
     "weeks": 6,
     "quota": 30,
-    "schedule": "每星期一 晚上 7點0分~9點30分"
+    "schedule": "每星期一 晚上 7點0分~9點30分",
+    "location": "信義社大 國中活動中心4樓桌球教室",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_d4b2c81ad75e0739de3f7768153fa5e7",
@@ -5162,6 +6019,7 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/58c8d01caf7d7.jpg",
+    "category": "養生保健",
     "code": "1153C7008",
     "credits": 1,
     "fee": 1000,
@@ -5169,7 +6027,9 @@
     "quota": 25,
     "enrolled": 0,
     "paid": 0,
-    "schedule": "每 晚上 7點0分~10點0分"
+    "schedule": "每 晚上 7點0分~10點0分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號"
   },
   {
     "id": "xinyi_f2df795e80f6ff7c75ccf161acfff5c5",
@@ -5186,12 +6046,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/",
+    "category": "瑜珈有氧",
     "code": "1153C7010",
     "credits": 1,
     "fee": 1000,
     "weeks": 6,
     "quota": 30,
-    "schedule": "每星期一 晚上 7點0分~9點30分"
+    "schedule": "每星期一 晚上 7點0分~9點30分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_a1fe8a8e39d6c9a40bbdb9b80df03f93",
@@ -5208,6 +6072,7 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/69ae6dfd48b2f.jpg",
+    "code": "",
     "credits": 1,
     "fee": 1000,
     "weeks": 6,
@@ -5231,12 +6096,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/68da6499079a0.jpg",
+    "category": "瑜珈有氧",
     "code": "1153C6001",
     "credits": 1,
     "fee": 1000,
     "weeks": 6,
     "quota": 30,
-    "schedule": "每星期二 下午 2點30分~5點0分"
+    "schedule": "每星期二 下午 2點30分~5點0分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "停招"
   },
   {
     "id": "xinyi_5609d54330cff46b95ed6a6e24b1ca04",
@@ -5253,12 +6122,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/69c7e1fe02fd2.jpg",
+    "category": "工藝生活美學",
     "code": "1153C3001",
     "credits": 1,
     "fee": 1000,
     "weeks": 6,
     "quota": 25,
-    "schedule": "每星期二 下午 2點30分~5點0分"
+    "schedule": "每星期二 下午 2點30分~5點0分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_60baaa2a85172181e7a70baa6695d30f",
@@ -5275,12 +6148,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/68d6421f803f9.png",
+    "category": "資訊科技",
     "code": "1153C1003",
     "credits": 1,
     "fee": 1000,
     "weeks": 6,
     "quota": 30,
-    "schedule": "每星期二 晚上 7點0分~9點30分"
+    "schedule": "每星期二 晚上 7點0分~9點30分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_f96bc697729046fcbb763d16d5a4f430",
@@ -5297,12 +6174,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/69fc7acf645f8.jpeg",
+    "category": "烹飪美食",
     "code": "1153C9005",
     "credits": 1,
     "fee": 1000,
     "weeks": 6,
     "quota": 30,
-    "schedule": "每星期二 晚上 7點0分~9點30分"
+    "schedule": "每星期二 晚上 7點0分~9點30分",
+    "location": "信義社大 國中科學2樓烹飪教室",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_6578f0b71e8fc5acb5594e13bbee7d44",
@@ -5319,12 +6200,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/69cbc0656629d.jpg",
+    "category": "烹飪美食",
     "code": "1153C9004",
     "credits": 1,
     "fee": 1000,
     "weeks": 6,
     "quota": 30,
-    "schedule": "每星期二 晚上 7點0分~9點30分"
+    "schedule": "每星期二 晚上 7點0分~9點30分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "停招"
   },
   {
     "id": "xinyi_a19b295d4c6e5e31d62d22d73613370e",
@@ -5341,6 +6226,7 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/",
+    "category": "養生保健",
     "code": "1153C7011",
     "credits": 1,
     "fee": 1000,
@@ -5348,7 +6234,9 @@
     "quota": 22,
     "enrolled": 15,
     "paid": 15,
-    "schedule": "每星期二 晚上 7點0分~9點30分"
+    "schedule": "每星期二 晚上 7點0分~9點30分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號"
   },
   {
     "id": "xinyi_aff90e7ea43334965f8121379121d1ce",
@@ -5365,12 +6253,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/66461e8279411.jpg",
+    "category": "養生保健",
     "code": "1153C7003",
     "credits": 1,
     "fee": 1000,
     "weeks": 6,
     "quota": 30,
-    "schedule": "每星期二 晚上 7點0分~9點30分"
+    "schedule": "每星期二 晚上 7點0分~9點30分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_08072c5a9503c1eb89419583f974dc00",
@@ -5387,12 +6279,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/56efd0c4486a7.JPG",
+    "category": "舞蹈藝術",
     "code": "1153C6006",
     "credits": 1,
     "fee": 1000,
     "weeks": 6,
     "quota": 30,
-    "schedule": "每星期二 晚上 7點0分~9點30分"
+    "schedule": "每星期二 晚上 7點0分~9點30分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_2311be46376676c0dfe0ad76b44ba6a7",
@@ -5409,12 +6305,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/69a6fbf8b4a8b.jpg",
+    "category": "舞蹈藝術",
     "code": "1153C6003",
     "credits": 1,
     "fee": 1000,
     "weeks": 6,
     "quota": 30,
-    "schedule": "每星期二 晚上 7點0分~9點30分"
+    "schedule": "每星期二 晚上 7點0分~9點30分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_c3b399c6da9d0330504c905c7b491844",
@@ -5431,12 +6331,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/NONE",
+    "category": "演唱表演",
     "code": "1153C4010",
     "credits": 1,
     "fee": 1000,
     "weeks": 6,
     "quota": 25,
-    "schedule": "每星期二 晚上 7點0分~9點30分"
+    "schedule": "每星期二 晚上 7點0分~9點30分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_3ff17978b8c01e258459994614cd6ae3",
@@ -5453,12 +6357,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/5aa914d94d3d0.jpg",
+    "category": "演唱表演",
     "code": "1153C4004",
     "credits": 1,
     "fee": 1000,
     "weeks": 6,
     "quota": 50,
-    "schedule": "每星期二 晚上 7點0分~9點30分"
+    "schedule": "每星期二 晚上 7點0分~9點30分",
+    "location": "信義社大 國中力行4樓視聽教室2",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_76fa464ec31fbab7de0a8fc6332f8f75",
@@ -5475,12 +6383,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/NONE",
+    "category": "日語",
     "code": "1153C2009",
     "credits": 1,
     "fee": 1000,
     "weeks": 6,
     "quota": 30,
-    "schedule": "每星期二 晚上 7點0分~9點30分"
+    "schedule": "每星期二 晚上 7點0分~9點30分",
+    "location": "信義社大 國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "停招"
   },
   {
     "id": "xinyi_35c85b3b4b6efb53fb2867d26cb8341e",
@@ -5497,12 +6409,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/6a3c04ba4082c.jpg",
+    "category": "英語",
     "code": "1153C2008",
     "credits": 1,
     "fee": 1000,
     "weeks": 6,
     "quota": 30,
-    "schedule": "每星期二 晚上 7點0分~9點30分"
+    "schedule": "每星期二 晚上 7點0分~9點30分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_a0081b98d41768dbe3f3ab173545d819",
@@ -5519,12 +6435,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/5b1e38efa7339.jpg",
+    "category": "樂器演奏",
     "code": "1153B2007",
     "credits": 1,
     "fee": 1000,
     "weeks": 6,
     "quota": 22,
-    "schedule": "每星期二 晚上 7點0分~9點30分"
+    "schedule": "每星期二 晚上 7點0分~9點30分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_59a10fca5d4a1f303c06cb6e60eb45f4",
@@ -5541,12 +6461,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/5e74d7a54d8de.jpg",
+    "category": "工藝生活美學",
     "code": "1153A3001",
     "credits": 1,
     "fee": 1000,
     "weeks": 6,
     "quota": 20,
-    "schedule": "每星期三 下午 2點30分~5點0分"
+    "schedule": "每星期三 下午 2點30分~5點0分",
+    "location": "信義社大 國中民主4樓美術教室1",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "停招"
   },
   {
     "id": "xinyi_61d87fce5fcde556fab17244b64c3374",
@@ -5563,12 +6487,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/632e8089ebca1.jpg",
+    "category": "日語",
     "code": "1153C2002",
     "credits": 1,
     "fee": 1000,
     "weeks": 6,
     "quota": 30,
-    "schedule": "每星期三 下午 2點30分~5點0分"
+    "schedule": "每星期三 下午 2點30分~5點0分",
+    "location": "信義社大 國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_171bfb0920fc3a28b97d708a0d5467b8",
@@ -5585,12 +6513,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/6232f766286f9.jpg",
+    "category": "養生保健",
     "code": "1153C7001",
     "credits": 1,
     "fee": 1000,
     "weeks": 6,
     "quota": 20,
-    "schedule": "每星期三 下午 2點30分~5點0分"
+    "schedule": "每星期三 下午 2點30分~5點0分",
+    "location": "信義社大 國中仁愛樓地下室C",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_56770ad710602840820e40a2dbba8d3f",
@@ -5607,12 +6539,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/5a30239469e9f.jpg",
+    "category": "樂器演奏",
     "code": "1153B2003",
     "credits": 1,
     "fee": 1000,
     "weeks": 6,
     "quota": 22,
-    "schedule": "每星期三 下午 2點30分~5點0分"
+    "schedule": "每星期三 下午 2點30分~5點0分",
+    "location": "信義社大 國中民主4樓家政教室2",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_4a806f493588aa4d55843cd2ea43b171",
@@ -5629,12 +6565,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "images_course/xy/thumb/6156910d813f7.jpg",
+    "category": "書畫藝術",
     "code": "1153A1001",
     "credits": 1,
     "fee": 1000,
     "weeks": 6,
     "quota": 20,
-    "schedule": "每星期三 下午 2點30分~5點0分"
+    "schedule": "每星期三 下午 2點30分~5點0分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "xinyi_9f0109dbee19105c17bef29704cb3985",
@@ -5651,12 +6591,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/65d2f60d7d8c1.jpeg",
+    "category": "樂器演奏",
     "code": "1153C4001",
     "credits": 1,
     "fee": 1000,
     "weeks": 6,
     "quota": 25,
-    "schedule": "每星期三 下午 2點30分~5點0分"
+    "schedule": "每星期三 下午 2點30分~5點0分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_4361504a3c56e954c1e9479f019fa94e",
@@ -5673,12 +6617,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/69fc8cd58b04e.jpeg",
+    "category": "在地遊學",
     "code": "1153B2004",
     "credits": 1,
     "fee": 1000,
     "weeks": 6,
     "quota": 30,
-    "schedule": "每星期三 下午 2點30分~5點0分"
+    "schedule": "每星期三 下午 2點30分~5點0分",
+    "location": "信義社大 國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "停招"
   },
   {
     "id": "xinyi_d66a2d57af4eef52f709e9105d9b7b9f",
@@ -5695,12 +6643,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/69d3b9a965a24.png",
+    "category": "在地遊學",
     "code": "1153B2008",
     "credits": 1,
     "fee": 1000,
     "weeks": 6,
     "quota": 30,
-    "schedule": "每星期三 早上 9點0分~11點30分"
+    "schedule": "每星期三 早上 9點0分~11點30分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_500ab0a03bffd4a2f4543d34d7cf7ecb",
@@ -5717,12 +6669,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/660185f3306dd.jpg",
+    "category": "知性成長與人文自然",
     "code": "1153B2001",
     "credits": 1,
     "fee": 1000,
     "weeks": 6,
     "quota": 30,
-    "schedule": "每星期三 早上 9點0分~12點0分"
+    "schedule": "每星期三 早上 9點0分~12點0分",
+    "location": "校外 校外教室或集合地點",
+    "address": "若開學前三天未收到簡訊通知，請與辦公室聯絡02-87897316",
+    "enrollmentStatus": "停招"
   },
   {
     "id": "xinyi_dd9fcf9a76ba198053dd970dd315b560",
@@ -5739,6 +6695,7 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/69c5513d39f97.png",
+    "code": "",
     "credits": 1,
     "fee": 1000,
     "weeks": 6,
@@ -5762,12 +6719,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/615680550ba49.jpg",
+    "category": "養生保健",
     "code": "1153C7006",
     "credits": 1,
     "fee": 1000,
     "weeks": 6,
     "quota": 30,
-    "schedule": "每星期三 晚上 7點0分~9點30分"
+    "schedule": "每星期三 晚上 7點0分~9點30分",
+    "location": "信義社大 國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "停招"
   },
   {
     "id": "xinyi_1603652c16f5572538e98c29ffa05653",
@@ -5784,12 +6745,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/677b7795dd796.jpg",
+    "category": "瑜珈有氧",
     "code": "1153C7009",
     "credits": 1,
     "fee": 1000,
     "weeks": 6,
     "quota": 22,
-    "schedule": "每星期三 晚上 7點0分~9點30分"
+    "schedule": "每星期三 晚上 7點0分~9點30分",
+    "location": "信義社大 12週",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_65ba3a3bfaed0d4f32d593e53926f022",
@@ -5806,12 +6771,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/542926b0a0be9.jpg",
+    "category": "瑜珈有氧",
     "code": "1153C7004",
     "credits": 1,
     "fee": 1000,
     "weeks": 6,
     "quota": 40,
-    "schedule": "每星期三 晚上 7點0分~9點30分"
+    "schedule": "每星期三 晚上 7點0分~9點30分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_f8ca5765fd119f78a7fe6c248f380a2b",
@@ -5828,12 +6797,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/67e41ccab23a5.jpg",
+    "category": "資訊科技",
     "code": "1153C1006",
     "credits": 1,
     "fee": 1000,
     "weeks": 6,
     "quota": 30,
-    "schedule": "每星期三 晚上 7點0分~9點30分"
+    "schedule": "每星期三 晚上 7點0分~9點30分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "停招"
   },
   {
     "id": "xinyi_e8427f986e5454a1700d30b1402c9ac5",
@@ -5850,12 +6823,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/65055fdb79d08.jpeg",
+    "category": "資訊科技",
     "code": "1153C1005",
     "credits": 1,
     "fee": 1000,
     "weeks": 6,
     "quota": 25,
-    "schedule": "每星期三 晚上 7點0分~9點30分"
+    "schedule": "每星期三 晚上 7點0分~9點30分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_b664678495dd1937f72200d881657fb6",
@@ -5872,12 +6849,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/",
+    "category": "日語",
     "code": "1153C2007",
     "credits": 1,
     "fee": 1000,
     "weeks": 6,
     "quota": 30,
-    "schedule": "每星期三 晚上 7點0分~9點30分"
+    "schedule": "每星期三 晚上 7點0分~9點30分",
+    "location": "信義社大 國中仁愛1樓801",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "停招"
   },
   {
     "id": "xinyi_74eae26cbf95fb36868c69617834bc5a",
@@ -5894,12 +6875,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/5c8b7bad9b81a.jpg",
+    "category": "瑜珈有氧",
     "code": "1153C6004",
     "credits": 1,
     "fee": 1000,
     "weeks": 6,
     "quota": 30,
-    "schedule": "每星期三 晚上 7點0分~9點30分"
+    "schedule": "每星期三 晚上 7點0分~9點30分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_b31b0e38e9b51f65373a43acc40bdd3b",
@@ -5916,12 +6901,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/66ebdcdb6293e.jpeg",
+    "category": "烹飪美食",
     "code": "1153C9003",
     "credits": 1,
     "fee": 1000,
     "weeks": 6,
     "quota": 30,
-    "schedule": "每星期三 晚上 7點0分~9點30分"
+    "schedule": "每星期三 晚上 7點0分~9點30分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_ec58081bb8ba092654e15046ed3470bd",
@@ -5938,12 +6927,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/67e3be57af7eb.jpg",
+    "category": "影像藝術",
     "code": "1153C5002",
     "credits": 1,
     "fee": 1000,
     "weeks": 6,
     "quota": 25,
-    "schedule": "每星期三 晚上 7點0分~9點30分"
+    "schedule": "每星期三 晚上 7點0分~9點30分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_b93dbfe208a86ab9f4bdc5d9cb4ef78b",
@@ -5960,12 +6953,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/69aee95ddd3b1.jpg",
+    "category": "舞蹈藝術",
     "code": "1153C6005",
     "credits": 1,
     "fee": 1000,
     "weeks": 6,
     "quota": 30,
-    "schedule": "每星期三 晚上 7點0分~9點30分"
+    "schedule": "每星期三 晚上 7點0分~9點30分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_27bd41cda1feb43f9ee806bf40a856c5",
@@ -5982,12 +6979,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/65d2f60d7d8c1.jpeg",
+    "category": "樂器演奏",
     "code": "1153C4003",
     "credits": 1,
     "fee": 1000,
     "weeks": 6,
     "quota": 25,
-    "schedule": "每星期三 晚上 7點0分~9點30分"
+    "schedule": "每星期三 晚上 7點0分~9點30分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_c7fdbe05bf5e0032ba58993eef1a08b2",
@@ -6004,12 +7005,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/57f7433478fdb.jpg",
+    "category": "其他語言",
     "code": "1153C2005",
     "credits": 1,
     "fee": 1000,
     "weeks": 6,
     "quota": 25,
-    "schedule": "每星期三 晚上 7點0分~9點30分"
+    "schedule": "每星期三 晚上 7點0分~9點30分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_ceb2918901271be1676218f1fbd2f775",
@@ -6026,12 +7031,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/66fd03c9d6406.jpeg",
+    "category": "英語",
     "code": "1153C2003",
     "credits": 1,
     "fee": 1000,
     "weeks": 6,
     "quota": 25,
-    "schedule": "每星期三 晚上 7點0分~9點30分"
+    "schedule": "每星期三 晚上 7點0分~9點30分",
+    "location": "信義社大 國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "停招"
   },
   {
     "id": "xinyi_3f205d169acef0e7560def9a08db4738",
@@ -6048,12 +7057,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/",
+    "category": "樂器演奏",
     "code": "1153C4014",
     "credits": 1,
     "fee": 1000,
     "weeks": 6,
     "quota": 25,
-    "schedule": "每星期三 晚上 7點0分~9點30分"
+    "schedule": "每星期三 晚上 7點0分~9點30分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "停招"
   },
   {
     "id": "xinyi_4d3fd946d50e5ddcca5da8012d0c24ac",
@@ -6070,12 +7083,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/6963b0707ee16.jpg",
+    "category": "資訊科技",
     "code": "1153C1001",
     "credits": 1,
     "fee": 1000,
     "weeks": 6,
     "quota": 30,
-    "schedule": "每星期四 下午 2點30分~5點0分"
+    "schedule": "每星期四 下午 2點30分~5點0分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "停招"
   },
   {
     "id": "xinyi_444e4408643fc44f8576db0edc3248e9",
@@ -6092,12 +7109,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "images_course/xy/thumb/68cea1a41fc35.jpg",
+    "category": "舞蹈藝術",
     "code": "1153C6002",
     "credits": 1,
     "fee": 1000,
     "weeks": 6,
     "quota": 22,
-    "schedule": "每星期四 下午 2點30分~5點0分"
+    "schedule": "每星期四 下午 2點30分~5點0分",
+    "location": "信義社大 國中力行2樓團體輔導室",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "xinyi_7ee30d144adbcbb15e76ddd28ef85b21",
@@ -6114,12 +7135,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/69fc91145f072.jpeg",
+    "category": "烹飪美食",
     "code": "1153C9001",
     "credits": 1,
     "fee": 1000,
     "weeks": 6,
     "quota": 30,
-    "schedule": "每星期四 下午 2點30分~5點0分"
+    "schedule": "每星期四 下午 2點30分~5點0分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_502f82c60a1a84b4f9a2cb53bb79eb2d",
@@ -6136,12 +7161,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/",
+    "category": "瑜珈有氧",
     "code": "1153C6015",
     "credits": 1,
     "fee": 1000,
     "weeks": 6,
     "quota": 30,
-    "schedule": "每星期四 下午 2點30分~5點0分"
+    "schedule": "每星期四 下午 2點30分~5點0分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_a43e117bc7d76bbf9ff8f90c934303bd",
@@ -6158,12 +7187,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/650ba1aa5a9e4.jpg",
+    "category": "在地遊學",
     "code": "1153B2002",
     "credits": 1,
     "fee": 1000,
     "weeks": 6,
     "quota": 30,
-    "schedule": "每星期四 早上 9點30分~12點30分"
+    "schedule": "每星期四 早上 9點30分~12點30分",
+    "location": "校外 第一週校內",
+    "address": "台北市信義區松仁路158巷1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_87bed2f4f72fbf0312634f629f6f6a45",
@@ -6180,12 +7213,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/69be42cb369a9.JPEG",
+    "category": "美術美學",
     "code": "1153C3002",
     "credits": 1,
     "fee": 1000,
     "weeks": 6,
     "quota": 30,
-    "schedule": "每星期四 晚上 7點0分~9點30分"
+    "schedule": "每星期四 晚上 7點0分~9點30分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_9d288feb5645f60120e1a5004d425fce",
@@ -6202,12 +7239,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/69bf92dbab752.png",
+    "category": "美術美學",
     "code": "1153C3003",
     "credits": 1,
     "fee": 1000,
     "weeks": 6,
     "quota": 25,
-    "schedule": "每星期四 晚上 7點0分~9點30分"
+    "schedule": "每星期四 晚上 7點0分~9點30分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_affe745f97fe8f111e3d27330070fbd1",
@@ -6224,12 +7265,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/67ea37bf16412.png",
+    "category": "養生保健",
     "code": "1153C7007",
     "credits": 1,
     "fee": 1000,
     "weeks": 6,
     "quota": 30,
-    "schedule": "每星期四 晚上 7點0分~9點30分"
+    "schedule": "每星期四 晚上 7點0分~9點30分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_2910be7171d4fe8d3adb63f72301620e",
@@ -6246,12 +7291,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/66e48ac66f873.jpeg",
+    "category": "日語",
     "code": "1153C2004",
     "credits": 1,
     "fee": 1000,
     "weeks": 6,
     "quota": 25,
-    "schedule": "每星期四 晚上 7點0分~9點30分"
+    "schedule": "每星期四 晚上 7點0分~9點30分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_13127881a3ce86fdc4832606bf6c4f4e",
@@ -6268,12 +7317,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/5aa914d94d3d0.jpg",
+    "category": "演唱表演",
     "code": "1153C4005",
     "credits": 1,
     "fee": 1000,
     "weeks": 6,
     "quota": 50,
-    "schedule": "每星期四 晚上 7點0分~9點30分"
+    "schedule": "每星期四 晚上 7點0分~9點30分",
+    "location": "信義社大 國中力行4樓視聽教室2",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_d1e5aeb8a7932ec3d7c1ca54f807d604",
@@ -6290,12 +7343,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/5f647ffbd19c3.jpg",
+    "category": "書畫藝術",
     "code": "1153A1003",
     "credits": 1,
     "fee": 1000,
     "weeks": 6,
     "quota": 25,
-    "schedule": "每星期四 晚上 7點0分~9點30分"
+    "schedule": "每星期四 晚上 7點0分~9點30分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_e1ab7d2ec2e829cc679d193be33093b6",
@@ -6312,12 +7369,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/69c41ee440ecd.jpg",
+    "category": "舞蹈藝術",
     "code": "1153C6012",
     "credits": 1,
     "fee": 1000,
     "weeks": 6,
     "quota": 25,
-    "schedule": "每星期四 晚上 7點0分~9點30分"
+    "schedule": "每星期四 晚上 7點0分~9點30分",
+    "location": "信義社大 國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_1ea1c59eeb8df13a27c3ad0553998a31",
@@ -6334,12 +7395,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/68da6499079a0.jpg",
+    "category": "瑜珈有氧",
     "code": "1153C6009",
     "credits": 1,
     "fee": 1000,
     "weeks": 6,
     "quota": 30,
-    "schedule": "每星期四 晚上 7點0分~9點30分"
+    "schedule": "每星期四 晚上 7點0分~9點30分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_ad02ea69867cd6a9d837ab680b2c9a94",
@@ -6356,12 +7421,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/6608e027884d7.JPG",
+    "category": "舞蹈藝術",
     "code": "1153C6007",
     "credits": 1,
     "fee": 1000,
     "weeks": 6,
     "quota": 35,
-    "schedule": "每星期四 晚上 7點0分~9點30分"
+    "schedule": "每星期四 晚上 7點0分~9點30分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_32275232e9fe4b3f22cf4e38a30dc175",
@@ -6378,12 +7447,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/69fc71ca8346a.jpeg",
+    "category": "烹飪美食",
     "code": "1153C9002",
     "credits": 1,
     "fee": 1000,
     "weeks": 6,
     "quota": 30,
-    "schedule": "每星期四 晚上 7點0分~9點30分"
+    "schedule": "每星期四 晚上 7點0分~9點30分",
+    "location": "校外 線上",
+    "address": "線上課程",
+    "enrollmentStatus": "停招"
   },
   {
     "id": "xinyi_c5601282062ad8cac7d059c54a472ed1",
@@ -6400,12 +7473,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "images_course/xy/thumb/69b6ac0c0f237.jpg",
+    "category": "資訊科技",
     "code": "1153C1004",
     "credits": 1,
     "fee": 1000,
     "weeks": 6,
     "quota": 25,
-    "schedule": "每星期四 晚上 7點0分~9點30分"
+    "schedule": "每星期四 晚上 7點0分~9點30分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "xinyi_6eef35ab86441d37783b3244917e5a9a",
@@ -6422,12 +7499,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/69c26bd5b353c.png",
+    "category": "知性成長與人文自然",
     "code": "1153A2002",
     "credits": 1,
     "fee": 1000,
     "weeks": 6,
     "quota": 30,
-    "schedule": "每星期四 晚上 7點0分~9點30分"
+    "schedule": "每星期四 晚上 7點0分~9點30分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "停招"
   },
   {
     "id": "xinyi_02e930303a1ba74da7af81a21794a733",
@@ -6444,12 +7525,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/69c4e8dae339a.jpg",
+    "category": "樂器演奏",
     "code": "1153C4013",
     "credits": 1,
     "fee": 1000,
     "weeks": 6,
     "quota": 30,
-    "schedule": "每星期四 晚上 7點0分~9點30分"
+    "schedule": "每星期四 晚上 7點0分~9點30分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_71ee69dc6104766fd90545a2e1f09eef",
@@ -6466,12 +7551,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/69d3c9683f129.png",
+    "category": "工藝生活美學",
     "code": "1153C8001",
     "credits": 1,
     "fee": 1000,
     "weeks": 6,
     "quota": 30,
-    "schedule": "每星期五 下午 2點30分~5點0分"
+    "schedule": "每星期五 下午 2點30分~5點0分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "停招"
   },
   {
     "id": "xinyi_2a8c2e4692b77158165d51e2a446341b",
@@ -6488,12 +7577,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/69c4fa6a7a70b.jpg",
+    "category": "樂器演奏",
     "code": "1153C4002",
     "credits": 1,
     "fee": 1000,
     "weeks": 6,
     "quota": 30,
-    "schedule": "每星期五 下午 2點30分~5點0分"
+    "schedule": "每星期五 下午 2點30分~5點0分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_8cc340ec601905c0e54260e0ec5dc654",
@@ -6510,12 +7603,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/69bcf32c86a38.jpg",
+    "category": "書畫藝術",
     "code": "1153A1002",
     "credits": 1,
     "fee": 1000,
     "weeks": 6,
-    "quota": 20,
-    "schedule": "每星期五 晚上 7點0分~9點30分"
+    "quota": 25,
+    "schedule": "每星期五 晚上 7點0分~9點30分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_f400e5a08e337c535936ced57d51294d",
@@ -6532,14 +7629,17 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/",
+    "category": "養生保健",
     "code": "1153C7012",
     "credits": 1,
     "fee": 1000,
     "weeks": 6,
     "quota": 22,
-    "enrolled": 12,
-    "paid": 12,
-    "schedule": "每星期五 晚上 7點0分~9點30分"
+    "enrolled": 14,
+    "paid": 14,
+    "schedule": "每星期五 晚上 7點0分~9點30分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號"
   },
   {
     "id": "xinyi_e496d869950079fcab0ce3478e35532c",
@@ -6556,12 +7656,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/",
+    "category": "養生保健",
     "code": "1153C7013",
     "credits": 1,
     "fee": 1000,
     "weeks": 6,
     "quota": 30,
-    "schedule": "每星期五 晚上 7點0分~9點30分"
+    "schedule": "每星期五 晚上 7點0分~9點30分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_97b7e036123f814b503c70287a98056f",
@@ -6578,12 +7682,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/",
+    "category": "日語",
     "code": "1153C2010",
     "credits": 1,
     "fee": 1000,
     "weeks": 6,
     "quota": 30,
-    "schedule": "每星期五 晚上 7點0分~10點0分"
+    "schedule": "每星期五 晚上 7點0分~10點0分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_fbabed96473710be7cf35300b6893299",
@@ -6600,6 +7708,7 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/69c102fe01490.PNG",
+    "code": "",
     "credits": 1,
     "fee": 1000,
     "weeks": 6,
@@ -6623,12 +7732,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/",
+    "category": "舞蹈藝術",
     "code": "1153C6010",
     "credits": 1,
     "fee": 1000,
     "weeks": 6,
     "quota": 28,
-    "schedule": "每星期五 晚上 7點0分~9點30分"
+    "schedule": "每星期五 晚上 7點0分~9點30分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_05e73f8fd66a4593511389a769bc66e0",
@@ -6645,12 +7758,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/54367d4f9288b.JPG",
+    "category": "舞蹈藝術",
     "code": "1153C6008",
     "credits": 1,
     "fee": 1000,
     "weeks": 6,
     "quota": 30,
-    "schedule": "每星期五 晚上 7點0分~9點30分"
+    "schedule": "每星期五 晚上 7點0分~9點30分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "停招"
   },
   {
     "id": "xinyi_c8346840146375e5d572a649a357319c",
@@ -6667,12 +7784,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/542159ef345eb.jpg",
+    "category": "演唱表演",
     "code": "1153C4008",
     "credits": 1,
     "fee": 1000,
     "weeks": 6,
     "quota": 50,
-    "schedule": "每星期五 晚上 7點0分~9點30分"
+    "schedule": "每星期五 晚上 7點0分~9點30分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "xinyi_b146b694cd485807007e8d13f163c17c",
@@ -6689,12 +7810,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/5427b71a9ebb3.jpg",
+    "category": "樂器演奏",
     "code": "1153C4011",
     "credits": 1,
     "fee": 1000,
     "weeks": 6,
     "quota": 25,
-    "schedule": "每星期五 晚上 7點0分~9點30分"
+    "schedule": "每星期五 晚上 7點0分~9點30分",
+    "location": "信義社大 國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "停招"
   },
   {
     "id": "xinyi_7e5bba47e5375548ec97de3cf952e80e",
@@ -6711,12 +7836,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/69c1347b9d3a2.jpg",
+    "category": "樂器演奏",
     "code": "1153C4012",
     "credits": 1,
     "fee": 1000,
     "weeks": 6,
     "quota": 25,
-    "schedule": "每星期五 晚上 7點0分~9點30分"
+    "schedule": "每星期五 晚上 7點0分~9點30分",
+    "location": "信義社大 信義國中",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "停招"
   },
   {
     "id": "xinyi_c261ae8551a35ec3c63365ebcf2d40e1",
@@ -6733,12 +7862,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/5c8daa8e25984.jpg",
+    "category": "影像藝術",
     "code": "1153C5001",
     "credits": 1,
     "fee": 1000,
     "weeks": 6,
     "quota": 28,
-    "schedule": "每星期五 晚上 7點0分~9點30分"
+    "schedule": "每星期五 晚上 7點0分~9點30分",
+    "location": "信義社大 國中仁愛3樓806",
+    "address": "110臺北市信義區松仁路158巷1號",
+    "enrollmentStatus": "停招"
   },
   {
     "id": "xinyi_8cd3b752f4925a578859f8d21e620186",
@@ -6755,6 +7888,7 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/xy/thumb/69bfcf5226869.jpg",
+    "category": "知性成長與人文自然",
     "code": "1153A1004",
     "credits": 1,
     "fee": 1000,

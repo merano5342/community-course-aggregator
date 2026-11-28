@@ -11,6 +11,19 @@ class WeeklyTopic(BaseModel):
     content: str = ''
 
 
+class InfoItem(BaseModel):
+    model_config = ConfigDict(alias_generator=to_camel, populate_by_name=True)
+    label: str
+    value: str
+
+
+class InfoSection(BaseModel):
+    """One block of the school's detail page, e.g. 課前資訊 / 課程相關費用 / 講師介紹."""
+    model_config = ConfigDict(alias_generator=to_camel, populate_by_name=True)
+    title: str
+    items: list[InfoItem]
+
+
 class Course(BaseModel):
     model_config = ConfigDict(alias_generator=to_camel, populate_by_name=True)
 
@@ -44,9 +57,15 @@ class Course(BaseModel):
     paid: Optional[int] = None
     schedule: Optional[str] = None      # "每星期一 下午 2點0分~5點0分"
     location: Optional[str] = None      # specific location
+    address: Optional[str] = None       # street address of the location
+    enrollment_status: Optional[str] = None  # school's own wording, e.g. "額滿" / "招生中"
 
     # Rich content (from detail page, scraped once)
     description: Optional[str] = None
     target_audience: Optional[str] = None
     outline: Optional[list[WeeklyTopic]] = None
     teacher_bio: Optional[str] = None
+    # Every labelled block on the detail page except images (fees, tools, assessment, teacher…)
+    info_sections: Optional[list[InfoSection]] = None
+    # Parser version that produced the detail fields; older ones are re-scraped
+    detail_version: int = 0

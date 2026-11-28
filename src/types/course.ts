@@ -2,6 +2,12 @@ export type TimeSlot = 'morning' | 'afternoon' | 'evening';
 
 export type CourseStatus = 'open' | 'full' | 'cancelled' | 'delayed';
 
+/** One labelled block from the school's detail page, e.g. 課前資訊 / 課程相關費用 / 講師介紹. */
+export interface CourseInfoSection {
+  title: string;
+  items: { label: string; value: string }[];
+}
+
 export interface Course {
   /** hash from URL query param u=xxxxx */
   id: string;
@@ -32,4 +38,12 @@ export interface Course {
   quota?: number;
   enrolled?: number;
   semester?: string;
+  code?: string;
+  credits?: number;
+  /** Street address of the location, when the school lists one */
+  address?: string;
+  /** The school's own status wording, e.g. 額滿 / 招生中 */
+  enrollmentStatus?: string;
+  /** Every section of the detail page except images (detail JSON only) */
+  infoSections?: CourseInfoSection[];
 }

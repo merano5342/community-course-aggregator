@@ -18,7 +18,10 @@
     "credits": 1,
     "weeks": 6,
     "quota": 30,
-    "schedule": "每星期一 早上 9點0分~11點30分"
+    "schedule": "每星期一 早上 9點0分~11點30分",
+    "location": "龍山校區 龍山國中",
+    "address": "南寧路46號",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "wanhua_a4bab30988fad5bab12ac99ccd84035e",
@@ -40,7 +43,10 @@
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期四 早上 9點0分~11點30分"
+    "schedule": "每星期四 早上 9點0分~11點30分",
+    "location": "龍山校區 龍山國中",
+    "address": "南寧路46號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "wanhua_54b3acf74d696a8f379e9ed9776adf71",
@@ -62,7 +68,10 @@
     "fee": 3000,
     "weeks": 18,
     "quota": 32,
-    "schedule": "每星期五 早上 9點0分~11點30分"
+    "schedule": "每星期五 早上 9點0分~11點30分",
+    "location": "龍山校區 龍山國中",
+    "address": "南寧路46號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "wanhua_19dc62d14809ee069f6a034166cc820c",
@@ -84,7 +93,10 @@
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期六 早上 9點0分~11點30分"
+    "schedule": "每星期六 早上 9點0分~11點30分",
+    "location": "龍山校區 龍山國中",
+    "address": "南寧路46號",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "wanhua_d1051efeec13ed03f17c09ea8e436352",
@@ -106,7 +118,10 @@
     "fee": 3000,
     "weeks": 18,
     "quota": 35,
-    "schedule": "每星期五 早上 9點0分~11點30分"
+    "schedule": "每星期五 早上 9點0分~11點30分",
+    "location": "龍山校區 龍山國中",
+    "address": "南寧路46號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "wanhua_8913714a6cebda74f5fa3a62764eaa38",
@@ -128,7 +143,10 @@
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期六 早上 9點0分~11點30分"
+    "schedule": "每星期六 早上 9點0分~11點30分",
+    "location": "龍山校區 龍山國中",
+    "address": "南寧路46號",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "wanhua_c9eb62db65ed6967b1db833092159c5a",
@@ -150,7 +168,10 @@
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期五 早上 9點0分~11點30分"
+    "schedule": "每星期五 早上 9點0分~11點30分",
+    "location": "龍山校區 龍山國中",
+    "address": "南寧路46號",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "wanhua_9d0ce2ed8fa73a76c0a6d3fa651a7db6",
@@ -171,7 +192,10 @@
     "credits": 3,
     "weeks": 18,
     "quota": 26,
-    "schedule": "每星期六 早上 9點0分~11點30分"
+    "schedule": "每星期六 早上 9點0分~11點30分",
+    "location": "龍山校區 龍山國中",
+    "address": "南寧路46號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "wanhua_30c561518ffcf8a6c7d5bc473aae92ef",
@@ -193,7 +217,10 @@
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期五 早上 9點0分~11點30分"
+    "schedule": "每星期五 早上 9點0分~11點30分",
+    "location": "龍山校區 龍山國中",
+    "address": "南寧路46號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "wanhua_7f1b300423aabcdaf6ad872121bfa090",
@@ -215,7 +242,10 @@
     "fee": 3000,
     "weeks": 18,
     "quota": 26,
-    "schedule": "每星期六 早上 9點0分~11點30分"
+    "schedule": "每星期六 早上 9點0分~11點30分",
+    "location": "龍山校區 龍山國中",
+    "address": "南寧路46號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "wanhua_a5478335844ec6bf09c21479dd57de6e",
@@ -237,7 +267,10 @@
     "fee": 3000,
     "weeks": 18,
     "quota": 25,
-    "schedule": "每星期六 早上 9點0分~11點30分"
+    "schedule": "每星期六 早上 9點0分~11點30分",
+    "location": "龍山校區 龍山國中",
+    "address": "南寧路46號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "wanhua_1f68eaeded80ac9a299792f1ea236ba5",
@@ -259,7 +292,10 @@
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期六 早上 9點0分~11點30分"
+    "schedule": "每星期六 早上 9點0分~11點30分",
+    "location": "龍山校區 龍山國中",
+    "address": "南寧路46號",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "wanhua_374e891c920b418d0098ca9bd9b17bb3",
@@ -281,7 +317,10 @@
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期六 早上 9點0分~11點30分"
+    "schedule": "每星期六 早上 9點0分~11點30分",
+    "location": "龍山校區 龍山國中",
+    "address": "南寧路46號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "wanhua_eb922b861b089cfe9fc6e9c7f32705c1",
@@ -303,7 +342,10 @@
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期六 早上 9點0分~11點30分"
+    "schedule": "每星期六 早上 9點0分~11點30分",
+    "location": "龍山校區 龍山國中",
+    "address": "南寧路46號",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "wanhua_46ad8fbeb875fb1d211d332086b63cb8",
@@ -325,7 +367,10 @@
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期六 早上 9點0分~11點30分"
+    "schedule": "每星期六 早上 9點0分~11點30分",
+    "location": "龍山校區 龍山國中",
+    "address": "南寧路46號",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "wanhua_862d37f1e86d0fcfc782d74cd9e7cfef",
@@ -347,7 +392,10 @@
     "fee": 3000,
     "weeks": 18,
     "quota": 26,
-    "schedule": "每星期六 早上 9點0分~11點30分"
+    "schedule": "每星期六 早上 9點0分~11點30分",
+    "location": "龍山校區 龍山國中",
+    "address": "南寧路46號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "wanhua_f2cbeb00dfe0da2b02984ff46e98c780",
@@ -369,7 +417,10 @@
     "fee": 3000,
     "weeks": 18,
     "quota": 35,
-    "schedule": "每星期六 早上 9點0分~11點30分"
+    "schedule": "每星期六 早上 9點0分~11點30分",
+    "location": "龍山校區 龍山國中",
+    "address": "南寧路46號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "wanhua_f04d7a3421d08041d0552f2adf2a4974",
@@ -391,7 +442,10 @@
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期六 早上 9點0分~11點30分"
+    "schedule": "每星期六 早上 9點0分~11點30分",
+    "location": "龍山校區 龍山國中",
+    "address": "南寧路46號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "wanhua_95ac9cf616dec8fffafce1051b60d46f",
@@ -413,7 +467,10 @@
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期六 早上 9點0分~11點30分"
+    "schedule": "每星期六 早上 9點0分~11點30分",
+    "location": "龍山校區 龍山國中",
+    "address": "南寧路46號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "wanhua_b254bffd1c4bc0ff0c2e62aa1daca972",
@@ -434,8 +491,11 @@
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
-    "quota": 28,
-    "schedule": "每星期一 下午 2點0分~4點30分"
+    "quota": 30,
+    "schedule": "每星期一 下午 2點0分~4點30分",
+    "location": "加蚋客棧 加蚋客棧",
+    "address": "東園街90-1號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "wanhua_6e4d81da034d3ae6b3b50d177971a306",
@@ -457,7 +517,10 @@
     "fee": 3000,
     "weeks": 18,
     "quota": 26,
-    "schedule": "每星期二 下午 2點30分~5點0分"
+    "schedule": "每星期二 下午 2點30分~5點0分",
+    "location": "龍山校區 龍山國中",
+    "address": "南寧路46號",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "wanhua_e856245f226c1eaf7cd16383779376da",
@@ -479,7 +542,10 @@
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期三 下午 2點30分~5點0分"
+    "schedule": "每星期三 下午 2點30分~5點0分",
+    "location": "龍山校區 龍山國中",
+    "address": "南寧路46號",
+    "enrollmentStatus": "停招"
   },
   {
     "id": "wanhua_c10d1bf339db2026072c0084ccaefdda",
@@ -501,7 +567,10 @@
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期四 下午 2點0分~4點30分"
+    "schedule": "每星期四 下午 2點0分~4點30分",
+    "location": "萬中校區 萬華國中",
+    "address": "西藏路201號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "wanhua_02753578fa73e2faeb6a4cc72ec39efd",
@@ -523,7 +592,10 @@
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期五 下午 2點0分~4點30分"
+    "schedule": "每星期五 下午 2點0分~4點30分",
+    "location": "龍山校區 龍山國中",
+    "address": "南寧路46號",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "wanhua_4d6ddbd64f8692c8c352cf56392feab0",
@@ -545,7 +617,10 @@
     "fee": 2000,
     "weeks": 12,
     "quota": 30,
-    "schedule": "每星期六 下午 1點30分~4點0分"
+    "schedule": "每星期六 下午 1點30分~4點0分",
+    "location": "龍山校區 龍山國中",
+    "address": "南寧路46號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "wanhua_c2fb533b532aaa5b2e3313c3ddb4ad8c",
@@ -567,7 +642,10 @@
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期一 下午 2點30分~5點0分"
+    "schedule": "每星期一 下午 2點30分~5點0分",
+    "location": "龍山校區 龍山國中",
+    "address": "南寧路46號",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "wanhua_c4b493252079e6fa46b9406248666fb2",
@@ -589,7 +667,10 @@
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期二 下午 2點30分~5點0分"
+    "schedule": "每星期二 下午 2點30分~5點0分",
+    "location": "龍山校區 龍山國中",
+    "address": "南寧路46號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "wanhua_ba6e4dc15f5257e6d8a8d36ce8e1ea0a",
@@ -611,7 +692,10 @@
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期三 下午 2點30分~5點0分"
+    "schedule": "每星期三 下午 2點30分~5點0分",
+    "location": "龍山校區 龍山國中",
+    "address": "南寧路46號",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "wanhua_2f14fa2e7f82d705ebf3eb8c202d999c",
@@ -633,7 +717,10 @@
     "fee": 3000,
     "weeks": 18,
     "quota": 27,
-    "schedule": "每星期四 下午 2點0分~4點30分"
+    "schedule": "每星期四 下午 2點0分~4點30分",
+    "location": "龍山校區 龍山國中",
+    "address": "南寧路46號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "wanhua_7f3a5ee6e3848421a7926656aafb3251",
@@ -655,7 +742,10 @@
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期五 下午 2點30分~5點0分"
+    "schedule": "每星期五 下午 2點30分~5點0分",
+    "location": "龍山校區 龍山國中",
+    "address": "南寧路46號",
+    "enrollmentStatus": "停招"
   },
   {
     "id": "wanhua_afdfce13513b6d20604ab519c17f6141",
@@ -677,7 +767,10 @@
     "fee": 3000,
     "weeks": 18,
     "quota": 24,
-    "schedule": "每星期六 下午 1點30分~4點0分"
+    "schedule": "每星期六 下午 1點30分~4點0分",
+    "location": "龍山校區 龍山國中",
+    "address": "南寧路46號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "wanhua_8ae3020c045c6b567a752647b284e26e",
@@ -699,7 +792,10 @@
     "fee": 3000,
     "weeks": 18,
     "quota": 40,
-    "schedule": "每星期一 下午 2點30分~5點0分"
+    "schedule": "每星期一 下午 2點30分~5點0分",
+    "location": "龍山校區 龍山國中",
+    "address": "南寧路46號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "wanhua_f99ef90db9c6749afa6d568dafa673d9",
@@ -721,7 +817,10 @@
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期二 下午 2點30分~5點0分"
+    "schedule": "每星期二 下午 2點30分~5點0分",
+    "location": "萬中校區 萬華國中",
+    "address": "西藏路201號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "wanhua_f4de7222bd4de07ec210465e38d67452",
@@ -743,7 +842,10 @@
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期三 下午 2點30分~5點0分"
+    "schedule": "每星期三 下午 2點30分~5點0分",
+    "location": "龍山校區 龍山國中",
+    "address": "南寧路46號",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "wanhua_6fd526b1e72884d6c3db73c9d1597689",
@@ -765,7 +867,10 @@
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期四 下午 2點30分~4點30分"
+    "schedule": "每星期四 下午 2點30分~5點0分",
+    "location": "龍山校區 龍山國中",
+    "address": "南寧路46號",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "wanhua_b0652a6aaae465ad0c9769c68634a97d",
@@ -787,7 +892,10 @@
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期五 下午 2點30分~5點0分"
+    "schedule": "每星期五 下午 2點30分~5點0分",
+    "location": "萬中校區 萬華國中",
+    "address": "西藏路201號",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "wanhua_6695417dddeb2c036770e86f7c8a1a5c",
@@ -809,7 +917,10 @@
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期六 下午 1點30分~4點0分"
+    "schedule": "每星期六 下午 1點30分~4點0分",
+    "location": "龍山校區 龍山國中",
+    "address": "南寧路46號",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "wanhua_0f9dcff253f9c29bbe843920bda37126",
@@ -826,12 +937,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "生活藝能－生活應用類",
     "code": "1152B2001",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期一 下午 2點30分~5點0分"
+    "schedule": "每星期一 下午 2點30分~5點0分",
+    "location": "龍山校區 龍山國中",
+    "address": "南寧路46號",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "wanhua_607cbbb526c5e4a460d89636b23b9345",
@@ -853,7 +968,10 @@
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期二 下午 2點30分~5點0分"
+    "schedule": "每星期二 下午 2點30分~5點0分",
+    "location": "龍山校區 龍山國中",
+    "address": "南寧路46號",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "wanhua_a57d1d30dc5a4131677d970d140bedbd",
@@ -875,7 +993,10 @@
     "fee": 3000,
     "weeks": 18,
     "quota": 26,
-    "schedule": "每星期三 下午 2點30分~5點0分"
+    "schedule": "每星期三 下午 2點30分~5點0分",
+    "location": "龍山校區 龍山國中",
+    "address": "南寧路46號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "wanhua_773f9db78717547ae7038801f648cee0",
@@ -897,7 +1018,10 @@
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期四 下午 2點30分~5點0分"
+    "schedule": "每星期四 下午 2點30分~5點0分",
+    "location": "龍山校區 龍山國中",
+    "address": "南寧路46號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "wanhua_3de476c2f7257c9192e1bd30334f81bb",
@@ -919,7 +1043,10 @@
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期五 下午 2點30分~5點0分"
+    "schedule": "每星期五 下午 2點30分~5點0分",
+    "location": "龍山校區 龍山國中",
+    "address": "南寧路46號",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "wanhua_835efa6d737c5491f3dc2f4890bf2705",
@@ -941,7 +1068,10 @@
     "fee": 3000,
     "weeks": 18,
     "quota": 32,
-    "schedule": "每星期六 下午 1點30分~4點0分"
+    "schedule": "每星期六 下午 1點30分~4點0分",
+    "location": "龍山校區 龍山國中",
+    "address": "南寧路46號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "wanhua_deabe94695bac9b3248182f2af2a1883",
@@ -963,7 +1093,10 @@
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期一 下午 2點30分~5點0分"
+    "schedule": "每星期一 下午 2點30分~5點0分",
+    "location": "龍山校區 龍山國中",
+    "address": "南寧路46號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "wanhua_53e8a376a7eba37accec6d41f93523b1",
@@ -985,7 +1118,10 @@
     "fee": 3000,
     "weeks": 18,
     "quota": 35,
-    "schedule": "每星期二 下午 2點30分~5點0分"
+    "schedule": "每星期二 下午 2點30分~5點0分",
+    "location": "萬中校區 萬華國中",
+    "address": "西藏路201號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "wanhua_2127183081ed7a76f7a6bc96915a6cc6",
@@ -1007,7 +1143,10 @@
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期三 下午 2點30分~5點0分"
+    "schedule": "每星期三 下午 2點30分~5點0分",
+    "location": "龍山校區 龍山國中",
+    "address": "南寧路46號",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "wanhua_989549a5baa3a4380c8b0e394c64fac4",
@@ -1028,8 +1167,11 @@
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
-    "quota": 28,
-    "schedule": "每星期五 下午 2點30分~5點0分"
+    "quota": 30,
+    "schedule": "每星期五 下午 2點30分~5點0分",
+    "location": "龍山校區 龍山國中",
+    "address": "南寧路46號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "wanhua_a2718bc398c50d792cb7c0ff258f7aee",
@@ -1051,7 +1193,10 @@
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期六 下午 1點30分~4點0分"
+    "schedule": "每星期六 下午 1點30分~4點0分",
+    "location": "龍山校區 龍山國中",
+    "address": "南寧路46號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "wanhua_017c23517328c9eb8c895c907e5dc284",
@@ -1073,7 +1218,10 @@
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期二 下午 2點30分~5點0分"
+    "schedule": "每星期二 下午 2點30分~5點0分",
+    "location": "龍山校區 龍山國中",
+    "address": "南寧路46號",
+    "enrollmentStatus": "停招"
   },
   {
     "id": "wanhua_d56f3ba1140d4215c32800b465c6b509",
@@ -1095,7 +1243,10 @@
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期六 下午 1點30分~4點0分"
+    "schedule": "每星期六 下午 1點30分~4點0分",
+    "location": "龍山校區 龍山國中",
+    "address": "南寧路46號",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "wanhua_cf8d1130effc4581cfcdb4dbc9b38c83",
@@ -1117,7 +1268,10 @@
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期二 下午 2點30分~5點0分"
+    "schedule": "每星期二 下午 2點30分~5點0分",
+    "location": "龍山校區 龍山國中",
+    "address": "南寧路46號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "wanhua_98609cb561cc78656c1a30a9e8603af9",
@@ -1139,7 +1293,10 @@
     "fee": 3000,
     "weeks": 18,
     "quota": 28,
-    "schedule": "每星期二 下午 2點30分~5點0分"
+    "schedule": "每星期二 下午 2點30分~5點0分",
+    "location": "龍山校區 龍山國中",
+    "address": "南寧路46號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "wanhua_6a2cb3eee54bb5d08e9d4f2821fb4418",
@@ -1161,7 +1318,10 @@
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期一 晚上 7點0分~9點30分"
+    "schedule": "每星期一 晚上 7點0分~9點30分",
+    "location": "龍山校區 龍山國中",
+    "address": "南寧路46號",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "wanhua_0987ac5678e43b5f2ec09eb597e6096f",
@@ -1183,7 +1343,10 @@
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期二 晚上 7點0分~9點30分"
+    "schedule": "每星期二 晚上 7點0分~9點30分",
+    "location": "龍山校區 龍山國中",
+    "address": "南寧路46號",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "wanhua_386279c45f701b8896e30efc26b7c453",
@@ -1205,7 +1368,10 @@
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期三 晚上 7點0分~9點30分"
+    "schedule": "每星期三 晚上 7點0分~9點30分",
+    "location": "龍山校區 龍山國中",
+    "address": "南寧路46號",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "wanhua_f2ef666aa75dd09cc20c95050eed5863",
@@ -1227,7 +1393,10 @@
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期四 晚上 7點0分~9點30分"
+    "schedule": "每星期四 晚上 7點0分~9點30分",
+    "location": "龍山校區 龍山國中",
+    "address": "南寧路46號",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "wanhua_e6e903920e63536085a7176bf9eb085e",
@@ -1249,7 +1418,10 @@
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期五 晚上 7點0分~9點30分"
+    "schedule": "每星期五 晚上 7點0分~9點30分",
+    "location": "龍山校區 龍山國中",
+    "address": "南寧路46號",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "wanhua_ce09599a1bce7a27ed425272a3138211",
@@ -1271,7 +1443,10 @@
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期一 晚上 7點0分~9點30分"
+    "schedule": "每星期一 晚上 7點0分~9點30分",
+    "location": "萬中校區 萬華國中",
+    "address": "西藏路201號",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "wanhua_a1ae8346f84f5416294372e93d115f95",
@@ -1293,7 +1468,10 @@
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期二 晚上 7點0分~9點30分"
+    "schedule": "每星期二 晚上 7點0分~9點30分",
+    "location": "龍山校區 龍山國中",
+    "address": "南寧路46號",
+    "enrollmentStatus": "停招"
   },
   {
     "id": "wanhua_683c167101fa21d334701c5024064aec",
@@ -1310,12 +1488,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "學術－社會科學類",
     "code": "1152A1006",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期三 晚上 7點0分~9點30分"
+    "schedule": "每星期三 晚上 7點0分~9點30分",
+    "location": "龍山校區 龍山國中",
+    "address": "南寧路46號",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "wanhua_d42fdbf92a3121dbd4e1154fda6811cc",
@@ -1337,7 +1519,10 @@
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期四 晚上 7點0分~9點30分"
+    "schedule": "每星期四 晚上 7點0分~9點30分",
+    "location": "龍山校區 龍山國中",
+    "address": "南寧路46號",
+    "enrollmentStatus": "停招"
   },
   {
     "id": "wanhua_aaa9e86684c38b0a6829ee5a06f3f40e",
@@ -1359,7 +1544,10 @@
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期五 晚上 7點0分~9點30分"
+    "schedule": "每星期五 晚上 7點0分~9點30分",
+    "location": "龍山校區 龍山國中",
+    "address": "南寧路46號",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "wanhua_524acaf0b29e402c9052d7476a1f21c6",
@@ -1381,7 +1569,10 @@
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期一 晚上 7點0分~9點30分"
+    "schedule": "每星期一 晚上 7點0分~9點30分",
+    "location": "龍山校區 龍山國中",
+    "address": "南寧路46號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "wanhua_059097dae431beac10afebba806a1952",
@@ -1403,7 +1594,10 @@
     "fee": 3000,
     "weeks": 18,
     "quota": 35,
-    "schedule": "每星期二 晚上 7點0分~9點30分"
+    "schedule": "每星期二 晚上 7點0分~9點30分",
+    "location": "萬中校區 萬華國中",
+    "address": "西藏路201號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "wanhua_f27b910f0a2ff4b798a5bd8b47314d9d",
@@ -1425,7 +1619,10 @@
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期三 晚上 7點0分~9點30分"
+    "schedule": "每星期三 晚上 7點0分~9點30分",
+    "location": "萬中校區 萬華國中",
+    "address": "西藏路201號",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "wanhua_82e327f4820ef4a409eb71baec1d8cd8",
@@ -1443,11 +1640,14 @@
     "status": "full",
     "imageUrl": "",
     "code": "1152A1016",
-    "credits": 3,
-    "fee": 3000,
-    "weeks": 18,
+    "credits": 2,
+    "fee": 2000,
+    "weeks": 12,
     "quota": 32,
-    "schedule": "每星期四 晚上 7點0分~9點30分"
+    "schedule": "每星期四 晚上 7點0分~9點30分",
+    "location": "龍山校區 龍山國中",
+    "address": "南寧路46號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "wanhua_79e4f4e624524d3532d9daf0da0ce7b6",
@@ -1469,7 +1669,10 @@
     "fee": 3000,
     "weeks": 18,
     "quota": 36,
-    "schedule": "每星期五 晚上 7點0分~9點30分"
+    "schedule": "每星期五 晚上 7點0分~9點30分",
+    "location": "龍山校區 龍山國中",
+    "address": "南寧路46號",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "wanhua_e83ec59e66fcaf951410f36562ffdce9",
@@ -1491,7 +1694,10 @@
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期一 晚上 7點0分~9點30分"
+    "schedule": "每星期一 晚上 7點0分~9點30分",
+    "location": "龍山校區 龍山國中",
+    "address": "南寧路46號",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "wanhua_bfc3b261938db6139b5e8098e8afa915",
@@ -1513,7 +1719,10 @@
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期二 晚上 7點0分~9點30分"
+    "schedule": "每星期二 晚上 7點0分~9點30分",
+    "location": "龍山校區 龍山國中",
+    "address": "南寧路46號",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "wanhua_2c7d7aa09a590a68d96c7d14bbe3993d",
@@ -1535,7 +1744,10 @@
     "fee": 3000,
     "weeks": 18,
     "quota": 45,
-    "schedule": "每星期三 晚上 7點0分~9點30分"
+    "schedule": "每星期三 晚上 7點0分~9點30分",
+    "location": "萬中校區 萬華國中",
+    "address": "西藏路201號",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "wanhua_c9ee197e3e260487be090f4730985885",
@@ -1557,7 +1769,10 @@
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期四 晚上 7點0分~9點30分"
+    "schedule": "每星期四 晚上 7點0分~9點30分",
+    "location": "萬中校區 萬華國中",
+    "address": "西藏路201號",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "wanhua_95654b30b2d762f6528299d59387f33b",
@@ -1579,7 +1794,10 @@
     "fee": 3000,
     "weeks": 18,
     "quota": 26,
-    "schedule": "每星期五 晚上 7點0分~9點30分"
+    "schedule": "每星期五 晚上 7點0分~9點30分",
+    "location": "龍山校區 龍山國中",
+    "address": "南寧路46號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "wanhua_96dfec35fe65208f3085180403535681",
@@ -1601,7 +1819,10 @@
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期一 晚上 7點0分~9點30分"
+    "schedule": "每星期一 晚上 7點0分~9點30分",
+    "location": "龍山校區 龍山國中",
+    "address": "南寧路46號",
+    "enrollmentStatus": "停招"
   },
   {
     "id": "wanhua_701af169e9d0601ca809942136e6b12c",
@@ -1623,7 +1844,10 @@
     "fee": 3000,
     "weeks": 18,
     "quota": 32,
-    "schedule": "每星期二 晚上 7點0分~9點30分"
+    "schedule": "每星期二 晚上 7點0分~9點30分",
+    "location": "龍山校區 龍山國中",
+    "address": "南寧路46號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "wanhua_1a3a1c7b943da0ed812a100c2eb501eb",
@@ -1645,7 +1869,10 @@
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期三 晚上 7點0分~9點30分"
+    "schedule": "每星期三 晚上 7點0分~9點30分",
+    "location": "萬中校區 萬華國中",
+    "address": "西藏路201號",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "wanhua_43f9b6d5973dcfbbda0aa8bbd3cbe4eb",
@@ -1667,7 +1894,10 @@
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期四 晚上 7點0分~9點30分"
+    "schedule": "每星期四 晚上 7點0分~9點30分",
+    "location": "龍山校區 龍山國中",
+    "address": "南寧路46號",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "wanhua_9b69756527c7909a2c5d5c93358d1499",
@@ -1689,7 +1919,10 @@
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期五 晚上 7點0分~9點30分"
+    "schedule": "每星期五 晚上 7點0分~9點30分",
+    "location": "龍山校區 龍山國中",
+    "address": "南寧路46號",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "wanhua_c916c6d88da0bb2bf042a7bafc2b37be",
@@ -1711,7 +1944,10 @@
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期一 晚上 7點0分~9點30分"
+    "schedule": "每星期一 晚上 7點0分~9點30分",
+    "location": "龍山校區 龍山國中",
+    "address": "南寧路46號",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "wanhua_67d1d7d68d634d3cf6bbe824404da3ad",
@@ -1733,7 +1969,10 @@
     "fee": 3000,
     "weeks": 18,
     "quota": 28,
-    "schedule": "每星期二 晚上 7點0分~9點30分"
+    "schedule": "每星期二 晚上 7點0分~9點30分",
+    "location": "龍山校區 龍山國中",
+    "address": "南寧路46號",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "wanhua_581be018bf2b6c53fd439aff6968be03",
@@ -1755,7 +1994,10 @@
     "fee": 3000,
     "weeks": 18,
     "quota": 26,
-    "schedule": "每星期三 晚上 7點0分~9點30分"
+    "schedule": "每星期三 晚上 7點0分~9點30分",
+    "location": "龍山校區 龍山國中",
+    "address": "南寧路46號",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "wanhua_0e1a5d90f9ed05290328f2ad6741e14c",
@@ -1777,7 +2019,10 @@
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期四 晚上 7點0分~9點30分"
+    "schedule": "每星期四 晚上 7點0分~9點30分",
+    "location": "龍山校區 龍山國中",
+    "address": "南寧路46號",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "wanhua_9f0326015a2b0b9fd0a51b2733704cfa",
@@ -1799,7 +2044,10 @@
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期五 晚上 7點0分~9點30分"
+    "schedule": "每星期五 晚上 7點0分~9點30分",
+    "location": "龍山校區 龍山國中",
+    "address": "南寧路46號",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "wanhua_8bba1705ea4c3113706461cfb30c561d",
@@ -1821,7 +2069,10 @@
     "fee": 3000,
     "weeks": 18,
     "quota": 50,
-    "schedule": "每星期一 晚上 7點0分~9點30分"
+    "schedule": "每星期一 晚上 7點0分~9點30分",
+    "location": "龍山校區 龍山國中",
+    "address": "南寧路46號",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "wanhua_7cf80375d053b49d4f0703d5de8f5a8e",
@@ -1842,7 +2093,10 @@
     "credits": 3,
     "weeks": 18,
     "quota": 42,
-    "schedule": "每星期二 晚上 7點0分~9點30分"
+    "schedule": "每星期二 晚上 7點0分~9點30分",
+    "location": "龍山校區 龍山國中",
+    "address": "南寧路46號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "wanhua_1af3086c7e8083a49d45e68a2d7edcfd",
@@ -1864,7 +2118,10 @@
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期三 晚上 7點0分~9點30分"
+    "schedule": "每星期三 晚上 7點0分~9點30分",
+    "location": "龍山校區 龍山國中",
+    "address": "南寧路46號",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "wanhua_056761b6d647a3c468a266b23dbfac56",
@@ -1886,7 +2143,10 @@
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期四 晚上 7點0分~9點30分"
+    "schedule": "每星期四 晚上 7點0分~9點30分",
+    "location": "龍山校區 龍山國中",
+    "address": "南寧路46號",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "wanhua_a6461418e11b41ca52a2016b952424b7",
@@ -1908,7 +2168,10 @@
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期五 晚上 7點0分~9點30分"
+    "schedule": "每星期五 晚上 7點0分~9點30分",
+    "location": "龍山校區 龍山國中",
+    "address": "南寧路46號",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "wanhua_737c8ced6792ce28cd891ad93d6d56a1",
@@ -1930,7 +2193,10 @@
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期一 晚上 7點0分~9點30分"
+    "schedule": "每星期一 晚上 7點0分~9點30分",
+    "location": "龍山校區 龍山國中",
+    "address": "南寧路46號",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "wanhua_e9fb22c3a9686d13e40b1c0086744142",
@@ -1952,7 +2218,10 @@
     "fee": 3000,
     "weeks": 18,
     "quota": 36,
-    "schedule": "每星期二 晚上 7點0分~9點30分"
+    "schedule": "每星期二 晚上 7點0分~9點30分",
+    "location": "龍山校區 龍山國中",
+    "address": "南寧路46號",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "wanhua_5e9a3b2703d368fd34e07e43227bcb9a",
@@ -1972,9 +2241,12 @@
     "code": "1152B2007",
     "credits": 3,
     "fee": 3000,
-    "weeks": 0,
+    "weeks": 18,
     "quota": 50,
-    "schedule": "每星期三 晚上 7點0分~9點30分"
+    "schedule": "每星期三 晚上 7點0分~9點30分",
+    "location": "龍山校區 龍山國中",
+    "address": "南寧路46號",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "wanhua_aa6cb890356c2e92970bd9acf8999073",
@@ -1996,7 +2268,10 @@
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期四 晚上 7點0分~9點30分"
+    "schedule": "每星期四 晚上 7點0分~9點30分",
+    "location": "龍山校區 龍山國中",
+    "address": "南寧路46號",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "wanhua_872e59b9ad490f1bc929ce71e078cdf6",
@@ -2018,7 +2293,10 @@
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期五 晚上 7點0分~9點30分"
+    "schedule": "每星期五 晚上 7點0分~9點30分",
+    "location": "龍山校區 龍山國中",
+    "address": "南寧路46號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "wanhua_2fd3bc4e0f1ef3d6de69367576f114a3",
@@ -2040,7 +2318,10 @@
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期一 晚上 7點0分~9點30分"
+    "schedule": "每星期一 晚上 7點0分~9點30分",
+    "location": "龍山校區 龍山國中",
+    "address": "南寧路46號",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "wanhua_3b07b4af02f03b9e3576987fc2c5e6c2",
@@ -2062,7 +2343,10 @@
     "fee": 3000,
     "weeks": 18,
     "quota": 50,
-    "schedule": "每星期二 晚上 7點0分~9點30分"
+    "schedule": "每星期二 晚上 7點0分~9點30分",
+    "location": "龍山校區 龍山國中",
+    "address": "南寧路46號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "wanhua_850f6b429026044c83ab328befa13e9b",
@@ -2084,7 +2368,10 @@
     "fee": 3000,
     "weeks": 18,
     "quota": 40,
-    "schedule": "每星期三 晚上 7點0分~9點30分"
+    "schedule": "每星期三 晚上 7點0分~9點30分",
+    "location": "萬中校區 萬華國中",
+    "address": "西藏路201號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "wanhua_eae286e9a71e80e9910da470a8e3e5bb",
@@ -2106,7 +2393,10 @@
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期四 晚上 7點0分~9點30分"
+    "schedule": "每星期四 晚上 7點0分~9點30分",
+    "location": "龍山校區 龍山國中",
+    "address": "南寧路46號",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "wanhua_5ee8a106b6e61cbb73930b5c15e6be7d",
@@ -2128,7 +2418,10 @@
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期五 晚上 7點0分~9點30分"
+    "schedule": "每星期五 晚上 7點0分~9點30分",
+    "location": "龍山校區 龍山國中",
+    "address": "南寧路46號",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "wanhua_138def1512349ac83a4ed8c9c0e7f66b",
@@ -2150,7 +2443,10 @@
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期一 晚上 7點0分~9點30分"
+    "schedule": "每星期一 晚上 7點0分~9點30分",
+    "location": "龍山校區 龍山國中",
+    "address": "南寧路46號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "wanhua_0086acad9352f341b71fd4dbdb6e0cec",
@@ -2172,7 +2468,10 @@
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期二 晚上 7點0分~9點30分"
+    "schedule": "每星期二 晚上 7點0分~9點30分",
+    "location": "龍山校區 龍山國中",
+    "address": "南寧路46號",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "wanhua_2e9a8ca15471d35e127ef99426385213",
@@ -2194,7 +2493,10 @@
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期三 晚上 7點0分~9點30分"
+    "schedule": "每星期三 晚上 7點0分~9點30分",
+    "location": "龍山校區 龍山國中",
+    "address": "南寧路46號",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "wanhua_feab1c6629a0bd79bfba0c06d261958a",
@@ -2215,8 +2517,11 @@
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
-    "quota": 35,
-    "schedule": "每星期四 晚上 7點0分~9點30分"
+    "quota": 32,
+    "schedule": "每星期四 晚上 7點0分~9點30分",
+    "location": "龍山校區 龍山國中",
+    "address": "南寧路46號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "wanhua_40cc7f83813c5c768851e23f65996f43",
@@ -2238,7 +2543,10 @@
     "fee": 3000,
     "weeks": 18,
     "quota": 26,
-    "schedule": "每星期五 晚上 7點0分~9點30分"
+    "schedule": "每星期五 晚上 7點0分~9點30分",
+    "location": "萬中校區 萬華國中",
+    "address": "西藏路201號",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "wanhua_2d707211e15602f5d404232b0194af17",
@@ -2260,7 +2568,10 @@
     "fee": 3000,
     "weeks": 18,
     "quota": 26,
-    "schedule": "每星期一 晚上 7點0分~9點30分"
+    "schedule": "每星期一 晚上 7點0分~9點30分",
+    "location": "萬中校區 萬華國中",
+    "address": "西藏路201號",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "wanhua_6a18ad92f62cb45f52f6d798041051bd",
@@ -2282,7 +2593,10 @@
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期二 晚上 7點0分~9點30分"
+    "schedule": "每星期二 晚上 7點0分~9點30分",
+    "location": "龍山校區 龍山國中",
+    "address": "南寧路46號",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "wanhua_43265dd6e8dcd518439a6b12e54b07d4",
@@ -2304,7 +2618,10 @@
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期三 晚上 7點0分~9點30分"
+    "schedule": "每星期三 晚上 7點0分~9點30分",
+    "location": "龍山校區 龍山國中",
+    "address": "南寧路46號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "wanhua_f6965271b30d5388edce04fb9a9fffdf",
@@ -2326,7 +2643,10 @@
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期四 晚上 7點0分~9點30分"
+    "schedule": "每星期四 晚上 7點0分~9點30分",
+    "location": "龍山校區 龍山國中",
+    "address": "南寧路46號",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "wanhua_5fe3ee173000130d779e8401136c221a",
@@ -2348,7 +2668,10 @@
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期五 晚上 7點0分~9點30分"
+    "schedule": "每星期五 晚上 7點0分~9點30分",
+    "location": "萬中校區 萬華國中",
+    "address": "西藏路201號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "wanhua_7bd195f2ec4dc787d059e59e3a55cb8c",
@@ -2370,7 +2693,10 @@
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期一 晚上 7點0分~9點30分"
+    "schedule": "每星期一 晚上 7點0分~9點30分",
+    "location": "龍山校區 龍山國中",
+    "address": "南寧路46號",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "wanhua_22fa50b134f4dcc01f0620fa7c86a964",
@@ -2392,7 +2718,10 @@
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期二 晚上 7點0分~9點30分"
+    "schedule": "每星期二 晚上 7點0分~9點30分",
+    "location": "龍山校區 龍山國中",
+    "address": "南寧路46號",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "wanhua_3ec9d445fbfec0390b2cfbca691c9eae",
@@ -2414,7 +2743,10 @@
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期三 晚上 7點0分~9點30分"
+    "schedule": "每星期三 晚上 7點0分~9點30分",
+    "location": "龍山校區 龍山國中",
+    "address": "南寧路46號",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "wanhua_219c94f5928ab6845ea4873f95635df7",
@@ -2436,7 +2768,10 @@
     "fee": 3000,
     "weeks": 18,
     "quota": 26,
-    "schedule": "每星期四 晚上 7點0分~9點30分"
+    "schedule": "每星期四 晚上 7點0分~9點30分",
+    "location": "龍山校區 龍山國中",
+    "address": "南寧路46號",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "wanhua_afbd5c611a1ad403772c149b9cfab676",
@@ -2458,7 +2793,10 @@
     "fee": 3000,
     "weeks": 18,
     "quota": 35,
-    "schedule": "每星期五 晚上 7點0分~9點30分"
+    "schedule": "每星期五 晚上 7點0分~9點30分",
+    "location": "龍山校區 龍山國中",
+    "address": "南寧路46號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "wanhua_37c3b80c068b5dda9ceeee37563f4540",
@@ -2480,7 +2818,10 @@
     "fee": 3000,
     "weeks": 18,
     "quota": 26,
-    "schedule": "每星期一 晚上 7點0分~9點30分"
+    "schedule": "每星期一 晚上 7點0分~9點30分",
+    "location": "龍山校區 龍山國中",
+    "address": "南寧路46號",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "wanhua_5e0a2b80ec235dede9149416992e78b5",
@@ -2502,7 +2843,10 @@
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期二 晚上 7點0分~9點30分"
+    "schedule": "每星期二 晚上 7點0分~9點30分",
+    "location": "萬中校區 萬華國中",
+    "address": "西藏路201號",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "wanhua_16ec5c1658564d3283c1a97e3113955b",
@@ -2524,7 +2868,10 @@
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期三 晚上 7點0分~9點30分"
+    "schedule": "每星期三 晚上 7點0分~9點30分",
+    "location": "萬中校區 萬華國中",
+    "address": "西藏路201號",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "wanhua_2d985889c17d985c8bac33655f78e4b9",
@@ -2546,7 +2893,10 @@
     "fee": 3000,
     "weeks": 18,
     "quota": 25,
-    "schedule": "每星期四 晚上 7點0分~9點30分"
+    "schedule": "每星期四 晚上 7點0分~9點30分",
+    "location": "龍山校區 龍山國中",
+    "address": "南寧路46號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "wanhua_baf8cec123c5a25f3b9275c6a6ba8cb4",
@@ -2568,7 +2918,10 @@
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期五 晚上 7點0分~9點30分"
+    "schedule": "每星期五 晚上 7點0分~9點30分",
+    "location": "萬中校區 萬華國中",
+    "address": "西藏路201號",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "wanhua_5f170368a0d91debadf9c20eeecb845a",
@@ -2590,7 +2943,10 @@
     "fee": 3000,
     "weeks": 18,
     "quota": 26,
-    "schedule": "每星期一 晚上 7點0分~9點30分"
+    "schedule": "每星期一 晚上 7點0分~9點30分",
+    "location": "龍山校區 龍山國中",
+    "address": "南寧路46號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "wanhua_fce780bacaa07da150fae9fd9373fc70",
@@ -2612,7 +2968,10 @@
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期二 晚上 7點0分~9點30分"
+    "schedule": "每星期二 晚上 7點0分~9點30分",
+    "location": "龍山校區 龍山國中",
+    "address": "南寧路46號",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "wanhua_9603b71558ec967c40386bb64fcf3cbd",
@@ -2634,7 +2993,10 @@
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期三 晚上 7點0分~9點30分"
+    "schedule": "每星期三 晚上 7點0分~9點30分",
+    "location": "龍山校區 龍山國中",
+    "address": "南寧路46號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "wanhua_daa24d9588d64ce5e04d8ac5a87b98e7",
@@ -2656,7 +3018,10 @@
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期四 晚上 7點0分~9點30分"
+    "schedule": "每星期四 晚上 7點0分~9點30分",
+    "location": "龍山校區 龍山國中",
+    "address": "南寧路46號",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "wanhua_e0e652d89ad60d84d2a754abe438f364",
@@ -2678,7 +3043,10 @@
     "fee": 3000,
     "weeks": 18,
     "quota": 21,
-    "schedule": "每星期五 晚上 7點0分~9點30分"
+    "schedule": "每星期五 晚上 7點0分~9點30分",
+    "location": "龍山校區 龍山國中",
+    "address": "南寧路46號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "wanhua_bd3a5810cd69b8f13f6f93f55b93ef81",
@@ -2700,7 +3068,10 @@
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期一 晚上 7點0分~9點30分"
+    "schedule": "每星期一 晚上 7點0分~9點30分",
+    "location": "萬中校區 萬華國中",
+    "address": "西藏路201號",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "wanhua_9d6d74e0cb2a8f153a0995300a5c47d4",
@@ -2722,7 +3093,10 @@
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期二 晚上 7點0分~9點30分"
+    "schedule": "每星期二 晚上 7點0分~9點30分",
+    "location": "龍山校區 龍山國中",
+    "address": "南寧路46號",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "wanhua_c5dbfa9d5d54563cbd8af13c29687b35",
@@ -2744,7 +3118,10 @@
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期三 晚上 7點0分~9點30分"
+    "schedule": "每星期三 晚上 7點0分~9點30分",
+    "location": "萬中校區 萬華國中",
+    "address": "西藏路201號",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "wanhua_af655d3603fc02dd9dec13a6c66142cd",
@@ -2766,7 +3143,10 @@
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期四 晚上 7點0分~9點30分"
+    "schedule": "每星期四 晚上 7點0分~9點30分",
+    "location": "龍山校區 龍山國中",
+    "address": "南寧路46號",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "wanhua_aa641c97426a4d1b77ba008c63d9adae",
@@ -2788,7 +3168,10 @@
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期五 晚上 7點0分~9點30分"
+    "schedule": "每星期五 晚上 7點0分~9點30分",
+    "location": "龍山校區 龍山國中",
+    "address": "南寧路46號",
+    "enrollmentStatus": "停招"
   },
   {
     "id": "wanhua_0919438fb767db009af1fa9ff97392ee",
@@ -2810,7 +3193,10 @@
     "fee": 3000,
     "weeks": 18,
     "quota": 26,
-    "schedule": "每星期一 晚上 7點0分~9點30分"
+    "schedule": "每星期一 晚上 7點0分~9點30分",
+    "location": "龍山校區 龍山國中",
+    "address": "南寧路46號",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "wanhua_06501e17cda775ed8120560eb162209f",
@@ -2832,7 +3218,10 @@
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期二 晚上 7點0分~9點30分"
+    "schedule": "每星期二 晚上 7點0分~9點30分",
+    "location": "龍山校區 龍山國中",
+    "address": "南寧路46號",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "wanhua_e850995d805a961154a75aa95075b06f",
@@ -2854,7 +3243,10 @@
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期三 晚上 7點0分~9點30分"
+    "schedule": "每星期三 晚上 7點0分~9點30分",
+    "location": "萬中校區 萬華國中",
+    "address": "西藏路201號",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "wanhua_3d3a8a740b73f886027e46f51159e2aa",
@@ -2876,7 +3268,10 @@
     "fee": 3000,
     "weeks": 18,
     "quota": 24,
-    "schedule": "每星期四 晚上 7點0分~9點30分"
+    "schedule": "每星期四 晚上 7點0分~9點30分",
+    "location": "萬中校區 萬華國中",
+    "address": "西藏路201號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "wanhua_d5cb1b6c8e756de3922f80b06551377b",
@@ -2898,7 +3293,10 @@
     "fee": 3000,
     "weeks": 18,
     "quota": 28,
-    "schedule": "每星期五 晚上 7點0分~9點30分"
+    "schedule": "每星期五 晚上 7點0分~9點30分",
+    "location": "龍山校區 龍山國中",
+    "address": "南寧路46號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "wanhua_5e76f8925839d89b7dddcee40a33f5e1",
@@ -2920,7 +3318,10 @@
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期一 晚上 7點0分~9點30分"
+    "schedule": "每星期一 晚上 7點0分~9點30分",
+    "location": "龍山校區 龍山國中",
+    "address": "南寧路46號",
+    "enrollmentStatus": "停招"
   },
   {
     "id": "wanhua_529e9e1a93e8b91295f64a39dd4c64c5",
@@ -2942,7 +3343,10 @@
     "fee": 3000,
     "weeks": 18,
     "quota": 26,
-    "schedule": "每星期二 晚上 7點0分~9點30分"
+    "schedule": "每星期二 晚上 7點0分~9點30分",
+    "location": "萬中校區 萬華國中",
+    "address": "西藏路201號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "wanhua_4c338f93f2c5282a1eec1ecee0962508",
@@ -2964,7 +3368,10 @@
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期三 晚上 7點0分~9點30分"
+    "schedule": "每星期三 晚上 7點0分~9點30分",
+    "location": "龍山校區 龍山國中",
+    "address": "南寧路46號",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "wanhua_7328b6b93c8c63148d872d02fc756785",
@@ -2986,7 +3393,10 @@
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期四 晚上 7點0分~9點30分"
+    "schedule": "每星期四 晚上 7點0分~9點30分",
+    "location": "龍山校區 龍山國中",
+    "address": "南寧路46號",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "wanhua_51c09e1fcc6691d16455ea27fb5e692f",
@@ -3008,7 +3418,10 @@
     "fee": 3000,
     "weeks": 18,
     "quota": 40,
-    "schedule": "每星期五 晚上 7點0分~9點30分"
+    "schedule": "每星期五 晚上 7點0分~9點30分",
+    "location": "萬中校區 萬華國中",
+    "address": "西藏路201號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "wanhua_cddf6e93f567d94c0fe9552e515bc09f",
@@ -3030,7 +3443,10 @@
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期一 晚上 7點0分~9點30分"
+    "schedule": "每星期一 晚上 7點0分~9點30分",
+    "location": "龍山校區 龍山國中",
+    "address": "南寧路46號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "wanhua_eb168cd119616657da209aa2debe3c76",
@@ -3052,7 +3468,10 @@
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期二 晚上 7點0分~9點30分"
+    "schedule": "每星期二 晚上 7點0分~9點30分",
+    "location": "龍山校區 龍山國中",
+    "address": "南寧路46號",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "wanhua_3882abda8f9bb21b975d5c5db726bc28",
@@ -3074,7 +3493,10 @@
     "fee": 3000,
     "weeks": 18,
     "quota": 36,
-    "schedule": "每星期三 晚上 7點0分~9點30分"
+    "schedule": "每星期三 晚上 7點0分~9點30分",
+    "location": "萬中校區 萬華國中",
+    "address": "西藏路201號",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "wanhua_1fdc2485a61f15466637da1836bacd5a",
@@ -3096,7 +3518,10 @@
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期四 晚上 7點0分~9點30分"
+    "schedule": "每星期四 晚上 7點0分~9點30分",
+    "location": "萬中校區 萬華國中",
+    "address": "西藏路201號",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "wanhua_ec6bc30e2096b1e426dbdb0bc85e28fd",
@@ -3118,7 +3543,10 @@
     "fee": 3000,
     "weeks": 18,
     "quota": 26,
-    "schedule": "每星期五 晚上 7點0分~9點30分"
+    "schedule": "每星期五 晚上 7點0分~9點30分",
+    "location": "龍山校區 龍山國中",
+    "address": "南寧路46號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "wanhua_1d4dd1d426f897467b3c3619f115c0e0",
@@ -3140,7 +3568,10 @@
     "fee": 3000,
     "weeks": 18,
     "quota": 40,
-    "schedule": "每星期一 晚上 7點0分~9點30分"
+    "schedule": "每星期一 晚上 7點0分~9點30分",
+    "location": "龍山校區 龍山國中",
+    "address": "南寧路46號",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "wanhua_bdc4fdff3be964f8e44a74abebbf4201",
@@ -3162,7 +3593,10 @@
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期二 晚上 7點0分~9點30分"
+    "schedule": "每星期二 晚上 7點0分~9點30分",
+    "location": "龍山校區 龍山國中",
+    "address": "南寧路46號",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "wanhua_650a36589874446c45959b9fc9bb6792",
@@ -3183,8 +3617,11 @@
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
-    "quota": 35,
-    "schedule": "每星期三 晚上 7點0分~9點30分"
+    "quota": 40,
+    "schedule": "每星期三 晚上 7點0分~9點30分",
+    "location": "龍山校區 龍山國中",
+    "address": "南寧路46號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "wanhua_27e6c4c19a2dc51382cc96f3b3273ef3",
@@ -3205,8 +3642,11 @@
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
-    "quota": 32,
-    "schedule": "每星期四 晚上 7點0分~9點30分"
+    "quota": 35,
+    "schedule": "每星期四 晚上 7點0分~9點30分",
+    "location": "萬中校區 萬華國中",
+    "address": "西藏路201號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "wanhua_9ec2bb0e75c19d3cb99b40c72a071e5c",
@@ -3228,7 +3668,10 @@
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期五 晚上 7點0分~9點30分"
+    "schedule": "每星期五 晚上 7點0分~9點30分",
+    "location": "龍山校區 龍山國中",
+    "address": "南寧路46號",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "wanhua_f9d0a5d2abdf47db1fda6048d8b53e29",
@@ -3250,7 +3693,10 @@
     "fee": 3000,
     "weeks": 18,
     "quota": 26,
-    "schedule": "每星期一 晚上 7點0分~9點30分"
+    "schedule": "每星期一 晚上 7點0分~9點30分",
+    "location": "龍山校區 龍山國中",
+    "address": "南寧路46號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "wanhua_c17470174385f4ff964346215c2915ff",
@@ -3272,7 +3718,10 @@
     "fee": 3000,
     "weeks": 18,
     "quota": 26,
-    "schedule": "每星期二 晚上 7點0分~9點30分"
+    "schedule": "每星期二 晚上 7點0分~9點30分",
+    "location": "龍山校區 龍山國中",
+    "address": "南寧路46號",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "wanhua_4985ac5927ab24030d8619e1349bab2e",
@@ -3294,7 +3743,10 @@
     "fee": 3000,
     "weeks": 18,
     "quota": 26,
-    "schedule": "每星期三 晚上 7點0分~9點30分"
+    "schedule": "每星期三 晚上 7點0分~9點30分",
+    "location": "龍山校區 龍山國中",
+    "address": "南寧路46號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "wanhua_c7e4bbec8560cb4e850ad4eec29cdb95",
@@ -3316,7 +3768,10 @@
     "fee": 3000,
     "weeks": 18,
     "quota": 40,
-    "schedule": "每星期四 晚上 7點0分~9點30分"
+    "schedule": "每星期四 晚上 7點0分~9點30分",
+    "location": "龍山校區 龍山國中",
+    "address": "南寧路46號",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "wanhua_ab9969193e3eab356dbd378e1f921ea2",
@@ -3338,7 +3793,10 @@
     "fee": 3000,
     "weeks": 18,
     "quota": 36,
-    "schedule": "每星期五 晚上 7點0分~9點30分"
+    "schedule": "每星期五 晚上 7點0分~9點30分",
+    "location": "龍山校區 龍山國中",
+    "address": "南寧路46號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "wanhua_fe43e33036bbd32944aea51282cd05c3",
@@ -3360,7 +3818,10 @@
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期一 晚上 7點0分~9點30分"
+    "schedule": "每星期一 晚上 7點0分~9點30分",
+    "location": "龍山校區 龍山國中",
+    "address": "南寧路46號",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "wanhua_9c6d1794c77907247bede686cbfed480",
@@ -3382,7 +3843,10 @@
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期二 晚上 7點0分~9點30分"
+    "schedule": "每星期二 晚上 7點0分~9點30分",
+    "location": "龍山校區 龍山國中",
+    "address": "南寧路46號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "wanhua_8e99abbea3c594d3b38f5cd6c9f37867",
@@ -3404,7 +3868,10 @@
     "fee": 3000,
     "weeks": 18,
     "quota": 35,
-    "schedule": "每星期三 晚上 7點0分~9點30分"
+    "schedule": "每星期三 晚上 7點0分~9點30分",
+    "location": "龍山校區 龍山國中",
+    "address": "南寧路46號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "wanhua_6779bdb118b8754e8c0c1d71f0a1c5e5",
@@ -3426,7 +3893,10 @@
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期四 晚上 7點0分~9點30分"
+    "schedule": "每星期四 晚上 7點0分~9點30分",
+    "location": "龍山校區 龍山國中",
+    "address": "南寧路46號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "wanhua_cc254ff0b2936f7c9ece681eba7e72f2",
@@ -3448,7 +3918,10 @@
     "fee": 3000,
     "weeks": 18,
     "quota": 32,
-    "schedule": "每星期五 晚上 7點0分~9點30分"
+    "schedule": "每星期五 晚上 7點0分~9點30分",
+    "location": "龍山校區 龍山國中",
+    "address": "南寧路46號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "wanhua_17e99ff813670ee26b37a5bed0a00280",
@@ -3470,7 +3943,10 @@
     "fee": 3000,
     "weeks": 18,
     "quota": 36,
-    "schedule": "每星期一 晚上 7點0分~9點30分"
+    "schedule": "每星期一 晚上 7點0分~9點30分",
+    "location": "龍山校區 龍山國中",
+    "address": "南寧路46號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "wanhua_fc037a72783bbe4ce7de835153c28e9c",
@@ -3492,7 +3968,10 @@
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期二 晚上 7點0分~9點30分"
+    "schedule": "每星期二 晚上 7點0分~9點30分",
+    "location": "萬中校區 萬華國中",
+    "address": "西藏路201號",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "wanhua_9085d47630c82c4d5e6f1c568f880a9d",
@@ -3514,7 +3993,10 @@
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期三 晚上 7點0分~9點30分"
+    "schedule": "每星期三 晚上 7點0分~9點30分",
+    "location": "龍山校區 龍山國中",
+    "address": "南寧路46號",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "wanhua_3ebea39a24ab0f00995f3fd28f997f0d",
@@ -3536,7 +4018,10 @@
     "fee": 3000,
     "weeks": 18,
     "quota": 36,
-    "schedule": "每星期四 晚上 7點0分~9點30分"
+    "schedule": "每星期四 晚上 7點0分~9點30分",
+    "location": "萬中校區 萬華國中",
+    "address": "西藏路201號",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "wanhua_0c83aa48f8c05ce162a5287ef233d76b",
@@ -3558,7 +4043,10 @@
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期五 晚上 7點0分~9點30分"
+    "schedule": "每星期五 晚上 7點0分~9點30分",
+    "location": "龍山校區 龍山國中",
+    "address": "南寧路46號",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "wanhua_66c2a2dce0c16aca4872cd513d35eee5",
@@ -3580,7 +4068,10 @@
     "fee": 3000,
     "weeks": 18,
     "quota": 35,
-    "schedule": "每星期一 晚上 7點0分~9點30分"
+    "schedule": "每星期一 晚上 7點0分~9點30分",
+    "location": "萬中校區 萬華國中",
+    "address": "西藏路201號",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "wanhua_ce7cecba440688923e74a724939b7445",
@@ -3602,7 +4093,10 @@
     "fee": 3000,
     "weeks": 18,
     "quota": 26,
-    "schedule": "每星期二 晚上 7點0分~9點30分"
+    "schedule": "每星期二 晚上 7點0分~9點30分",
+    "location": "龍山校區 龍山國中",
+    "address": "南寧路46號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "wanhua_2ad6b2242faabd34f93cf3e8fc1fab49",
@@ -3624,7 +4118,10 @@
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期三 晚上 7點0分~9點30分"
+    "schedule": "每星期三 晚上 7點0分~9點30分",
+    "location": "萬中校區 萬華國中",
+    "address": "西藏路201號",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "wanhua_38afeb20a657a3f0281cccf03c9695c5",
@@ -3646,7 +4143,10 @@
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期四 晚上 7點0分~9點30分"
+    "schedule": "每星期四 晚上 7點0分~9點30分",
+    "location": "龍山校區 龍山國中",
+    "address": "南寧路46號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "wanhua_f8aa2ca251f6517e1543090369e1a40d",
@@ -3668,7 +4168,10 @@
     "fee": 1000,
     "weeks": 6,
     "quota": 10,
-    "schedule": "每星期五 晚上 7點0分~9點30分"
+    "schedule": "每星期五 晚上 7點0分~9點30分",
+    "location": "龍山校區 龍山國中",
+    "address": "南寧路46號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "wanhua_c6113238925adba03353aa144c39a09e",
@@ -3690,7 +4193,10 @@
     "fee": 3000,
     "weeks": 18,
     "quota": 26,
-    "schedule": "每星期一 晚上 7點0分~9點30分"
+    "schedule": "每星期一 晚上 7點0分~9點30分",
+    "location": "龍山校區 龍山國中",
+    "address": "南寧路46號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "wanhua_4d4e6278583bed6bccc7184cd21142f4",
@@ -3712,7 +4218,10 @@
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期二 晚上 7點0分~9點30分"
+    "schedule": "每星期二 晚上 7點0分~9點30分",
+    "location": "萬中校區 萬華國中",
+    "address": "西藏路201號",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "wanhua_7e8460daf9484afe9a1a92514dc9b89b",
@@ -3734,7 +4243,10 @@
     "fee": 3000,
     "weeks": 18,
     "quota": 28,
-    "schedule": "每星期三 晚上 7點0分~9點30分"
+    "schedule": "每星期三 晚上 7點0分~9點30分",
+    "location": "龍山校區 龍山國中",
+    "address": "南寧路46號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "wanhua_7ee6e870947a1f7432593748fd364485",
@@ -3756,7 +4268,10 @@
     "fee": 3000,
     "weeks": 18,
     "quota": 26,
-    "schedule": "每星期四 晚上 7點0分~9點30分"
+    "schedule": "每星期四 晚上 7點0分~9點30分",
+    "location": "龍山校區 龍山國中",
+    "address": "南寧路46號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "wanhua_1c0a37bc52dcc8e8e5509174782b18ca",
@@ -3773,11 +4288,15 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "code": "1152CA002",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 36,
-    "schedule": "每星期五 晚上 7點0分~9點30分"
+    "schedule": "每星期五 晚上 7點0分~9點30分",
+    "location": "萬中校區 萬華國中",
+    "address": "西藏路201號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "wanhua_72566926b78c89bb2a27bf9311af034a",
@@ -3799,7 +4318,10 @@
     "fee": 3000,
     "weeks": 18,
     "quota": 26,
-    "schedule": "每星期一 晚上 7點0分~9點30分"
+    "schedule": "每星期一 晚上 7點0分~9點30分",
+    "location": "龍山校區 龍山國中",
+    "address": "南寧路46號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "wanhua_8d89a619db9c2dc7485ed3da5624ec37",
@@ -3821,7 +4343,10 @@
     "fee": 3000,
     "weeks": 18,
     "quota": 35,
-    "schedule": "每星期二 晚上 7點0分~9點30分"
+    "schedule": "每星期二 晚上 7點0分~9點30分",
+    "location": "萬中校區 萬華國中",
+    "address": "西藏路201號",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "wanhua_7fab0934d3a319a1a6d6412a1d31538f",
@@ -3843,7 +4368,10 @@
     "fee": 3000,
     "weeks": 18,
     "quota": 24,
-    "schedule": "每星期三 晚上 7點0分~9點30分"
+    "schedule": "每星期三 晚上 7點0分~9點30分",
+    "location": "龍山校區 龍山國中",
+    "address": "南寧路46號",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "wanhua_96e72e246518a1be15c98b4ac8b3cb0f",
@@ -3865,7 +4393,10 @@
     "fee": 3000,
     "weeks": 18,
     "quota": 32,
-    "schedule": "每星期四 晚上 7點0分~9點30分"
+    "schedule": "每星期四 晚上 7點0分~9點30分",
+    "location": "龍山校區 龍山國中",
+    "address": "南寧路46號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "wanhua_b184dfa28aa27a44bd35f33efea5edb2",
@@ -3886,8 +4417,11 @@
     "credits": 2,
     "fee": 2000,
     "weeks": 12,
-    "quota": 30,
-    "schedule": "每星期一 晚上 7點0分~9點30分"
+    "quota": 25,
+    "schedule": "每星期一 晚上 7點0分~9點30分",
+    "location": "龍山校區 龍山國中",
+    "address": "南寧路46號",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "wanhua_406d2958416f01fc1bb60e081a833fd4",
@@ -3909,7 +4443,10 @@
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期二 晚上 7點0分~9點30分"
+    "schedule": "每星期二 晚上 7點0分~9點30分",
+    "location": "龍山校區 龍山國中",
+    "address": "南寧路46號",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "wanhua_c14f9d1499ce484ce4405180b94313f4",
@@ -3931,7 +4468,10 @@
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期三 晚上 7點0分~9點30分"
+    "schedule": "每星期三 晚上 7點0分~9點30分",
+    "location": "龍山校區 龍山國中",
+    "address": "南寧路46號",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "wanhua_a28c751198dcfb1586a45e08bc9395be",
@@ -3953,7 +4493,10 @@
     "fee": 3000,
     "weeks": 18,
     "quota": 26,
-    "schedule": "每星期四 晚上 7點0分~9點30分"
+    "schedule": "每星期四 晚上 7點0分~9點30分",
+    "location": "龍山校區 龍山國中",
+    "address": "南寧路46號",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "wanhua_d3368b06f7c328dc62a5774a0dfb216b",
@@ -3975,7 +4518,10 @@
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期二 晚上 7點0分~9點30分"
+    "schedule": "每星期二 晚上 7點0分~9點30分",
+    "location": "龍山校區 龍山國中",
+    "address": "南寧路46號",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "wanhua_549362b455974bc4c5b4c0a4478aed72",
@@ -3997,7 +4543,10 @@
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期三 晚上 7點0分~9點30分"
+    "schedule": "每星期三 晚上 7點0分~9點30分",
+    "location": "龍山校區 龍山國中",
+    "address": "南寧路46號",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "wanhua_17b0beb2662b53398caa033e9141748a",
@@ -4019,7 +4568,10 @@
     "fee": 3000,
     "weeks": 18,
     "quota": 26,
-    "schedule": "每星期四 晚上 7點0分~9點30分"
+    "schedule": "每星期四 晚上 7點0分~9點30分",
+    "location": "龍山校區 龍山國中",
+    "address": "南寧路46號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "wanhua_0a2ec281604af9f4ea03a9fbe230d70d",
@@ -4040,8 +4592,11 @@
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
-    "quota": 40,
-    "schedule": "每星期二 晚上 7點0分~9點30分"
+    "quota": 45,
+    "schedule": "每星期二 晚上 7點0分~9點30分",
+    "location": "萬中校區 萬華國中",
+    "address": "西藏路201號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "wanhua_dd40f133e1b0ba120bbf34e0dd1cca99",
@@ -4063,7 +4618,10 @@
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期四 晚上 7點0分~9點30分"
+    "schedule": "每星期四 晚上 7點0分~9點30分",
+    "location": "萬中校區 萬華國中",
+    "address": "西藏路201號",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "wanhua_d7448903f1a330178e1ebaa30710c1ae",
@@ -4085,7 +4643,10 @@
     "fee": 3000,
     "weeks": 18,
     "quota": 26,
-    "schedule": "每星期二 晚上 7點0分~9點30分"
+    "schedule": "每星期二 晚上 7點0分~9點30分",
+    "location": "龍山校區 龍山國中",
+    "address": "南寧路46號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "wanhua_8a797ac4194c6cc730e05d67098a2b3a",
@@ -4107,7 +4668,10 @@
     "fee": 3000,
     "weeks": 18,
     "quota": 26,
-    "schedule": "每星期四 晚上 7點0分~9點30分"
+    "schedule": "每星期四 晚上 7點0分~9點30分",
+    "location": "龍山校區 龍山國中",
+    "address": "南寧路46號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "wanhua_717124acc72d74d10d9df2360a46221f",
@@ -4129,7 +4693,10 @@
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期二 晚上 7點0分~9點30分"
+    "schedule": "每星期二 晚上 7點0分~9點30分",
+    "location": "萬中校區 萬華國中",
+    "address": "西藏路201號",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "wanhua_d15f8c61ffffd81a0c9e1a76381e4844",
@@ -4151,7 +4718,10 @@
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期四 晚上 7點0分~9點30分"
+    "schedule": "每星期四 晚上 7點0分~9點30分",
+    "location": "龍山校區 龍山國中",
+    "address": "南寧路46號",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "wanhua_8203ccab775e2ec5b31369ea6e8c4d40",
@@ -4173,7 +4743,10 @@
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期二 晚上 7點0分~9點30分"
+    "schedule": "每星期二 晚上 7點0分~9點30分",
+    "location": "萬中校區 萬華國中",
+    "address": "西藏路201號",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "wanhua_c3e29d137d72eb2efd9f1c8738d4f34b",
@@ -4195,7 +4768,10 @@
     "fee": 2000,
     "weeks": 12,
     "quota": 30,
-    "schedule": "每星期四 晚上 7點0分~9點30分"
+    "schedule": "每星期四 晚上 7點0分~9點30分",
+    "location": "萬中校區 萬華國中",
+    "address": "西藏路201號",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "wanhua_ba7bc142c6a055ccd4bcdec37b8f3ec6",
@@ -4217,7 +4793,10 @@
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期二 晚上 7點0分~9點30分"
+    "schedule": "每星期二 晚上 7點0分~9點30分",
+    "location": "龍山校區 龍山國中",
+    "address": "南寧路46號",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "wanhua_af7e4d2b6be34ef1204068bb29a95631",
@@ -4234,10 +4813,14 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "code": "1152CA001",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 69,
-    "schedule": "每星期二 晚上 7點0分~9點30分"
+    "schedule": "每星期二 晚上 7點0分~9點30分",
+    "location": "龍山校區 龍山國中",
+    "address": "南寧路46號",
+    "enrollmentStatus": "開課中"
   }
 ]

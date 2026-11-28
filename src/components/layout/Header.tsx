@@ -1,6 +1,7 @@
 import { NavLink } from 'react-router-dom';
 import { Badge } from '@/components/core/Badge';
 import { useIsMobile } from '@/hooks/useIsMobile';
+import { cn } from '@/lib/utils';
 
 const NAV_LINKS = [
   { to: '/', label: '首頁', end: true },
@@ -11,64 +12,66 @@ const NAV_LINKS = [
   { to: '/about', label: '關於' },
 ];
 
+/** 2×2 dot mark from the 鄰學 logo (src/assets/logo.svg): dark / accent / accent / dark. */
+function LogoMark() {
+  return (
+    <span className="grid size-5 grid-cols-2 gap-0.5" aria-hidden>
+      <span className="rounded-full bg-(--color-text-primary)" />
+      <span className="rounded-full bg-(--color-accent)" />
+      <span className="rounded-full bg-(--color-accent)" />
+      <span className="rounded-full bg-(--color-text-primary)" />
+    </span>
+  );
+}
+
 export interface HeaderProps {
   favoritesCount?: number;
   compareCount?: number;
 }
 
+/**
+ * Sticky top bar. It sits inside Layout's flex-column scroll container, so it must not
+ * shrink (`shrink-0`) — otherwise long pages squeeze it below --header-height.
+ */
 export function Header({ favoritesCount = 0, compareCount = 0 }: HeaderProps) {
   const isMobile = useIsMobile();
 
   return (
-    <header
-      style={{
-        height: 'var(--header-height)',
-        display: 'flex',
-        alignItems: 'center',
-        justifyContent: 'space-between',
-        padding: '0 var(--space-4)',
-        background: 'var(--color-surface-bg)',
-        borderBottom: 'var(--border-subtle)',
-        position: 'sticky',
-        top: 0,
-        zIndex: 10,
-      }}
-    >
-      <div style={{ display: 'flex', alignItems: 'center', gap: 'var(--space-6)' }}>
-        <span
-          style={{
-            fontFamily: 'var(--font-display)',
-            fontWeight: 'var(--weight-bold)',
-            fontSize: 'var(--text-lg)',
-          }}
-        >
-          鄰學
-        </span>
-        {!isMobile && (
-          <nav style={{ display: 'flex', gap: 'var(--space-5)' }}>
-            {NAV_LINKS.map((link) => (
-              <NavLink
-                key={link.to}
-                to={link.to}
-                end={link.end}
-                style={({ isActive }) => ({
-                  fontFamily: 'var(--font-body)',
-                  fontSize: 'var(--text-base)',
-                  fontWeight: isActive ? 'var(--weight-semibold)' : 'var(--weight-regular)',
-                  color: isActive ? 'var(--color-accent)' : 'var(--color-text-secondary)',
-                  textDecoration: 'none',
-                })}
-              >
-                {link.label}
-              </NavLink>
-            ))}
-          </nav>
-        )}
-      </div>
+    <header className="sticky top-0 z-10 h-(--header-height) shrink-0 border-b border-black/7 bg-(--color-surface-bg) px-(--space-4) md:px-(--space-6)">
+      {/* Same max width as Layout's page column, so the logo and nav line up with page content */}
+      <div className="mx-auto flex h-full w-full max-w-(--page-max-width) items-center justify-between">
+        <div className="flex items-center gap-(--space-6)">
+          <NavLink to="/" className="flex items-center gap-2 text-(--color-text-primary) no-underline" aria-label="鄰學 首頁">
+            <LogoMark />
+            <span className="font-heading text-(length:--text-lg) leading-none font-bold">鄰學</span>
+          </NavLink>
+          {!isMobile && (
+            <nav className="flex gap-(--space-5)">
+              {NAV_LINKS.map((link) => (
+                <NavLink
+                  key={link.to}
+                  to={link.to}
+                  end={link.end}
+                  className={({ isActive }) =>
+                    cn(
+                      'text-(length:--text-base) leading-none no-underline transition-colors duration-(--dur-fast)',
+                      isActive
+                        ? 'font-semibold text-(--color-accent)'
+                        : 'font-normal text-(--color-text-secondary) hover:text-(--color-text-primary)',
+                    )
+                  }
+                >
+                  {link.label}
+                </NavLink>
+              ))}
+            </nav>
+          )}
+        </div>
 
-      <div style={{ display: 'flex', alignItems: 'center', gap: 'var(--space-2)' }}>
-        {favoritesCount > 0 && <Badge variant="accent">最愛 {favoritesCount}</Badge>}
-        {compareCount > 0 && <Badge variant="dark">比較 {compareCount}</Badge>}
+        <div className="flex items-center gap-(--space-2)">
+          {favoritesCount > 0 && <Badge variant="accent">最愛 {favoritesCount}</Badge>}
+          {compareCount > 0 && <Badge variant="dark">比較 {compareCount}</Badge>}
+        </div>
       </div>
     </header>
   );

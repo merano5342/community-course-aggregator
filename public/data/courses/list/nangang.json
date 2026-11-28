@@ -14,14 +14,17 @@
     "isMixed": true,
     "status": "full",
     "imageUrl": "images_course/nangang/thumb/614eec519f9fa.jpeg",
+    "category": "學術－人文科學類",
     "code": "1152A1001",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
-    "quota": 20,
+    "quota": 22,
     "enrolled": 18,
     "paid": 18,
-    "schedule": "每星期一 下午 2點0分~5點0分"
+    "schedule": "每星期一 下午 2點0分~5點0分",
+    "location": "成德校本部",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "nangang_e34b5d04434364199f26fc4ad7764815",
@@ -38,12 +41,15 @@
     "isMixed": true,
     "status": "full",
     "imageUrl": "images_course/nangang/thumb/6409bcf442594.JPG",
+    "category": "生活藝能－表演藝術類",
     "code": "1152C4002",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 29,
-    "schedule": "每星期一 下午 2點0分~5點0分"
+    "schedule": "每星期一 下午 2點0分~5點0分",
+    "location": "成德校本部",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "nangang_c683860a12542892bda35ae699aa6ee5",
@@ -60,14 +66,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/nangang/thumb/68ceb60411fc1.jpg",
+    "category": "生活藝能－運動舞蹈類",
     "code": "1152C6002",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 25,
-    "enrolled": 12,
-    "paid": 12,
-    "schedule": "每星期一 下午 2點0分~5點0分"
+    "enrolled": 16,
+    "paid": 16,
+    "schedule": "每星期一 下午 2點0分~5點0分",
+    "location": "成德校本部"
   },
   {
     "id": "nangang_4dd388f2f50c55be70de7422a07e81b7",
@@ -84,12 +92,15 @@
     "isMixed": true,
     "status": "full",
     "imageUrl": "images_course/nangang/thumb/5b99da4dcfdcd.jpg",
+    "category": "生活藝能－運動舞蹈類",
     "code": "1152C6003",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 26,
-    "schedule": "每星期一 下午 2點0分~5點0分"
+    "schedule": "每星期一 下午 2點0分~5點0分",
+    "location": "成德校本部",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "nangang_1a0e1c304290bb2928b15ff9bd41ca9d",
@@ -106,12 +117,16 @@
     "isMixed": true,
     "status": "full",
     "imageUrl": "images_course/nangang/thumb/542d4e992ccbb.JPG",
+    "category": "生活藝能－運動舞蹈類",
     "code": "1152C6210",
     "credits": 2,
     "fee": 2000,
     "weeks": 24,
     "quota": 25,
-    "schedule": "每星期一 下午 0點0分~1點30分"
+    "schedule": "每星期一 下午 0點0分~1點30分",
+    "location": "南軟教室 南軟一期多功能教室",
+    "address": "南軟一期B1多功能教室",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "nangang_65e7ab27df2a2b3dbde6c8111bde7eb2",
@@ -128,12 +143,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "images_course/nangang/thumb/623db1374af39.jpg",
+    "category": "生活藝能－運動舞蹈類",
     "code": "1152C6211",
     "credits": 2,
     "fee": 2000,
     "weeks": 24,
     "quota": 25,
-    "schedule": "每星期一 下午 5點50分~7點20分"
+    "schedule": "每星期一 下午 5點50分~7點20分",
+    "location": "南軟教室 南軟一期多功能教室",
+    "address": "南軟一期B1多功能教室",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "nangang_b0368f91599cfbe08f6db7893c9eb81d",
@@ -150,14 +169,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/nangang/thumb/",
+    "category": "生活藝能－生活應用類",
     "code": "1152C8001",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 25,
-    "enrolled": 14,
-    "paid": 14,
-    "schedule": "每星期一 下午 2點0分~5點0分"
+    "enrolled": 15,
+    "paid": 15,
+    "schedule": "每星期一 下午 2點0分~5點0分",
+    "location": "成德校本部"
   },
   {
     "id": "nangang_494b36f50b70c2d94a31d846adf68528",
@@ -174,6 +195,7 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/nangang/thumb/614eec519f9fa.jpeg",
+    "category": "學術－人文科學類",
     "code": "1152A1801",
     "credits": 3,
     "fee": 3000,
@@ -181,7 +203,9 @@
     "quota": 20,
     "enrolled": 1,
     "paid": 1,
-    "schedule": "每星期一 早上 9點30分~12點30分"
+    "schedule": "每星期一 早上 9點30分~12點30分",
+    "location": "數位課程",
+    "enrollmentStatus": "停招"
   },
   {
     "id": "nangang_b824ed17530387095b260d5f46f7e834",
@@ -198,6 +222,7 @@
     "isMixed": true,
     "status": "open",
     "imageUrl": "images_course/nangang/thumb/551e618a44f0f.jpg",
+    "category": "生活藝能－表演藝術類",
     "code": "1152B2006",
     "credits": 3,
     "fee": 3000,
@@ -205,7 +230,9 @@
     "quota": 25,
     "enrolled": 0,
     "paid": 0,
-    "schedule": "每星期一 早上 9點30分~12點30分"
+    "schedule": "每星期一 早上 9點30分~12點30分",
+    "location": "成德校本部",
+    "enrollmentStatus": "停招"
   },
   {
     "id": "nangang_9323252a64595f7a0d1b6c8e3ee472d3",
@@ -222,12 +249,15 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "images_course/nangang/thumb/65fd399ac425f.jpg",
+    "category": "生活藝能－運動舞蹈類",
     "code": "1152C6001",
     "credits": 2,
     "fee": 2000,
     "weeks": 18,
     "quota": 23,
-    "schedule": "每星期一 早上 9點30分~11點30分"
+    "schedule": "每星期一 早上 9點30分~11點30分",
+    "location": "成德校本部",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "nangang_198e5afa8206e62dca6c306514e3b2b7",
@@ -244,14 +274,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/nangang/thumb/69b9f754943bd.jpg",
+    "category": "生活藝能－運動舞蹈類",
     "code": "1152C6005",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "enrolled": 11,
-    "paid": 11,
-    "schedule": "每星期一 早上 9點30分~12點30分"
+    "enrolled": 15,
+    "paid": 15,
+    "schedule": "每星期一 早上 9點30分~12點30分",
+    "location": "成德校本部"
   },
   {
     "id": "nangang_c94cc7d2ce84274f6efafdc97a007598",
@@ -268,14 +300,16 @@
     "isMixed": true,
     "status": "open",
     "imageUrl": "images_course/nangang/thumb/681f796a1701b.jpg",
+    "category": "學術－人文科學類",
     "code": "1152A1002",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "enrolled": 14,
-    "paid": 14,
-    "schedule": "每星期一 晚上 7點0分~10點0分"
+    "enrolled": 17,
+    "paid": 16,
+    "schedule": "每星期一 晚上 7點0分~10點0分",
+    "location": "成德校本部"
   },
   {
     "id": "nangang_4452488d738a13e5ea311b2da4722c0b",
@@ -292,14 +326,17 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "images_course/nangang/thumb/",
+    "category": "生活藝能－美術工藝類",
     "code": "1152A1018",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
-    "quota": 20,
+    "quota": 23,
     "enrolled": 17,
     "paid": 17,
-    "schedule": "每星期一 晚上 7點0分~10點0分"
+    "schedule": "每星期一 晚上 7點0分~10點0分",
+    "location": "成德校本部",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "nangang_d39e56e0c62838b6ff0767ab439a4486",
@@ -316,14 +353,16 @@
     "isMixed": true,
     "status": "open",
     "imageUrl": "images_course/nangang/thumb/6a0a5af88b3c6.png",
+    "category": "學術－社會科學類",
     "code": "1152A2001",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 20,
-    "enrolled": 4,
-    "paid": 4,
-    "schedule": "每星期一 晚上 7點0分~10點0分"
+    "enrolled": 10,
+    "paid": 10,
+    "schedule": "每星期一 晚上 7點0分~10點0分",
+    "location": "成德校本部"
   },
   {
     "id": "nangang_51180f781b842ff733f13d4d7cd5ba37",
@@ -340,14 +379,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/nangang/thumb/69b3b1655bbc4.JPG",
+    "category": "生活藝能－烹飪美食類",
     "code": "1152A2003",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 20,
-    "enrolled": 5,
-    "paid": 5,
-    "schedule": "每星期一 晚上 7點0分~10點0分"
+    "enrolled": 9,
+    "paid": 9,
+    "schedule": "每星期一 晚上 7點0分~10點0分",
+    "location": "成德校本部"
   },
   {
     "id": "nangang_1427d79bf2827711de3c1ba3386831d0",
@@ -364,14 +405,17 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "images_course/nangang/thumb/67dbbbd7a3af5.jpg",
+    "category": "生活藝能－投資理財類",
     "code": "1152A2802",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
-    "quota": 42,
+    "quota": 52,
     "enrolled": 33,
     "paid": 31,
-    "schedule": "每星期一 晚上 7點0分~10點0分"
+    "schedule": "每星期一 晚上 7點0分~10點0分",
+    "location": "數位課程",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "nangang_9d8e379979e46a6419f42a213aea15d7",
@@ -388,14 +432,16 @@
     "isMixed": true,
     "status": "open",
     "imageUrl": "images_course/nangang/thumb/5e65e1185d27b.jpg",
+    "category": "生活藝能－運動舞蹈類",
     "code": "1152B2002",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 25,
-    "enrolled": 18,
-    "paid": 17,
-    "schedule": "每星期一 晚上 7點0分~10點0分"
+    "enrolled": 24,
+    "paid": 24,
+    "schedule": "每星期一 晚上 7點0分~10點0分",
+    "location": "成德校本部"
   },
   {
     "id": "nangang_afc158aa09730a1058e5bd9c61928eaf",
@@ -412,6 +458,7 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "images_course/nangang/thumb/69a98ba7c391a.jpg",
+    "category": "生活藝能－資訊科技類",
     "code": "1152C1005",
     "credits": 3,
     "fee": 3000,
@@ -419,7 +466,9 @@
     "quota": 30,
     "enrolled": 16,
     "paid": 16,
-    "schedule": "每星期一 晚上 7點0分~10點0分"
+    "schedule": "每星期一 晚上 7點0分~10點0分",
+    "location": "成德校本部",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "nangang_dd09f2be68a4f9e0cdc252976680fbf5",
@@ -436,14 +485,16 @@
     "isMixed": true,
     "status": "open",
     "imageUrl": "images_course/nangang/thumb/6a26841993014.jpg",
+    "category": "生活藝能－國際語文類",
     "code": "1152C2001",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 20,
-    "enrolled": 8,
-    "paid": 8,
-    "schedule": "每星期一 晚上 7點0分~10點0分"
+    "enrolled": 16,
+    "paid": 16,
+    "schedule": "每星期一 晚上 7點0分~10點0分",
+    "location": "成德校本部"
   },
   {
     "id": "nangang_f0a7606b32fc2c3251bf586d67a3b3a9",
@@ -460,6 +511,7 @@
     "isMixed": true,
     "status": "open",
     "imageUrl": "images_course/nangang/thumb/67dd078fe8847.jpg",
+    "category": "生活藝能－國際語文類",
     "code": "1152C2311",
     "credits": 3,
     "fee": 3000,
@@ -467,7 +519,9 @@
     "quota": 20,
     "enrolled": 5,
     "paid": 5,
-    "schedule": "每星期一 晚上 6點0分~8點30分"
+    "schedule": "每星期一 晚上 6點0分~8點30分",
+    "location": "南軟教室 南軟二期視聽會議中心",
+    "address": "南軟二期F棟3樓視聽會議中心"
   },
   {
     "id": "nangang_81725b1eadc7aa224f1ee91f54f3e4c8",
@@ -484,14 +538,18 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "images_course/nangang/thumb/66d0802370e13.jpeg",
+    "category": "生活藝能－國際語文類",
     "code": "1152C2411",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
-    "quota": 30,
+    "quota": 25,
     "enrolled": 24,
     "paid": 24,
-    "schedule": "每星期一 晚上 7點0分~10點0分"
+    "schedule": "每星期一 晚上 7點0分~10點0分",
+    "location": "港工校區 南港高工",
+    "address": "臺北市南港區興中路29號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "nangang_f069f64089a5f6b41473a8901f5803d1",
@@ -508,14 +566,16 @@
     "isMixed": true,
     "status": "open",
     "imageUrl": "images_course/nangang/thumb/65f8f524c0ccc.JPG",
+    "category": "生活藝能－美術工藝類",
     "code": "1152C3001",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 24,
-    "enrolled": 5,
-    "paid": 5,
-    "schedule": "每星期一 晚上 7點0分~10點0分"
+    "enrolled": 14,
+    "paid": 14,
+    "schedule": "每星期一 晚上 7點0分~10點0分",
+    "location": "成德校本部"
   },
   {
     "id": "nangang_85ff82fff69765fc00217b1c859c1356",
@@ -532,14 +592,16 @@
     "isMixed": true,
     "status": "open",
     "imageUrl": "images_course/nangang/thumb/5ba9eddd7778d.jpg",
+    "category": "生活藝能－美術工藝類",
     "code": "1152C3003",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 24,
-    "enrolled": 12,
-    "paid": 12,
-    "schedule": "每星期一 晚上 7點0分~10點0分"
+    "enrolled": 18,
+    "paid": 18,
+    "schedule": "每星期一 晚上 7點0分~10點0分",
+    "location": "成德校本部"
   },
   {
     "id": "nangang_2a472f38157d57caf52dbfd32093f843",
@@ -556,6 +618,7 @@
     "isMixed": true,
     "status": "open",
     "imageUrl": "images_course/nangang/thumb/69b6ad32d4939.JPG",
+    "category": "生活藝能－美術工藝類",
     "code": "1152C3007",
     "credits": 3,
     "fee": 3000,
@@ -563,7 +626,9 @@
     "quota": 30,
     "enrolled": 0,
     "paid": 0,
-    "schedule": "每星期一 晚上 7點0分~9點0分"
+    "schedule": "每星期一 晚上 7點0分~9點0分",
+    "location": "成德校本部",
+    "enrollmentStatus": "停招"
   },
   {
     "id": "nangang_bf5e1b46eb9ef1873f1c2ac0c653db12",
@@ -580,14 +645,17 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/nangang/thumb/67e137a250d09.jfif",
+    "category": "生活藝能－美術工藝類",
     "code": "1152C3411",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 22,
-    "enrolled": 10,
-    "paid": 10,
-    "schedule": "每星期一 晚上 7點0分~10點0分"
+    "enrolled": 16,
+    "paid": 16,
+    "schedule": "每星期一 晚上 7點0分~10點0分",
+    "location": "港工校區 南港高工",
+    "address": "臺北市南港區興中路29號"
   },
   {
     "id": "nangang_8dd33685f2b57b9bf164c41c574ced61",
@@ -604,14 +672,17 @@
     "isMixed": true,
     "status": "open",
     "imageUrl": "images_course/nangang/thumb/",
+    "category": "生活藝能－美術工藝類",
     "code": "1152C3412",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 26,
-    "enrolled": 17,
-    "paid": 17,
-    "schedule": "每星期一 晚上 7點0分~10點0分"
+    "enrolled": 20,
+    "paid": 20,
+    "schedule": "每星期一 晚上 7點0分~10點0分",
+    "location": "港工校區 南港高工",
+    "address": "臺北市南港區興中路29號"
   },
   {
     "id": "nangang_287513f3d469b3f0b069df97c66d04b7",
@@ -628,14 +699,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/nangang/thumb/",
+    "category": "生活藝能－表演藝術類",
     "code": "1152C4001",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 20,
-    "enrolled": 11,
-    "paid": 11,
-    "schedule": "每星期一 晚上 7點0分~10點0分"
+    "enrolled": 17,
+    "paid": 17,
+    "schedule": "每星期一 晚上 7點0分~10點0分",
+    "location": "成德校本部"
   },
   {
     "id": "nangang_b6ae685d583cbac2b5a31c6e1d5716f5",
@@ -652,12 +725,15 @@
     "isMixed": true,
     "status": "full",
     "imageUrl": "images_course/nangang/thumb/57f0e995d73b2.jpg",
+    "category": "生活藝能－表演藝術類",
     "code": "1152C4005",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期一 晚上 7點0分~10點0分"
+    "schedule": "每星期一 晚上 7點0分~10點0分",
+    "location": "成德校本部",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "nangang_1426f7ded7ec6bffa9ea950bcab0b00b",
@@ -674,14 +750,17 @@
     "isMixed": true,
     "status": "open",
     "imageUrl": "images_course/nangang/thumb/6419d89471902.jpg",
+    "category": "生活藝能－表演藝術類",
     "code": "1152C4006",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 20,
-    "enrolled": 13,
-    "paid": 13,
-    "schedule": "每星期一 晚上 7點0分~10點0分"
+    "enrolled": 16,
+    "paid": 16,
+    "schedule": "每星期一 晚上 7點0分~10點0分",
+    "location": "成德校本部 成德國中",
+    "address": "臺北市南港區東新街108巷23號"
   },
   {
     "id": "nangang_b61aec752b3cfac57decc78ed1b6140d",
@@ -698,6 +777,7 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "images_course/nangang/thumb/",
+    "category": "生活藝能－表演藝術類",
     "code": "1152C4008",
     "credits": 3,
     "fee": 3000,
@@ -705,7 +785,9 @@
     "quota": 20,
     "enrolled": 12,
     "paid": 12,
-    "schedule": "每星期一 晚上 7點0分~10點0分"
+    "schedule": "每星期一 晚上 7點0分~10點0分",
+    "location": "成德校本部",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "nangang_f057a1aeabbb8fe22be84ca20016889c",
@@ -722,6 +804,7 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "images_course/nangang/thumb/",
+    "category": "生活藝能－運動舞蹈類",
     "code": "1152C6004",
     "credits": 3,
     "fee": 3000,
@@ -729,7 +812,9 @@
     "quota": 22,
     "enrolled": 19,
     "paid": 19,
-    "schedule": "每星期一 晚上 7點0分~10點0分"
+    "schedule": "每星期一 晚上 7點0分~10點0分",
+    "location": "成德校本部",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "nangang_e0df9558a5249c8135535ff4a60a6edc",
@@ -746,14 +831,16 @@
     "isMixed": true,
     "status": "open",
     "imageUrl": "images_course/nangang/thumb/67d4fe913ce29.jpeg",
+    "category": "生活藝能－運動舞蹈類",
     "code": "1152C6007",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "enrolled": 20,
-    "paid": 20,
-    "schedule": "每星期一 晚上 7點0分~10點0分"
+    "enrolled": 22,
+    "paid": 22,
+    "schedule": "每星期一 晚上 7點0分~10點0分",
+    "location": "成德校本部"
   },
   {
     "id": "nangang_7b1bfe58a991ebcb94db8860b5bcc820",
@@ -770,14 +857,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/nangang/thumb/69ad478766a4d.jpg",
+    "category": "生活藝能－運動舞蹈類",
     "code": "1152C6032",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 20,
-    "enrolled": 1,
-    "paid": 1,
-    "schedule": "每星期一 晚上 7點0分~10點0分"
+    "enrolled": 12,
+    "paid": 12,
+    "schedule": "每星期一 晚上 7點0分~10點0分",
+    "location": "成德校本部"
   },
   {
     "id": "nangang_a78663b41ac5098a9314cc3ef660c6e6",
@@ -794,14 +883,17 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/nangang/thumb/623db047e1c66.jpg",
+    "category": "生活藝能－運動舞蹈類",
     "code": "1152C6212",
     "credits": 2,
     "fee": 2000,
     "weeks": 24,
-    "quota": 30,
-    "enrolled": 18,
-    "paid": 18,
-    "schedule": "每星期一 晚上 7點30分~9點0分"
+    "quota": 25,
+    "enrolled": 20,
+    "paid": 20,
+    "schedule": "每星期一 晚上 7點30分~9點0分",
+    "location": "南軟教室 南軟一期多功能教室",
+    "address": "南軟一期B1多功能教室"
   },
   {
     "id": "nangang_6c8ebab9f7db463b8301da4cfbe20ab9",
@@ -818,12 +910,16 @@
     "isMixed": true,
     "status": "full",
     "imageUrl": "images_course/nangang/thumb/6059686b595bd.jpg",
+    "category": "生活藝能－運動舞蹈類",
     "code": "1152C6411",
     "credits": 2,
     "fee": 2000,
     "weeks": 18,
     "quota": 36,
-    "schedule": "每星期一 晚上 7點0分~9點0分"
+    "schedule": "每星期一 晚上 7點0分~9點0分",
+    "location": "港工校區 南港高工",
+    "address": "臺北市南港區興中路29號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "nangang_6008c2ef77515457e7b8d7490d531ea9",
@@ -840,14 +936,18 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "images_course/nangang/thumb/69c3a87223ab7.jpg",
+    "category": "生活藝能－運動舞蹈類",
     "code": "1152C6412",
     "credits": 2,
     "fee": 2000,
     "weeks": 18,
-    "quota": 22,
+    "quota": 20,
     "enrolled": 17,
     "paid": 16,
-    "schedule": "每星期一 晚上 7點0分~9點0分"
+    "schedule": "每星期一 晚上 7點0分~9點0分",
+    "location": "港工校區 南港高工",
+    "address": "臺北市南港區興中路29號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "nangang_9f56f495a002e77c9c7f2de2f58bf559",
@@ -864,14 +964,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/nangang/thumb/6895b4afced96.jpg",
+    "category": "生活藝能－養生保健類",
     "code": "1152C7001",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "enrolled": 19,
-    "paid": 19,
-    "schedule": "每星期一 晚上 7點0分~10點0分"
+    "enrolled": 26,
+    "paid": 26,
+    "schedule": "每星期一 晚上 7點0分~10點0分",
+    "location": "成德校本部"
   },
   {
     "id": "nangang_30496027596be6f55510f30219f034da",
@@ -888,6 +990,7 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "images_course/nangang/thumb/542d0237392c2.jpg",
+    "category": "生活藝能－生活應用類",
     "code": "1152C8002",
     "credits": 3,
     "fee": 3000,
@@ -895,7 +998,9 @@
     "quota": 24,
     "enrolled": 5,
     "paid": 5,
-    "schedule": "每星期一 晚上 7點0分~10點0分"
+    "schedule": "每星期一 晚上 7點0分~10點0分",
+    "location": "成德校本部",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "nangang_646cfdf62c98c8a10cbbeee8fefe717a",
@@ -912,14 +1017,17 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/nangang/thumb/",
+    "category": "生活藝能－生活應用類",
     "code": "1152C8003",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 20,
-    "enrolled": 8,
-    "paid": 8,
-    "schedule": "每星期一 晚上 7點0分~10點0分"
+    "enrolled": 11,
+    "paid": 11,
+    "schedule": "每星期一 晚上 7點0分~10點0分",
+    "location": "成德校本部 成德國中",
+    "address": "臺北市南港區東新街108巷23號"
   },
   {
     "id": "nangang_97877160496471fab78655374fb76e19",
@@ -936,6 +1044,7 @@
     "isMixed": true,
     "status": "full",
     "imageUrl": "images_course/nangang/thumb/5f5d8570e6fea.jpg",
+    "category": "學術－人文科學類",
     "code": "1152A1011",
     "credits": 3,
     "fee": 3000,
@@ -943,7 +1052,9 @@
     "quota": 24,
     "enrolled": 22,
     "paid": 22,
-    "schedule": "每星期二 下午 2點0分~5點0分"
+    "schedule": "每星期二 下午 2點0分~5點0分",
+    "location": "成德校本部",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "nangang_5b2bc3a8cf7ec0cdb4cbc675730fd0cd",
@@ -960,14 +1071,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/nangang/thumb/NONE",
+    "category": "學術－社會科學類",
     "code": "1152A2004",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 20,
-    "enrolled": 2,
-    "paid": 2,
-    "schedule": "每星期二 下午 2點0分~5點0分"
+    "enrolled": 13,
+    "paid": 13,
+    "schedule": "每星期二 下午 2點0分~5點0分",
+    "location": "成德校本部"
   },
   {
     "id": "nangang_f5486c915ef4a3c792e6bdad668d0488",
@@ -984,14 +1097,16 @@
     "isMixed": true,
     "status": "open",
     "imageUrl": "images_course/nangang/thumb/551e63ae683fb.jpg",
+    "category": "生活藝能－表演藝術類",
     "code": "1152B2004",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 25,
-    "enrolled": 10,
-    "paid": 10,
-    "schedule": "每星期二 下午 2點0分~5點0分"
+    "enrolled": 15,
+    "paid": 15,
+    "schedule": "每星期二 下午 2點0分~5點0分",
+    "location": "成德校本部"
   },
   {
     "id": "nangang_ddf39b5455fad45247d00c5d1ba96e8e",
@@ -1008,14 +1123,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/nangang/thumb/69b811e2df4a7.png",
+    "category": "生活藝能－資訊科技類",
     "code": "1152C1004",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "enrolled": 4,
-    "paid": 4,
-    "schedule": "每星期二 下午 2點0分~5點0分"
+    "enrolled": 8,
+    "paid": 8,
+    "schedule": "每星期二 下午 2點0分~5點0分",
+    "location": "成德校本部"
   },
   {
     "id": "nangang_e3b647fc4aefc5985f380257b0f678d5",
@@ -1032,6 +1149,7 @@
     "isMixed": true,
     "status": "full",
     "imageUrl": "images_course/nangang/thumb/69c0f99f87fa8.jpeg",
+    "category": "生活藝能－美術工藝類",
     "code": "1152C3006",
     "credits": 3,
     "fee": 3000,
@@ -1039,7 +1157,9 @@
     "quota": 28,
     "enrolled": 24,
     "paid": 24,
-    "schedule": "每星期二 下午 2點0分~5點0分"
+    "schedule": "每星期二 下午 2點0分~5點0分",
+    "location": "成德校本部",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "nangang_77aa0b318bcb9a2c7795b69453de7e62",
@@ -1056,12 +1176,15 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "images_course/nangang/thumb/66c49459c4c2c.jpg",
+    "category": "生活藝能－影像視覺類",
     "code": "1152C5008",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 24,
-    "schedule": "每星期二 下午 2點0分~5點0分"
+    "schedule": "每星期二 下午 2點0分~5點0分",
+    "location": "成德校本部",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "nangang_6c4b02e02f8e8a663492b18b2bb996af",
@@ -1078,12 +1201,15 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "images_course/nangang/thumb/69c22516e0ae9.jpg",
+    "category": "生活藝能－運動舞蹈類",
     "code": "1152C6018",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 22,
-    "schedule": "每星期二 下午 2點0分~5點0分"
+    "schedule": "每星期二 下午 2點0分~5點0分",
+    "location": "成德校本部",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "nangang_8a2b54ec83805a19f1cb4dc791668d02",
@@ -1100,14 +1226,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/nangang/thumb/6a85042bc280b.jpg",
+    "category": "生活藝能－運動舞蹈類",
     "code": "1152C6023",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 25,
-    "enrolled": 7,
-    "paid": 6,
-    "schedule": "每星期二 下午 2點0分~5點0分"
+    "enrolled": 18,
+    "paid": 18,
+    "schedule": "每星期二 下午 2點0分~5點0分",
+    "location": "成德校本部"
   },
   {
     "id": "nangang_7176f7a2bcc17b4559dfa1a6123cdbc3",
@@ -1124,14 +1252,17 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/nangang/thumb/542d1dd020efa.jpg",
+    "category": "生活藝能－運動舞蹈類",
     "code": "1152C6221",
     "credits": 2,
     "fee": 2000,
     "weeks": 24,
-    "quota": 30,
-    "enrolled": 16,
-    "paid": 16,
-    "schedule": "每星期二 下午 5點50分~7點20分"
+    "quota": 25,
+    "enrolled": 20,
+    "paid": 20,
+    "schedule": "每星期二 下午 5點50分~7點20分",
+    "location": "南軟教室 南軟一期多功能教室",
+    "address": "南軟一期B1多功能教室"
   },
   {
     "id": "nangang_d5c9c0efa8aee5f4ca2ec4fd974fda5e",
@@ -1148,12 +1279,15 @@
     "isMixed": true,
     "status": "full",
     "imageUrl": "images_course/nangang/thumb/5d8c4e0e21113.jpg",
+    "category": "生活藝能－養生保健類",
     "code": "1152C7002",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 24,
-    "schedule": "每星期二 下午 2點0分~5點0分"
+    "schedule": "每星期二 下午 2點0分~5點0分",
+    "location": "成德校本部",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "nangang_2c87aa1580ea0dfca6bcd7875a6744fa",
@@ -1170,14 +1304,16 @@
     "isMixed": true,
     "status": "open",
     "imageUrl": "images_course/nangang/thumb/660029e466373.jpg",
+    "category": "生活藝能－生活應用類",
     "code": "1152C8004",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 20,
-    "enrolled": 16,
-    "paid": 16,
-    "schedule": "每星期二 下午 2點0分~5點0分"
+    "enrolled": 19,
+    "paid": 19,
+    "schedule": "每星期二 下午 2點0分~5點0分",
+    "location": "成德校本部"
   },
   {
     "id": "nangang_6afae9aa7769464bb9c3cd13ef2ec976",
@@ -1194,12 +1330,15 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "images_course/nangang/thumb/68c93c933c554.jpg",
+    "category": "學術－人文科學類",
     "code": "1152A1010",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 32,
-    "schedule": "每星期二 早上 9點30分~12點30分"
+    "schedule": "每星期二 早上 9點30分~12點30分",
+    "location": "成德校本部",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "nangang_845b2a850a6a04391b71231685af8744",
@@ -1216,12 +1355,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "images_course/nangang/thumb/5ca1b7bab7be5.jpg",
+    "category": "學術－自然科學類",
     "code": "1152A3421",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 25,
-    "schedule": "每星期二 早上 9點30分~12點30分"
+    "schedule": "每星期二 早上 9點30分~12點30分",
+    "location": "港工校區 戶外課程",
+    "address": "上課地點，詳參課表或開學班級確認",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "nangang_c94bbb99810e38df596e42e90d9718a9",
@@ -1238,14 +1381,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/nangang/thumb/69cd1751b546b.jpg",
+    "category": "社團－公共性社團類",
     "code": "1152B1005",
     "credits": 2,
     "fee": 2000,
     "weeks": 12,
     "quota": 20,
-    "enrolled": 4,
-    "paid": 4,
-    "schedule": "每星期二 早上 9點30分~12點30分"
+    "enrolled": 17,
+    "paid": 17,
+    "schedule": "每星期二 早上 9點30分~12點30分",
+    "location": "成德校本部"
   },
   {
     "id": "nangang_aa80940f5e8396e5de7b8ef08ff80974",
@@ -1262,12 +1407,15 @@
     "isMixed": true,
     "status": "full",
     "imageUrl": "images_course/nangang/thumb/6409bcf442594.JPG",
+    "category": "生活藝能－表演藝術類",
     "code": "1152C4014",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 29,
-    "schedule": "每星期二 早上 9點30分~12點30分"
+    "schedule": "每星期二 早上 9點30分~12點30分",
+    "location": "成德校本部",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "nangang_04cd030113915044dcf70c39f6b2f688",
@@ -1284,12 +1432,15 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "images_course/nangang/thumb/66c49459c4c2c.jpg",
+    "category": "生活藝能－影像視覺類",
     "code": "1152C5002",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 22,
-    "schedule": "每星期二 早上 9點30分~12點30分"
+    "schedule": "每星期二 早上 9點30分~12點30分",
+    "location": "成德校本部",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "nangang_1f1360e887632a6b39a7b911668c4091",
@@ -1306,14 +1457,16 @@
     "isMixed": true,
     "status": "open",
     "imageUrl": "images_course/nangang/thumb/67d98a8da7b6f.jpg",
+    "category": "生活藝能－運動舞蹈類",
     "code": "1152C6019",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 20,
-    "enrolled": 12,
-    "paid": 12,
-    "schedule": "每星期二 早上 9點30分~12點30分"
+    "enrolled": 17,
+    "paid": 17,
+    "schedule": "每星期二 早上 9點30分~12點30分",
+    "location": "成德校本部"
   },
   {
     "id": "nangang_1f62e2ffea7b68bde9e95f18ba62eb9f",
@@ -1330,14 +1483,18 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "images_course/nangang/thumb/69a507fc829e9.jpg",
+    "category": "生活藝能－生活應用類",
     "code": "1152C8421",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
-    "quota": 25,
+    "quota": 22,
     "enrolled": 17,
     "paid": 17,
-    "schedule": "每星期二 早上 8點30分~11點30分"
+    "schedule": "每星期二 早上 8點30分~11點30分",
+    "location": "港工校區 戶外課程",
+    "address": "上課地點，詳參課表或開學班級確認",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "nangang_811112af81c8bedae1a299621a06ada5",
@@ -1354,6 +1511,7 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/nangang/thumb/6a563ecfb38da.jpg",
+    "category": "學術－人文科學類",
     "code": "1152A1601",
     "credits": 1,
     "fee": 1000,
@@ -1361,7 +1519,10 @@
     "quota": 20,
     "enrolled": 0,
     "paid": 0,
-    "schedule": "每星期二 晚上 7點0分~9點40分"
+    "schedule": "每星期二 晚上 7點0分~9點40分",
+    "location": "成德校本部 成德國中",
+    "address": "臺北市南港區東新街108巷23號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "nangang_94e52eb9647523be44bc177e95bf801a",
@@ -1378,6 +1539,7 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/nangang/thumb/69d909d5e0470.jpg",
+    "category": "生活藝能－生活應用類",
     "code": "1152A2005",
     "credits": 3,
     "fee": 3000,
@@ -1385,7 +1547,10 @@
     "quota": 20,
     "enrolled": 1,
     "paid": 1,
-    "schedule": "每星期二 晚上 7點0分~10點0分"
+    "schedule": "每星期二 晚上 7點0分~10點0分",
+    "location": "成德校本部 成德國中",
+    "address": "臺北市南港區東新街108巷23號",
+    "enrollmentStatus": "停招"
   },
   {
     "id": "nangang_d8a010c6d24489adaf7aa5a485b43a1a",
@@ -1402,12 +1567,15 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "images_course/nangang/thumb/65f6e7380d5b3.png",
+    "category": "生活藝能－投資理財類",
     "code": "1152A2805",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 45,
-    "schedule": "每星期二 晚上 7點0分~10點0分"
+    "schedule": "每星期二 晚上 7點0分~10點0分",
+    "location": "數位課程",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "nangang_312c4be6802e88042d33a886124a905f",
@@ -1424,6 +1592,7 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "images_course/nangang/thumb/",
+    "category": "社團－公共性社團類",
     "code": "1152B1003",
     "credits": 2,
     "fee": 2000,
@@ -1431,7 +1600,9 @@
     "quota": 25,
     "enrolled": 18,
     "paid": 18,
-    "schedule": "每星期二 晚上 7點0分~10點0分"
+    "schedule": "每星期二 晚上 7點0分~10點0分",
+    "location": "成德校本部",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "nangang_b24ef8d8f0cab4a035700973d0300cc5",
@@ -1448,14 +1619,16 @@
     "isMixed": true,
     "status": "open",
     "imageUrl": "images_course/nangang/thumb/5f5dd92025134.jpg",
+    "category": "生活藝能－表演藝術類",
     "code": "1152B2005",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "enrolled": 23,
-    "paid": 23,
-    "schedule": "每星期二 晚上 7點0分~10點0分"
+    "enrolled": 21,
+    "paid": 21,
+    "schedule": "每星期二 晚上 7點0分~10點0分",
+    "location": "成德校本部"
   },
   {
     "id": "nangang_4840582d1398a5e3914025a156a44d1e",
@@ -1472,12 +1645,15 @@
     "isMixed": true,
     "status": "full",
     "imageUrl": "images_course/nangang/thumb/622db497703c5.jpeg",
+    "category": "生活藝能－表演藝術類",
     "code": "1152B2009",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 26,
-    "schedule": "每星期二 晚上 7點0分~10點0分"
+    "schedule": "每星期二 晚上 7點0分~10點0分",
+    "location": "成德校本部",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "nangang_8a8c7204278efab429a46c2e7538977d",
@@ -1494,14 +1670,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/nangang/thumb/",
+    "category": "生活藝能－生活應用類",
     "code": "1152B2011",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
-    "quota": 24,
+    "quota": 22,
     "enrolled": 15,
     "paid": 15,
-    "schedule": "每星期二 晚上 7點0分~10點0分"
+    "schedule": "每星期二 晚上 7點0分~10點0分",
+    "location": "成德校本部"
   },
   {
     "id": "nangang_10baae790b020f1714acf8d28097d7a4",
@@ -1518,12 +1696,15 @@
     "isMixed": true,
     "status": "full",
     "imageUrl": "images_course/nangang/thumb/54236467c3e72.jpg",
+    "category": "生活藝能－表演藝術類",
     "code": "1152B2013",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 32,
-    "schedule": "每星期二 晚上 7點0分~10點0分"
+    "schedule": "每星期二 晚上 7點0分~10點0分",
+    "location": "成德校本部",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "nangang_c6e48815e76481dd6af05ae6fc496322",
@@ -1540,14 +1721,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/nangang/thumb/6238005828fc6.JPG",
+    "category": "生活藝能－表演藝術類",
     "code": "1152B2016",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 20,
-    "enrolled": 10,
-    "paid": 10,
-    "schedule": "每星期二 晚上 7點0分~10點0分"
+    "enrolled": 12,
+    "paid": 12,
+    "schedule": "每星期二 晚上 7點0分~10點0分",
+    "location": "成德校本部"
   },
   {
     "id": "nangang_fd6a5b272a4c1f6f395dd09cd79df8f2",
@@ -1564,14 +1747,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/nangang/thumb/",
+    "category": "生活藝能－表演藝術類",
     "code": "1152B2019",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 25,
-    "enrolled": 12,
-    "paid": 12,
-    "schedule": "每星期二 晚上 7點0分~10點0分"
+    "enrolled": 17,
+    "paid": 17,
+    "schedule": "每星期二 晚上 7點0分~10點0分",
+    "location": "成德校本部"
   },
   {
     "id": "nangang_e2395ade6f5f229558d0961a9690df93",
@@ -1588,6 +1773,7 @@
     "isMixed": true,
     "status": "full",
     "imageUrl": "images_course/nangang/thumb/679334c26e1ed.jpg",
+    "category": "生活藝能－資訊科技類",
     "code": "1152C1002",
     "credits": 3,
     "fee": 3000,
@@ -1595,7 +1781,9 @@
     "quota": 23,
     "enrolled": 10,
     "paid": 9,
-    "schedule": "每星期二 晚上 7點0分~10點0分"
+    "schedule": "每星期二 晚上 7點0分~10點0分",
+    "location": "成德校本部",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "nangang_de6501ed05db9349bd527d43cc59a0d8",
@@ -1612,12 +1800,16 @@
     "isMixed": true,
     "status": "full",
     "imageUrl": "images_course/nangang/thumb/676d10dcaaf63.jpg",
+    "category": "生活藝能－國際語文類",
     "code": "1152C2421",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 25,
-    "schedule": "每星期二 晚上 7點0分~10點0分"
+    "schedule": "每星期二 晚上 7點0分~10點0分",
+    "location": "港工校區 南港高工",
+    "address": "臺北市南港區興中路29號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "nangang_aa17bc37effd421b6025d5252cf0997e",
@@ -1634,14 +1826,17 @@
     "isMixed": true,
     "status": "open",
     "imageUrl": "images_course/nangang/thumb/5c90955c4f025.jpeg",
+    "category": "生活藝能－國際語文類",
     "code": "1152C2422",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 20,
-    "enrolled": 10,
-    "paid": 10,
-    "schedule": "每星期二 晚上 7點0分~10點0分"
+    "enrolled": 14,
+    "paid": 14,
+    "schedule": "每星期二 晚上 7點0分~10點0分",
+    "location": "港工校區 南港高工",
+    "address": "臺北市南港區興中路29號"
   },
   {
     "id": "nangang_68b4cc148215bc03351af6defa3945df",
@@ -1658,14 +1853,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/nangang/thumb/",
+    "category": "生活藝能－美術工藝類",
     "code": "1152C3002",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 20,
-    "enrolled": 5,
-    "paid": 5,
-    "schedule": "每星期二 晚上 7點0分~10點0分"
+    "enrolled": 7,
+    "paid": 7,
+    "schedule": "每星期二 晚上 7點0分~10點0分",
+    "location": "成德校本部"
   },
   {
     "id": "nangang_a3e2cebbe8ae2d9700dff1128c28b94b",
@@ -1682,14 +1879,17 @@
     "isMixed": true,
     "status": "open",
     "imageUrl": "images_course/nangang/thumb/5c9f299603f25.jpg",
+    "category": "生活藝能－美術工藝類",
     "code": "1152C3421",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
-    "quota": 20,
-    "enrolled": 15,
-    "paid": 15,
-    "schedule": "每星期二 晚上 7點0分~10點0分"
+    "quota": 22,
+    "enrolled": 20,
+    "paid": 20,
+    "schedule": "每星期二 晚上 7點0分~10點0分",
+    "location": "港工校區 南港高工",
+    "address": "臺北市南港區興中路29號"
   },
   {
     "id": "nangang_6276d34e1106e1b9d50516591471e2a9",
@@ -1706,14 +1906,17 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/nangang/thumb/69bbb91d3ccb6.JPEG",
+    "category": "生活藝能－美術工藝類",
     "code": "1152C3422",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 20,
-    "enrolled": 8,
-    "paid": 8,
-    "schedule": "每星期二 晚上 7點0分~10點0分"
+    "enrolled": 18,
+    "paid": 18,
+    "schedule": "每星期二 晚上 7點0分~10點0分",
+    "location": "港工校區 南港高工",
+    "address": "臺北市南港區興中路29號"
   },
   {
     "id": "nangang_471e6a1d380f4df9b526c8f26733fd7a",
@@ -1730,14 +1933,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/nangang/thumb/5998479fc40bb.JPG",
+    "category": "生活藝能－表演藝術類",
     "code": "1152C4012",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 25,
-    "enrolled": 18,
-    "paid": 18,
-    "schedule": "每星期二 晚上 7點0分~10點0分"
+    "enrolled": 22,
+    "paid": 22,
+    "schedule": "每星期二 晚上 7點0分~10點0分",
+    "location": "成德校本部"
   },
   {
     "id": "nangang_18aa489728dc3cea43695941cb7755bf",
@@ -1754,14 +1959,16 @@
     "isMixed": true,
     "status": "open",
     "imageUrl": "images_course/nangang/thumb/604dd4f050117.jpg",
+    "category": "生活藝能－表演藝術類",
     "code": "1152C4023",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 25,
-    "enrolled": 0,
-    "paid": 0,
-    "schedule": "每星期二 晚上 7點0分~10點0分"
+    "enrolled": 10,
+    "paid": 10,
+    "schedule": "每星期二 晚上 7點0分~10點0分",
+    "location": "成德校本部"
   },
   {
     "id": "nangang_5e94169a008d2798159d808f36ddd8f1",
@@ -1778,14 +1985,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/nangang/thumb/68c51da1a2160.jpg",
+    "category": "生活藝能－影像視覺類",
     "code": "1152C5003",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 25,
-    "enrolled": 12,
-    "paid": 12,
-    "schedule": "每星期二 晚上 7點0分~10點0分"
+    "enrolled": 23,
+    "paid": 23,
+    "schedule": "每星期二 晚上 7點0分~10點0分",
+    "location": "成德校本部"
   },
   {
     "id": "nangang_2334bf7a1aabb83ec601888c61baea8a",
@@ -1802,14 +2011,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/nangang/thumb/",
+    "category": "生活藝能－運動舞蹈類",
     "code": "1152C6015",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 25,
-    "enrolled": 15,
-    "paid": 15,
-    "schedule": "每星期二 晚上 7點0分~10點0分"
+    "enrolled": 20,
+    "paid": 20,
+    "schedule": "每星期二 晚上 7點0分~10點0分",
+    "location": "成德校本部"
   },
   {
     "id": "nangang_d4aff86966f5997f361533ca255e6bbd",
@@ -1826,6 +2037,7 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "images_course/nangang/thumb/",
+    "category": "生活藝能－運動舞蹈類",
     "code": "1152C6024",
     "credits": 3,
     "fee": 3000,
@@ -1833,7 +2045,9 @@
     "quota": 22,
     "enrolled": 17,
     "paid": 17,
-    "schedule": "每星期二 晚上 7點0分~10點0分"
+    "schedule": "每星期二 晚上 7點0分~10點0分",
+    "location": "成德校本部",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "nangang_f96b3a9b3a4587f0371683d400dc4dff",
@@ -1850,14 +2064,17 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/nangang/thumb/542d1dd020efa.jpg",
+    "category": "生活藝能－運動舞蹈類",
     "code": "1152C6222",
     "credits": 2,
     "fee": 2000,
     "weeks": 24,
-    "quota": 30,
-    "enrolled": 10,
-    "paid": 10,
-    "schedule": "每星期二 晚上 7點30分~9點0分"
+    "quota": 25,
+    "enrolled": 6,
+    "paid": 6,
+    "schedule": "每星期二 晚上 7點30分~9點0分",
+    "location": "南軟教室 南軟一期多功能教室",
+    "address": "南軟一期B1多功能教室"
   },
   {
     "id": "nangang_c44becf92d3c83fc04ac67ef0524f126",
@@ -1874,12 +2091,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "images_course/nangang/thumb/67f8c91c9954a.jpg",
+    "category": "生活藝能－運動舞蹈類",
     "code": "1152C6421",
     "credits": 2,
     "fee": 2000,
     "weeks": 18,
     "quota": 25,
-    "schedule": "每星期二 晚上 7點0分~9點0分"
+    "schedule": "每星期二 晚上 7點0分~9點0分",
+    "location": "港工校區 南港高工",
+    "address": "臺北市南港區興中路29號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "nangang_7dbeee266201de3539a370b277102119",
@@ -1896,12 +2117,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "images_course/nangang/thumb/66d07bd63b75d.jpg",
+    "category": "生活藝能－運動舞蹈類",
     "code": "1152C6422",
     "credits": 1,
     "fee": 1500,
     "weeks": 18,
     "quota": 20,
-    "schedule": "每星期二 晚上 6點50分~8點20分"
+    "schedule": "每星期二 晚上 6點50分~8點20分",
+    "location": "港工校區 南港高工",
+    "address": "臺北市南港區興中路29號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "nangang_03635e6a42cb75a75850dd7318f5b85f",
@@ -1918,12 +2143,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "images_course/nangang/thumb/66f4fbe07643d.jpg",
+    "category": "生活藝能－運動舞蹈類",
     "code": "1152C6423",
     "credits": 1,
     "fee": 1500,
     "weeks": 18,
     "quota": 20,
-    "schedule": "每星期二 晚上 8點20分~9點50分"
+    "schedule": "每星期二 晚上 8點20分~9點50分",
+    "location": "港工校區 南港高工",
+    "address": "臺北市南港區興中路29號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "nangang_836079e779b76bde4f0c1a23e5b236f4",
@@ -1940,6 +2169,7 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "images_course/nangang/thumb/67c5a164c0202.jpg",
+    "category": "生活藝能－運動舞蹈類",
     "code": "1152C6424",
     "credits": 3,
     "fee": 3000,
@@ -1947,7 +2177,10 @@
     "quota": 22,
     "enrolled": 19,
     "paid": 19,
-    "schedule": "每星期二 晚上 7點0分~10點0分"
+    "schedule": "每星期二 晚上 7點0分~10點0分",
+    "location": "港工校區 南港高工",
+    "address": "臺北市南港區興中路29號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "nangang_37b658f0a5deb8938faa13c47a0625db",
@@ -1964,12 +2197,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "images_course/nangang/thumb/66f5004214396.jpg",
+    "category": "生活藝能－運動舞蹈類",
     "code": "1152C6425",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
-    "quota": 22,
-    "schedule": "每星期二 晚上 7點0分~10點0分"
+    "quota": 20,
+    "schedule": "每星期二 晚上 7點0分~10點0分",
+    "location": "港工校區 南港高工",
+    "address": "臺北市南港區興中路29號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "nangang_403b89d206926622b50d0ad7b376cbe9",
@@ -1986,14 +2223,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/nangang/thumb/",
+    "category": "生活藝能－養生保健類",
     "code": "1152C7012",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 20,
-    "enrolled": 8,
-    "paid": 8,
-    "schedule": "每星期二 晚上 7點0分~10點0分"
+    "enrolled": 11,
+    "paid": 11,
+    "schedule": "每星期二 晚上 7點0分~10點0分",
+    "location": "成德校本部"
   },
   {
     "id": "nangang_3b889f6d040347a157484dbca120659d",
@@ -2010,14 +2249,17 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/nangang/thumb/65fb981c37288.png",
+    "category": "生活藝能－養生保健類",
     "code": "1152C7421",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 25,
-    "enrolled": 9,
-    "paid": 9,
-    "schedule": "每星期二 晚上 7點0分~10點0分"
+    "enrolled": 20,
+    "paid": 20,
+    "schedule": "每星期二 晚上 7點0分~10點0分",
+    "location": "港工校區 南港高工",
+    "address": "臺北市南港區興中路29號"
   },
   {
     "id": "nangang_a9c0bcc50d33fe36681d2278f4c4f2f8",
@@ -2034,14 +2276,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/nangang/thumb/669725b785197.jpg",
+    "category": "生活藝能－生活應用類",
     "code": "1152C8005",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 20,
-    "enrolled": 6,
-    "paid": 6,
-    "schedule": "每星期二 晚上 7點0分~10點0分"
+    "enrolled": 8,
+    "paid": 8,
+    "schedule": "每星期二 晚上 7點0分~10點0分",
+    "location": "成德校本部"
   },
   {
     "id": "nangang_d6b95a667dcd28275d3a7f47b44e9f0b",
@@ -2058,14 +2302,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/nangang/thumb/69bd4238bdf70.jpg",
+    "category": "學術－自然科學類",
     "code": "1152C8012",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 25,
-    "enrolled": 1,
-    "paid": 1,
-    "schedule": "每星期二 晚上 7點0分~10點0分"
+    "enrolled": 4,
+    "paid": 4,
+    "schedule": "每星期二 晚上 7點0分~10點0分",
+    "location": "成德校本部"
   },
   {
     "id": "nangang_4116565133d59b3ff5b241f56efab1b6",
@@ -2082,14 +2328,18 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "images_course/nangang/thumb/6a283aa25d746.jpeg",
+    "category": "生活藝能－生活應用類",
     "code": "1152C8422",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
-    "quota": 20,
+    "quota": 21,
     "enrolled": 15,
     "paid": 15,
-    "schedule": "每星期二 晚上 7點0分~10點0分"
+    "schedule": "每星期二 晚上 7點0分~10點0分",
+    "location": "港工校區 南港高工",
+    "address": "臺北市南港區興中路29號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "nangang_6d2e592593f2a3fcfa9cce16ba3a218a",
@@ -2106,14 +2356,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/nangang/thumb/",
+    "category": "生活藝能－烹飪美食類",
     "code": "1152C9002",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 20,
-    "enrolled": 3,
-    "paid": 3,
-    "schedule": "每星期二 晚上 7點0分~10點0分"
+    "enrolled": 19,
+    "paid": 19,
+    "schedule": "每星期二 晚上 7點0分~10點0分",
+    "location": "成德校本部"
   },
   {
     "id": "nangang_a253ffc60ba9cb4c00e7a1c831054945",
@@ -2130,14 +2382,17 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/nangang/thumb/67d666cb0f186.jpg",
+    "category": "生活藝能－烹飪美食類",
     "code": "1152C9421",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
-    "quota": 30,
-    "enrolled": 19,
-    "paid": 18,
-    "schedule": "每星期二 晚上 7點0分~10點0分"
+    "quota": 28,
+    "enrolled": 26,
+    "paid": 26,
+    "schedule": "每星期二 晚上 7點0分~10點0分",
+    "location": "港工校區 南港高工",
+    "address": "臺北市南港區興中路29號"
   },
   {
     "id": "nangang_af6042c1911a5c3fb1e281c9bcdf4e3c",
@@ -2154,14 +2409,17 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/nangang/thumb/69e61a9f0b430.jpg",
+    "category": "學術－人文科學類",
     "code": "1152A1003",
     "credits": 2,
     "fee": 2000,
     "weeks": 12,
     "quota": 30,
-    "enrolled": 7,
-    "paid": 7,
-    "schedule": "每星期三 下午 2點0分~5點0分"
+    "enrolled": 16,
+    "paid": 16,
+    "schedule": "每星期三 下午 2點0分~5點0分",
+    "location": "專案課程 特色計畫",
+    "address": "臺北市南港區東新街108巷23號"
   },
   {
     "id": "nangang_3ac02e7f776eb0b186c18e171b889633",
@@ -2178,12 +2436,15 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "images_course/nangang/thumb/65f6e7380d5b3.png",
+    "category": "生活藝能－投資理財類",
     "code": "1152A2803",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 22,
-    "schedule": "每星期三 下午 2點0分~5點0分"
+    "schedule": "每星期三 下午 2點0分~5點0分",
+    "location": "數位課程",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "nangang_d185a8c46cc9e79c98b7666ac687db00",
@@ -2200,12 +2461,15 @@
     "isMixed": true,
     "status": "full",
     "imageUrl": "images_course/nangang/thumb/622db497703c5.jpeg",
+    "category": "生活藝能－表演藝術類",
     "code": "1152B2012",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 26,
-    "schedule": "每星期三 下午 2點0分~5點0分"
+    "schedule": "每星期三 下午 2點0分~5點0分",
+    "location": "成德校本部",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "nangang_0b1996717b634b18cc1d1c5a94ac93ef",
@@ -2222,6 +2486,7 @@
     "isMixed": true,
     "status": "full",
     "imageUrl": "images_course/nangang/thumb/650952948995d.jpg",
+    "category": "生活藝能－表演藝術類",
     "code": "1152B2014",
     "credits": 3,
     "fee": 3000,
@@ -2229,7 +2494,9 @@
     "quota": 22,
     "enrolled": 20,
     "paid": 20,
-    "schedule": "每星期三 下午 2點0分~5點0分"
+    "schedule": "每星期三 下午 2點0分~5點0分",
+    "location": "成德校本部",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "nangang_0ecf3cbc2a2baf9d37c8cc9dc60fee40",
@@ -2246,12 +2513,15 @@
     "isMixed": true,
     "status": "full",
     "imageUrl": "images_course/nangang/thumb/57f0e995d73b2.jpg",
+    "category": "生活藝能－表演藝術類",
     "code": "1152C4010",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期三 下午 2點0分~5點0分"
+    "schedule": "每星期三 下午 2點0分~5點0分",
+    "location": "成德校本部",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "nangang_df9a40a82c5b579bfe9830d604a156d2",
@@ -2268,6 +2538,7 @@
     "isMixed": true,
     "status": "open",
     "imageUrl": "images_course/nangang/thumb/5bac2911289a7.jpg",
+    "category": "生活藝能－運動舞蹈類",
     "code": "1152C6008",
     "credits": 3,
     "fee": 3000,
@@ -2275,7 +2546,8 @@
     "quota": 35,
     "enrolled": 17,
     "paid": 17,
-    "schedule": "每星期三 下午 2點0分~5點0分"
+    "schedule": "每星期三 下午 2點0分~5點0分",
+    "location": "成德校本部"
   },
   {
     "id": "nangang_db304427ab468204619ac1afa265508c",
@@ -2292,6 +2564,7 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/nangang/thumb/68cec0a14972d.jpg",
+    "category": "生活藝能－運動舞蹈類",
     "code": "1152C6010",
     "credits": 3,
     "fee": 3000,
@@ -2299,7 +2572,9 @@
     "quota": 20,
     "enrolled": 1,
     "paid": 1,
-    "schedule": "每星期三 下午 2點0分~5點0分"
+    "schedule": "每星期三 下午 2點0分~5點0分",
+    "location": "成德校本部",
+    "enrollmentStatus": "停招"
   },
   {
     "id": "nangang_6ce004ef9e64a20947537a1f7f0aeeeb",
@@ -2316,14 +2591,16 @@
     "isMixed": true,
     "status": "open",
     "imageUrl": "images_course/nangang/thumb/",
+    "category": "生活藝能－表演藝術類",
     "code": "1152C6031",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 20,
-    "enrolled": 5,
-    "paid": 4,
-    "schedule": "每星期三 下午 2點0分~5點0分"
+    "enrolled": 13,
+    "paid": 13,
+    "schedule": "每星期三 下午 2點0分~5點0分",
+    "location": "成德校本部"
   },
   {
     "id": "nangang_0f70a965ec12d4a4013518ceb8318dfa",
@@ -2340,14 +2617,17 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/nangang/thumb/67b1ee43c1d4b.JPG",
+    "category": "生活藝能－運動舞蹈類",
     "code": "1152C6231",
     "credits": 2,
     "fee": 2000,
     "weeks": 24,
     "quota": 25,
-    "enrolled": 22,
-    "paid": 22,
-    "schedule": "每星期三 下午 5點50分~7點20分"
+    "enrolled": 21,
+    "paid": 21,
+    "schedule": "每星期三 下午 5點50分~7點20分",
+    "location": "南軟教室 南軟一期多功能教室",
+    "address": "南軟一期B1多功能教室"
   },
   {
     "id": "nangang_3c1fd66333803f56af22f9e18028ba65",
@@ -2364,12 +2644,16 @@
     "isMixed": true,
     "status": "full",
     "imageUrl": "images_course/nangang/thumb/542d4e992ccbb.JPG",
+    "category": "生活藝能－運動舞蹈類",
     "code": "1152C6330",
     "credits": 2,
     "fee": 2000,
     "weeks": 24,
     "quota": 20,
-    "schedule": "每星期三 下午 0點0分~1點30分"
+    "schedule": "每星期三 下午 0點0分~1點30分",
+    "location": "南軟教室 南軟二期水景公園 F棟1樓玻璃屋",
+    "address": "南軟二期水景公園 F棟1樓玻璃屋",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "nangang_cb055e87af44b07f8ea17eb285827812",
@@ -2386,6 +2670,7 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "images_course/nangang/thumb/67f8b19e3ce1a.jpg",
+    "category": "生活藝能－生活應用類",
     "code": "1152C8009",
     "credits": 3,
     "fee": 3000,
@@ -2393,7 +2678,9 @@
     "quota": 22,
     "enrolled": 9,
     "paid": 9,
-    "schedule": "每星期三 下午 2點0分~5點0分"
+    "schedule": "每星期三 下午 2點0分~5點0分",
+    "location": "成德校本部",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "nangang_3ede4c2585030a804b092feb0c463ba4",
@@ -2410,12 +2697,15 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "images_course/nangang/thumb/68c925f191af5.jpg",
+    "category": "學術－人文科學類",
     "code": "1152A1004",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 31,
-    "schedule": "每星期三 早上 9點30分~12點30分"
+    "schedule": "每星期三 早上 9點30分~12點30分",
+    "location": "成德校本部",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "nangang_93376206772c9aba450577d1077413a6",
@@ -2432,14 +2722,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/nangang/thumb/5431320536271.jpg",
+    "category": "生活藝能－養生保健類",
     "code": "1152A3001",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 25,
-    "enrolled": 10,
-    "paid": 10,
-    "schedule": "每星期三 早上 9點30分~12點30分"
+    "enrolled": 11,
+    "paid": 11,
+    "schedule": "每星期三 早上 9點30分~12點30分",
+    "location": "成德校本部"
   },
   {
     "id": "nangang_e0fe919ff02a04901f57d24a84b2aaf5",
@@ -2456,12 +2748,15 @@
     "isMixed": true,
     "status": "full",
     "imageUrl": "images_course/nangang/thumb/65fba721be993.JPG",
+    "category": "生活藝能－表演藝術類",
     "code": "1152B2010",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 22,
-    "schedule": "每星期三 早上 9點30分~12點30分"
+    "schedule": "每星期三 早上 9點30分~12點30分",
+    "location": "成德校本部",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "nangang_d85bd2edb1549173b5dbd2cb49bb8b60",
@@ -2478,12 +2773,15 @@
     "isMixed": true,
     "status": "full",
     "imageUrl": "images_course/nangang/thumb/662f06aa86cf5.png",
+    "category": "生活藝能－運動舞蹈類",
     "code": "1152C6006",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 24,
-    "schedule": "每星期三 早上 9點30分~12點30分"
+    "schedule": "每星期三 早上 9點30分~12點30分",
+    "location": "成德校本部",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "nangang_d523f28dd75d4d32d19dda3c17d523ef",
@@ -2500,12 +2798,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "images_course/nangang/thumb/61a605da6dc3d.jpg",
+    "category": "生活藝能－運動舞蹈類",
     "code": "1152C6431",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 25,
-    "schedule": "每星期三 早上 8點30分~11點30分"
+    "schedule": "每星期三 早上 8點30分~11點30分",
+    "location": "港工校區 戶外課程",
+    "address": "上課地點，詳參課表或開學班級確認",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "nangang_58279cfac5c616be65202f2286197bbe",
@@ -2522,12 +2824,15 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "images_course/nangang/thumb/69ac19943898b.jpg",
+    "category": "學術－自然科學類",
     "code": "1152C7003",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期三 早上 9點30分~12點30分"
+    "schedule": "每星期三 早上 9點30分~12點30分",
+    "location": "成德校本部",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "nangang_8aeb3742cabbbb689e8fed58aba0d9df",
@@ -2544,14 +2849,17 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/nangang/thumb/69a540262d7a9.jpg",
+    "category": "生活藝能－生活應用類",
     "code": "1152C8431",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 25,
-    "enrolled": 4,
-    "paid": 3,
-    "schedule": "每星期三 早上 8點30分~11點30分"
+    "enrolled": 7,
+    "paid": 7,
+    "schedule": "每星期三 早上 8點30分~11點30分",
+    "location": "港工校區 戶外課程",
+    "address": "上課地點，詳參課表或開學班級確認"
   },
   {
     "id": "nangang_661e3c8693f7921bed9510ac6df060d7",
@@ -2568,6 +2876,7 @@
     "isMixed": true,
     "status": "full",
     "imageUrl": "images_course/nangang/thumb/69bcf16fd0c4a.jpg",
+    "category": "學術－人文科學類",
     "code": "1152A1005",
     "credits": 3,
     "fee": 3000,
@@ -2575,7 +2884,9 @@
     "quota": 20,
     "enrolled": 13,
     "paid": 13,
-    "schedule": "每星期三 晚上 7點0分~10點0分"
+    "schedule": "每星期三 晚上 7點0分~10點0分",
+    "location": "成德校本部",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "nangang_3fc8f84e19fb00dfa3fb3069d243d594",
@@ -2592,6 +2903,7 @@
     "isMixed": true,
     "status": "full",
     "imageUrl": "images_course/nangang/thumb/67ed44175cffd.jpg",
+    "category": "學術－社會科學類",
     "code": "1152A1006",
     "credits": 3,
     "fee": 3000,
@@ -2599,7 +2911,9 @@
     "quota": 30,
     "enrolled": 27,
     "paid": 26,
-    "schedule": "每星期三 晚上 7點0分~10點0分"
+    "schedule": "每星期三 晚上 7點0分~10點0分",
+    "location": "成德校本部",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "nangang_8d7ed9dfac727aeae68196dd09119b19",
@@ -2616,14 +2930,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/nangang/thumb/6853c0643a604.JPG",
+    "category": "生活藝能－美術工藝類",
     "code": "1152A1008",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 20,
-    "enrolled": 12,
-    "paid": 12,
-    "schedule": "每星期三 晚上 7點0分~10點0分"
+    "enrolled": 18,
+    "paid": 18,
+    "schedule": "每星期三 晚上 7點0分~10點0分",
+    "location": "成德校本部"
   },
   {
     "id": "nangang_f210d6e0fa81426e06ba8fd9559a40ef",
@@ -2640,14 +2956,16 @@
     "isMixed": true,
     "status": "open",
     "imageUrl": "images_course/nangang/thumb/6507fcce8fd4c.jpg",
+    "category": "學術－人文科學類",
     "code": "1152A1009",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 24,
-    "enrolled": 8,
-    "paid": 8,
-    "schedule": "每星期三 晚上 7點0分~10點0分"
+    "enrolled": 13,
+    "paid": 13,
+    "schedule": "每星期三 晚上 7點0分~10點0分",
+    "location": "成德校本部"
   },
   {
     "id": "nangang_d5c7ce2056e4d1419fbe2858a0e6578d",
@@ -2664,6 +2982,7 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/nangang/thumb/",
+    "category": "學術－人文科學類",
     "code": "1152A1012",
     "credits": 2,
     "fee": 2000,
@@ -2671,7 +2990,10 @@
     "quota": 20,
     "enrolled": 0,
     "paid": 0,
-    "schedule": "每星期三 晚上 7點0分~9點40分"
+    "schedule": "每星期三 晚上 7點0分~9點40分",
+    "location": "成德校本部 成德國中",
+    "address": "臺北市南港區東新街108巷23號",
+    "enrollmentStatus": "停招"
   },
   {
     "id": "nangang_bf4c1a08276e846b703c18b570ef3652",
@@ -2688,6 +3010,7 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "images_course/nangang/thumb/5d8b5bab40bb3.jpg",
+    "category": "生活藝能－美術工藝類",
     "code": "1152A1431",
     "credits": 3,
     "fee": 3000,
@@ -2695,7 +3018,10 @@
     "quota": 26,
     "enrolled": 18,
     "paid": 18,
-    "schedule": "每星期三 晚上 7點0分~10點0分"
+    "schedule": "每星期三 晚上 7點0分~10點0分",
+    "location": "港工校區 南港高工",
+    "address": "臺北市南港區興中路29號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "nangang_c9f24ed6ccfdae6c100d9ec01ea398a8",
@@ -2712,6 +3038,7 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "images_course/nangang/thumb/68775542899ff.png",
+    "category": "學術－人文科學類",
     "code": "1152A1807",
     "credits": 3,
     "fee": 3000,
@@ -2719,7 +3046,9 @@
     "quota": 26,
     "enrolled": 5,
     "paid": 3,
-    "schedule": "每星期三 晚上 7點0分~10點0分"
+    "schedule": "每星期三 晚上 7點0分~10點0分",
+    "location": "數位課程",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "nangang_e888e0e7c4227fee3760c371ea912ceb",
@@ -2736,6 +3065,7 @@
     "isMixed": true,
     "status": "open",
     "imageUrl": "images_course/nangang/thumb/",
+    "category": "學術－社會科學類",
     "code": "1152A2002",
     "credits": 3,
     "fee": 3000,
@@ -2743,7 +3073,10 @@
     "quota": 75,
     "enrolled": 5,
     "paid": 5,
-    "schedule": "每星期三 晚上 7點0分~10點0分"
+    "schedule": "每星期三 晚上 7點0分~10點0分",
+    "location": "成德校本部 成德國中",
+    "address": "臺北市南港區東新街108巷23號",
+    "enrollmentStatus": "停招"
   },
   {
     "id": "nangang_8a5681f3e794cb68db951e305f0d0bbc",
@@ -2760,6 +3093,7 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/nangang/thumb/69a15a831cc0b.JPG",
+    "category": "生活藝能－養生保健類",
     "code": "1152A2006",
     "credits": 3,
     "fee": 3000,
@@ -2767,7 +3101,10 @@
     "quota": 25,
     "enrolled": 2,
     "paid": 2,
-    "schedule": "每星期三 晚上 7點0分~10點0分"
+    "schedule": "每星期三 晚上 7點0分~10點0分",
+    "location": "成德校本部 成德國中",
+    "address": "臺北市南港區東新街108巷23號",
+    "enrollmentStatus": "停招"
   },
   {
     "id": "nangang_ce809fabd1e88ac359ea99b5c3d70e8d",
@@ -2784,14 +3121,18 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/nangang/thumb/69392be953e80.jpg",
+    "category": "學術－社會科學類",
     "code": "1152A2431",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
-    "quota": 35,
+    "quota": 30,
     "enrolled": 34,
     "paid": 34,
-    "schedule": "每星期三 晚上 7點0分~10點0分"
+    "schedule": "每星期三 晚上 7點0分~10點0分",
+    "location": "港工校區 南港高工",
+    "address": "臺北市南港區興中路29號",
+    "enrollmentStatus": "停招"
   },
   {
     "id": "nangang_aa578315264cff54decb87e721d20013",
@@ -2808,12 +3149,15 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "images_course/nangang/thumb/6417d16f732fa.png",
+    "category": "生活藝能－投資理財類",
     "code": "1152A2804",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 42,
-    "schedule": "每星期三 晚上 7點0分~10點0分"
+    "schedule": "每星期三 晚上 7點0分~10點0分",
+    "location": "數位課程",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "nangang_a88946c5535d7b6c7c6fb255641f0f13",
@@ -2830,6 +3174,7 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/nangang/thumb/650d4fcd908f5.jpg",
+    "category": "社團－公共性社團類",
     "code": "1152B1002",
     "credits": 2,
     "fee": 2000,
@@ -2837,7 +3182,9 @@
     "quota": 20,
     "enrolled": 1,
     "paid": 1,
-    "schedule": "每星期三 晚上 7點0分~10點0分"
+    "schedule": "每星期三 晚上 7點0分~10點0分",
+    "location": "成德校本部",
+    "enrollmentStatus": "停招"
   },
   {
     "id": "nangang_cb0e43ea378ca2c101981c20acb644ab",
@@ -2854,14 +3201,16 @@
     "isMixed": true,
     "status": "open",
     "imageUrl": "images_course/nangang/thumb/69bbcff7a0b64.jpg",
+    "category": "生活藝能－表演藝術類",
     "code": "1152B2003",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 20,
-    "enrolled": 15,
-    "paid": 15,
-    "schedule": "每星期三 晚上 7點0分~10點0分"
+    "enrolled": 17,
+    "paid": 17,
+    "schedule": "每星期三 晚上 7點0分~10點0分",
+    "location": "成德校本部"
   },
   {
     "id": "nangang_656776bc842896a7ebf49d001307dc01",
@@ -2878,6 +3227,7 @@
     "isMixed": true,
     "status": "full",
     "imageUrl": "images_course/nangang/thumb/68cd60bab472f.jpg",
+    "category": "生活藝能－國際語文類",
     "code": "1152C2004",
     "credits": 3,
     "fee": 3000,
@@ -2885,7 +3235,9 @@
     "quota": 25,
     "enrolled": 19,
     "paid": 19,
-    "schedule": "每星期三 晚上 7點0分~10點0分"
+    "schedule": "每星期三 晚上 7點0分~10點0分",
+    "location": "成德校本部",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "nangang_960f19f580d14257ec346df0f0a1f74e",
@@ -2902,14 +3254,17 @@
     "isMixed": true,
     "status": "open",
     "imageUrl": "images_course/nangang/thumb/67dd063c0d9c6.jpg",
+    "category": "生活藝能－國際語文類",
     "code": "1152C2331",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 20,
-    "enrolled": 5,
-    "paid": 5,
-    "schedule": "每星期三 晚上 6點0分~8點30分"
+    "enrolled": 10,
+    "paid": 10,
+    "schedule": "每星期三 晚上 6點0分~8點30分",
+    "location": "南軟教室 南軟二期視聽會議中心",
+    "address": "南軟二期F棟3樓視聽會議中心"
   },
   {
     "id": "nangang_09bd40386ca6ed3e4a6c42ee61daa2d3",
@@ -2926,14 +3281,17 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/nangang/thumb/693926b6489f6.jpg",
+    "category": "生活藝能－國際語文類",
     "code": "1152C2431",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
-    "quota": 25,
-    "enrolled": 13,
-    "paid": 13,
-    "schedule": "每星期三 晚上 7點0分~10點0分"
+    "quota": 20,
+    "enrolled": 15,
+    "paid": 15,
+    "schedule": "每星期三 晚上 7點0分~10點0分",
+    "location": "港工校區 南港高工",
+    "address": "臺北市南港區興中路29號"
   },
   {
     "id": "nangang_fc64e9751654318eb62fd9dbc07425bb",
@@ -2950,14 +3308,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/nangang/thumb/6aa4e05090860.jpg",
+    "category": "生活藝能－美術工藝類",
     "code": "1152C3005",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "enrolled": 13,
-    "paid": 13,
-    "schedule": "每星期三 晚上 7點0分~10點0分"
+    "enrolled": 15,
+    "paid": 15,
+    "schedule": "每星期三 晚上 7點0分~10點0分",
+    "location": "成德校本部"
   },
   {
     "id": "nangang_d131245afacaaaf1045053f574f2da55",
@@ -2974,6 +3334,7 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/nangang/thumb/69b2a514a1da5.png",
+    "category": "生活藝能－美術工藝類",
     "code": "1152C3009",
     "credits": 3,
     "fee": 3000,
@@ -2981,7 +3342,9 @@
     "quota": 15,
     "enrolled": 1,
     "paid": 1,
-    "schedule": "每星期三 晚上 7點0分~10點0分"
+    "schedule": "每星期三 晚上 7點0分~10點0分",
+    "location": "成德校本部",
+    "enrollmentStatus": "停招"
   },
   {
     "id": "nangang_c78220dfdea44b03b55462edc1bdd8cd",
@@ -2998,14 +3361,17 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/nangang/thumb/69bbb37f84ba5.JPEG",
+    "category": "生活藝能－美術工藝類",
     "code": "1152C3431",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 26,
-    "enrolled": 15,
-    "paid": 15,
-    "schedule": "每星期三 晚上 7點0分~10點0分"
+    "enrolled": 22,
+    "paid": 22,
+    "schedule": "每星期三 晚上 7點0分~10點0分",
+    "location": "港工校區 南港高工",
+    "address": "臺北市南港區興中路29號"
   },
   {
     "id": "nangang_8a4ce9698e1cffa53dc821d91bdecb58",
@@ -3022,6 +3388,7 @@
     "isMixed": true,
     "status": "full",
     "imageUrl": "images_course/nangang/thumb/68d10ac2c2db4.jpg",
+    "category": "生活藝能－表演藝術類",
     "code": "1152C4011",
     "credits": 3,
     "fee": 3000,
@@ -3029,7 +3396,9 @@
     "quota": 20,
     "enrolled": 17,
     "paid": 17,
-    "schedule": "每星期三 晚上 7點0分~10點0分"
+    "schedule": "每星期三 晚上 7點0分~10點0分",
+    "location": "成德校本部",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "nangang_9d9de23db3b1ec80bae17f21821b19b1",
@@ -3046,14 +3415,17 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/nangang/thumb/",
+    "category": "生活藝能－表演藝術類",
     "code": "1152C4431",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
-    "quota": 25,
-    "enrolled": 3,
-    "paid": 3,
-    "schedule": "每星期三 晚上 7點0分~10點0分"
+    "quota": 20,
+    "enrolled": 9,
+    "paid": 9,
+    "schedule": "每星期三 晚上 7點0分~10點0分",
+    "location": "港工校區 南港高工",
+    "address": "臺北市南港區興中路29號"
   },
   {
     "id": "nangang_b30276705e1bc55737eb4a71626c7ee2",
@@ -3070,6 +3442,7 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/nangang/thumb/69b8356352bf5.JPG",
+    "category": "學術－人文科學類",
     "code": "1152C5005",
     "credits": 3,
     "fee": 3000,
@@ -3077,7 +3450,9 @@
     "quota": 30,
     "enrolled": 4,
     "paid": 4,
-    "schedule": "每星期三 晚上 7點0分~10點0分"
+    "schedule": "每星期三 晚上 7點0分~10點0分",
+    "location": "成德校本部",
+    "enrollmentStatus": "停招"
   },
   {
     "id": "nangang_04f3ad761e71874f258461da1a926879",
@@ -3094,12 +3469,15 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "images_course/nangang/thumb/",
+    "category": "生活藝能－運動舞蹈類",
     "code": "1152C6009",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 22,
-    "schedule": "每星期三 晚上 7點0分~10點0分"
+    "schedule": "每星期三 晚上 7點0分~10點0分",
+    "location": "成德校本部",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "nangang_dd77d3a9bb457eeaeacf3c0b04e882a5",
@@ -3116,12 +3494,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/nangang/thumb/541bc1d37cb10.jpg",
+    "category": "生活藝能－運動舞蹈類",
     "code": "1152C6011",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
-    "quota": 28,
-    "schedule": "每星期三 晚上 7點0分~10點0分"
+    "quota": 30,
+    "enrolled": 26,
+    "paid": 26,
+    "schedule": "每星期三 晚上 7點0分~10點0分",
+    "location": "成德校本部"
   },
   {
     "id": "nangang_dfcf189ea767395cd8ae5e0a3855ed03",
@@ -3138,12 +3520,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/nangang/thumb/",
+    "category": "生活藝能－運動舞蹈類",
     "code": "1152C6012",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 26,
-    "schedule": "每星期三 晚上 7點0分~10點0分"
+    "enrolled": 25,
+    "paid": 25,
+    "schedule": "每星期三 晚上 7點0分~10點0分",
+    "location": "成德校本部"
   },
   {
     "id": "nangang_575f4ddc2528308666d95f6628a0cefc",
@@ -3160,14 +3546,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/nangang/thumb/69b9f2ce0a256.jpg",
+    "category": "生活藝能－運動舞蹈類",
     "code": "1152C6013",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "enrolled": 12,
-    "paid": 12,
-    "schedule": "每星期三 晚上 7點0分~10點0分"
+    "enrolled": 16,
+    "paid": 16,
+    "schedule": "每星期三 晚上 7點0分~10點0分",
+    "location": "成德校本部"
   },
   {
     "id": "nangang_0db5321359004e4150dfe89a93795b1e",
@@ -3184,14 +3572,16 @@
     "isMixed": true,
     "status": "open",
     "imageUrl": "images_course/nangang/thumb/65fceaad09120.jpg",
+    "category": "生活藝能－運動舞蹈類",
     "code": "1152C6017",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 20,
-    "enrolled": 9,
-    "paid": 9,
-    "schedule": "每星期三 晚上 7點0分~10點0分"
+    "enrolled": 11,
+    "paid": 11,
+    "schedule": "每星期三 晚上 7點0分~10點0分",
+    "location": "成德校本部"
   },
   {
     "id": "nangang_ea154c0be48b321f0894914439eba5f3",
@@ -3208,6 +3598,7 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/nangang/thumb/69b94b3e3a257.jpg",
+    "category": "生活藝能－生活應用類",
     "code": "1152C6022",
     "credits": 3,
     "fee": 3000,
@@ -3215,7 +3606,9 @@
     "quota": 20,
     "enrolled": 1,
     "paid": 1,
-    "schedule": "每星期三 晚上 7點0分~10點0分"
+    "schedule": "每星期三 晚上 7點0分~10點0分",
+    "location": "成德校本部",
+    "enrollmentStatus": "停招"
   },
   {
     "id": "nangang_92003adf223895742e9cc3a9347086ad",
@@ -3232,14 +3625,17 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/nangang/thumb/6968c400ee272.jpg",
+    "category": "生活藝能－運動舞蹈類",
     "code": "1152C6232",
     "credits": 2,
     "fee": 2000,
     "weeks": 24,
     "quota": 25,
-    "enrolled": 13,
-    "paid": 13,
-    "schedule": "每星期三 晚上 7點30分~9點0分"
+    "enrolled": 16,
+    "paid": 16,
+    "schedule": "每星期三 晚上 7點30分~9點0分",
+    "location": "南軟教室 南軟一期多功能教室",
+    "address": "南軟一期B1多功能教室"
   },
   {
     "id": "nangang_15416939f93eec67712fe6b9b80762b7",
@@ -3256,12 +3652,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "images_course/nangang/thumb/67c552f28ccb1.jpg",
+    "category": "生活藝能－運動舞蹈類",
     "code": "1152C6331",
     "credits": 2,
     "fee": 1500,
     "weeks": 24,
     "quota": 35,
-    "schedule": "每星期三 晚上 6點0分~7點0分"
+    "schedule": "每星期三 晚上 6點0分~7點0分",
+    "location": "南軟教室 南軟二期水景公園 F棟1樓玻璃屋",
+    "address": "南軟二期水景公園 F棟1樓玻璃屋",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "nangang_28db70639810fa0bf4c673aab363518f",
@@ -3278,6 +3678,7 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "images_course/nangang/thumb/67b30aea74594.jpg",
+    "category": "生活藝能－運動舞蹈類",
     "code": "1152C6332",
     "credits": 2,
     "fee": 1500,
@@ -3285,7 +3686,10 @@
     "quota": 35,
     "enrolled": 34,
     "paid": 34,
-    "schedule": "每星期三 晚上 7點0分~8點0分"
+    "schedule": "每星期三 晚上 7點0分~8點0分",
+    "location": "南軟教室 南軟二期水景公園 F棟1樓玻璃屋",
+    "address": "南軟二期水景公園 F棟1樓玻璃屋",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "nangang_7469b72b056928d1bd9ee8bf515501b3",
@@ -3302,14 +3706,18 @@
     "isMixed": true,
     "status": "full",
     "imageUrl": "images_course/nangang/thumb/606423e4d4850.jpg",
+    "category": "生活藝能－運動舞蹈類",
     "code": "1152C6432",
     "credits": 2,
     "fee": 2000,
     "weeks": 18,
-    "quota": 22,
+    "quota": 20,
     "enrolled": 20,
     "paid": 20,
-    "schedule": "每星期三 晚上 7點0分~9點0分"
+    "schedule": "每星期三 晚上 7點0分~9點0分",
+    "location": "港工校區 南港高工",
+    "address": "臺北市南港區興中路29號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "nangang_24f14c10c4863c2f78fe22c6d0071bed",
@@ -3326,12 +3734,16 @@
     "isMixed": true,
     "status": "full",
     "imageUrl": "images_course/nangang/thumb/6059697f2360e.jpg",
+    "category": "生活藝能－運動舞蹈類",
     "code": "1152C6433",
     "credits": 2,
     "fee": 2000,
     "weeks": 18,
-    "quota": 37,
-    "schedule": "每星期三 晚上 7點0分~9點0分"
+    "quota": 35,
+    "schedule": "每星期三 晚上 7點0分~9點0分",
+    "location": "港工校區 南港高工",
+    "address": "臺北市南港區興中路29號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "nangang_d2050da6ffbb899e8089a2781c7a879e",
@@ -3348,6 +3760,7 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "images_course/nangang/thumb/67c6d36e55b7a.jpg",
+    "category": "生活藝能－運動舞蹈類",
     "code": "1152C6434",
     "credits": 3,
     "fee": 3000,
@@ -3355,7 +3768,10 @@
     "quota": 24,
     "enrolled": 15,
     "paid": 15,
-    "schedule": "每星期三 晚上 7點0分~10點0分"
+    "schedule": "每星期三 晚上 7點0分~10點0分",
+    "location": "港工校區 南港高工",
+    "address": "臺北市南港區興中路29號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "nangang_b07aae5413aeea31234484777c5ee39e",
@@ -3372,6 +3788,7 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "images_course/nangang/thumb/66f4f9f910ba8.jpg",
+    "category": "生活藝能－運動舞蹈類",
     "code": "1152C6435",
     "credits": 3,
     "fee": 3000,
@@ -3379,7 +3796,10 @@
     "quota": 22,
     "enrolled": 8,
     "paid": 7,
-    "schedule": "每星期三 晚上 7點0分~10點0分"
+    "schedule": "每星期三 晚上 7點0分~10點0分",
+    "location": "港工校區 南港高工",
+    "address": "臺北市南港區興中路29號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "nangang_e4ae76762cd1d4c5116575b81546265f",
@@ -3396,14 +3816,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/nangang/thumb/6853d1666ea7c.png",
+    "category": "生活藝能－養生保健類",
     "code": "1152C7004",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "enrolled": 4,
-    "paid": 4,
-    "schedule": "每星期三 晚上 7點0分~10點0分"
+    "enrolled": 6,
+    "paid": 6,
+    "schedule": "每星期三 晚上 7點0分~10點0分",
+    "location": "成德校本部"
   },
   {
     "id": "nangang_7998632b85c0e60db3afd97f1f3ae71a",
@@ -3420,6 +3842,7 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/nangang/thumb/",
+    "category": "生活藝能－烹飪美食類",
     "code": "1152C9001",
     "credits": 3,
     "fee": 3000,
@@ -3427,7 +3850,9 @@
     "quota": 20,
     "enrolled": 2,
     "paid": 2,
-    "schedule": "每星期三 晚上 6點30分~10點0分"
+    "schedule": "每星期三 晚上 7點0分~10點0分",
+    "location": "成德校本部",
+    "enrollmentStatus": "停招"
   },
   {
     "id": "nangang_04abef6cfc8fd48e9ff81216e7683909",
@@ -3444,14 +3869,16 @@
     "isMixed": true,
     "status": "open",
     "imageUrl": "images_course/nangang/thumb/605eb729de7ce.jpg",
+    "category": "生活藝能－美術工藝類",
     "code": "1152C3011",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
-    "quota": 15,
-    "enrolled": 4,
-    "paid": 4,
-    "schedule": "每星期四 下午 2點0分~5點0分"
+    "quota": 20,
+    "enrolled": 12,
+    "paid": 12,
+    "schedule": "每星期四 下午 2點0分~5點0分",
+    "location": "成德校本部"
   },
   {
     "id": "nangang_e7953c6ad431a02eab7bc3e0f58e650c",
@@ -3468,6 +3895,7 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "images_course/nangang/thumb/55fb654adddbb.jpg",
+    "category": "生活藝能－表演藝術類",
     "code": "1152C4024",
     "credits": 2,
     "fee": 2000,
@@ -3475,7 +3903,9 @@
     "quota": 30,
     "enrolled": 28,
     "paid": 28,
-    "schedule": "每星期四 下午 2點0分~5點0分"
+    "schedule": "每星期四 下午 2點0分~5點0分",
+    "location": "成德校本部",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "nangang_f4fed38f190b171b9b557de28fdcd104",
@@ -3492,12 +3922,15 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "images_course/nangang/thumb/628eebd4834b6.jpeg",
+    "category": "生活藝能－表演藝術類",
     "code": "1152C4025",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 23,
-    "schedule": "每星期四 下午 2點0分~5點0分"
+    "schedule": "每星期四 下午 2點0分~5點0分",
+    "location": "成德校本部",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "nangang_a7c884a2c319447b1e169ace6849cd66",
@@ -3514,14 +3947,16 @@
     "isMixed": true,
     "status": "open",
     "imageUrl": "images_course/nangang/thumb/6914ac8dbcbb6.jpg",
+    "category": "生活藝能－表演藝術類",
     "code": "1152C4026",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "enrolled": 8,
-    "paid": 8,
-    "schedule": "每星期四 下午 2點0分~5點0分"
+    "enrolled": 12,
+    "paid": 12,
+    "schedule": "每星期四 下午 2點0分~5點0分",
+    "location": "成德校本部"
   },
   {
     "id": "nangang_b6a67ba1a4c3dd05e76f3aeac269f020",
@@ -3538,14 +3973,16 @@
     "isMixed": true,
     "status": "open",
     "imageUrl": "images_course/nangang/thumb/66505fcb95ee1.jpeg",
+    "category": "生活藝能－運動舞蹈類",
     "code": "1152C6021",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "enrolled": 12,
-    "paid": 12,
-    "schedule": "每星期四 下午 2點0分~5點0分"
+    "enrolled": 20,
+    "paid": 20,
+    "schedule": "每星期四 下午 2點0分~5點0分",
+    "location": "成德校本部"
   },
   {
     "id": "nangang_f39089a1d8f963b950020726acf83371",
@@ -3562,12 +3999,16 @@
     "isMixed": true,
     "status": "full",
     "imageUrl": "images_course/nangang/thumb/66ec27acabdba.jpg",
+    "category": "生活藝能－運動舞蹈類",
     "code": "1152C6241",
     "credits": 2,
     "fee": 2000,
     "weeks": 24,
     "quota": 25,
-    "schedule": "每星期四 下午 5點50分~7點20分"
+    "schedule": "每星期四 下午 5點50分~7點20分",
+    "location": "南軟教室 南軟一期多功能教室",
+    "address": "南軟一期B1多功能教室",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "nangang_5ee8ddb87cb20b3bfee1d99faba159c6",
@@ -3584,12 +4025,15 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "images_course/nangang/thumb/68c81247cd99f.jpg",
+    "category": "學術－人文科學類",
     "code": "1152A1015",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 26,
-    "schedule": "每星期四 早上 9點30分~12點30分"
+    "schedule": "每星期四 早上 9點30分~12點30分",
+    "location": "成德校本部",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "nangang_ff718e50bc20991cc94b0fa6d023680c",
@@ -3606,12 +4050,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "images_course/nangang/thumb/5ca1b7bab7be5.jpg",
+    "category": "學術－自然科學類",
     "code": "1152A3442",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 25,
-    "schedule": "每星期四 早上 9點30分~12點30分"
+    "schedule": "每星期四 早上 9點30分~12點30分",
+    "location": "港工校區 戶外課程",
+    "address": "上課地點，詳參課表或開學班級確認",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "nangang_da264b06c6e4036120fde9a40fb2c1b6",
@@ -3628,6 +4076,7 @@
     "isMixed": true,
     "status": "full",
     "imageUrl": "images_course/nangang/thumb/632b46b32c81d.jpg",
+    "category": "生活藝能－表演藝術類",
     "code": "1152C4032",
     "credits": 3,
     "fee": 3000,
@@ -3635,7 +4084,9 @@
     "quota": 30,
     "enrolled": 17,
     "paid": 17,
-    "schedule": "每星期四 早上 9點30分~12點30分"
+    "schedule": "每星期四 早上 9點30分~12點30分",
+    "location": "成德校本部",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "nangang_8fae8faa546fc93dd6d7fba6fabae0ad",
@@ -3652,14 +4103,18 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "images_course/nangang/thumb/60644faac3d90.jpg",
+    "category": "生活藝能－運動舞蹈類",
     "code": "1152C6442",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
-    "quota": 25,
+    "quota": 22,
     "enrolled": 20,
     "paid": 18,
-    "schedule": "每星期四 早上 8點30分~11點30分"
+    "schedule": "每星期四 早上 8點30分~11點30分",
+    "location": "港工校區 戶外課程",
+    "address": "上課地點，詳參課表或開學班級確認",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "nangang_21fbead11fb50efe0b8ef110c166d34e",
@@ -3676,12 +4131,15 @@
     "isMixed": true,
     "status": "full",
     "imageUrl": "images_course/nangang/thumb/5d8c4e0e21113.jpg",
+    "category": "生活藝能－養生保健類",
     "code": "1152C7007",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 25,
-    "schedule": "每星期四 早上 9點30分~12點30分"
+    "schedule": "每星期四 早上 9點30分~12點30分",
+    "location": "成德校本部",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "nangang_702904613f25bbcbd4dbda1413464343",
@@ -3698,14 +4156,17 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/nangang/thumb/676d124581f33.jpg",
+    "category": "生活藝能－美術工藝類",
     "code": "1152A1441",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 24,
-    "enrolled": 20,
-    "paid": 20,
-    "schedule": "每星期四 晚上 7點0分~10點0分"
+    "enrolled": 23,
+    "paid": 23,
+    "schedule": "每星期四 晚上 7點0分~10點0分",
+    "location": "港工校區 南港高工",
+    "address": "臺北市南港區興中路29號"
   },
   {
     "id": "nangang_6d8cdec5a34610d20818f0784061defb",
@@ -3722,14 +4183,18 @@
     "isMixed": true,
     "status": "full",
     "imageUrl": "images_course/nangang/thumb/5d6f83cd7d146.png",
+    "category": "生活藝能－投資理財類",
     "code": "1152A2441",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
-    "quota": 26,
+    "quota": 24,
     "enrolled": 17,
     "paid": 17,
-    "schedule": "每星期四 晚上 7點0分~10點0分"
+    "schedule": "每星期四 晚上 7點0分~10點0分",
+    "location": "港工校區 南港高工",
+    "address": "臺北市南港區興中路29號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "nangang_483f126dfecc820f4a2e1070e21a48dc",
@@ -3746,14 +4211,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/nangang/thumb/605adca3b735e.jpg",
+    "category": "生活藝能－表演藝術類",
     "code": "1152B2007",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 20,
-    "enrolled": 12,
-    "paid": 12,
-    "schedule": "每星期四 晚上 7點0分~10點0分"
+    "enrolled": 14,
+    "paid": 14,
+    "schedule": "每星期四 晚上 7點0分~10點0分",
+    "location": "成德校本部"
   },
   {
     "id": "nangang_905126dea8c4d5602e170397bdedb615",
@@ -3770,14 +4237,16 @@
     "isMixed": true,
     "status": "open",
     "imageUrl": "images_course/nangang/thumb/5f5e1f1ba803f.jpg",
+    "category": "生活藝能－表演藝術類",
     "code": "1152B2008",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "enrolled": 17,
-    "paid": 17,
-    "schedule": "每星期四 晚上 7點0分~10點0分"
+    "enrolled": 19,
+    "paid": 19,
+    "schedule": "每星期四 晚上 7點0分~10點0分",
+    "location": "成德校本部"
   },
   {
     "id": "nangang_cccd599b0cdd3b458cdf852cc2a261e1",
@@ -3794,14 +4263,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/nangang/thumb/64fa8d8ecd299.jpg",
+    "category": "生活藝能－資訊科技類",
     "code": "1152C1003",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 20,
-    "enrolled": 0,
-    "paid": 0,
-    "schedule": "每星期四 晚上 7點0分~10點0分"
+    "enrolled": 12,
+    "paid": 12,
+    "schedule": "每星期四 晚上 7點0分~10點0分",
+    "location": "成德校本部"
   },
   {
     "id": "nangang_2b2515a650ada08a30ed80d4ee3a37cc",
@@ -3818,14 +4289,16 @@
     "isMixed": true,
     "status": "open",
     "imageUrl": "images_course/nangang/thumb/5d6cbd494f380.JPG",
+    "category": "生活藝能－國際語文類",
     "code": "1152C2005",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "enrolled": 3,
-    "paid": 3,
-    "schedule": "每星期四 晚上 7點0分~10點0分"
+    "enrolled": 11,
+    "paid": 11,
+    "schedule": "每星期四 晚上 7點0分~10點0分",
+    "location": "成德校本部"
   },
   {
     "id": "nangang_81656f26057e402b176f67b1dbc2675d",
@@ -3842,14 +4315,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/nangang/thumb/5f5f2c3fd2215.jpg",
+    "category": "生活藝能－國際語文類",
     "code": "1152C2006",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "enrolled": 8,
-    "paid": 8,
-    "schedule": "每星期四 晚上 7點0分~10點0分"
+    "enrolled": 17,
+    "paid": 17,
+    "schedule": "每星期四 晚上 7點0分~10點0分",
+    "location": "成德校本部"
   },
   {
     "id": "nangang_4eafd190c630437d5846616f1117571c",
@@ -3866,14 +4341,16 @@
     "isMixed": true,
     "status": "open",
     "imageUrl": "images_course/nangang/thumb/6a2683bfc360c.jpg",
+    "category": "生活藝能－國際語文類",
     "code": "1152C2007",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 22,
-    "enrolled": 2,
-    "paid": 2,
-    "schedule": "每星期四 晚上 7點0分~10點0分"
+    "enrolled": 15,
+    "paid": 15,
+    "schedule": "每星期四 晚上 7點0分~10點0分",
+    "location": "成德校本部"
   },
   {
     "id": "nangang_773a6826a413da857bab6edb34db9e55",
@@ -3890,14 +4367,17 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/nangang/thumb/5c90955c4f025.jpeg",
+    "category": "生活藝能－國際語文類",
     "code": "1152C2441",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 24,
-    "enrolled": 16,
-    "paid": 16,
-    "schedule": "每星期四 晚上 7點0分~10點0分"
+    "enrolled": 19,
+    "paid": 19,
+    "schedule": "每星期四 晚上 7點0分~10點0分",
+    "location": "港工校區 南港高工",
+    "address": "臺北市南港區興中路29號"
   },
   {
     "id": "nangang_e82d3179f0a45ac7bcf37307fc25e1a1",
@@ -3914,6 +4394,7 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "images_course/nangang/thumb/67da883b136f5.jpg",
+    "category": "生活藝能－美術工藝類",
     "code": "1152C3013",
     "credits": 3,
     "fee": 3000,
@@ -3921,7 +4402,9 @@
     "quota": 22,
     "enrolled": 13,
     "paid": 11,
-    "schedule": "每星期四 晚上 7點0分~10點0分"
+    "schedule": "每星期四 晚上 7點0分~10點0分",
+    "location": "成德校本部",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "nangang_2198c6336ccb81f1827cefbff72d0a7f",
@@ -3938,14 +4421,16 @@
     "isMixed": true,
     "status": "open",
     "imageUrl": "images_course/nangang/thumb/68c408d57bd78.jpg",
+    "category": "生活藝能－表演藝術類",
     "code": "1152C4027",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 20,
-    "enrolled": 5,
-    "paid": 5,
-    "schedule": "每星期四 晚上 7點0分~10點0分"
+    "enrolled": 14,
+    "paid": 14,
+    "schedule": "每星期四 晚上 7點0分~10點0分",
+    "location": "成德校本部"
   },
   {
     "id": "nangang_20baf065d1af6453730f33f1a417c905",
@@ -3962,14 +4447,16 @@
     "isMixed": true,
     "status": "open",
     "imageUrl": "images_course/nangang/thumb/57f0e995d73b2.jpg",
+    "category": "生活藝能－表演藝術類",
     "code": "1152C4028",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "enrolled": 27,
-    "paid": 26,
-    "schedule": "每星期四 晚上 7點0分~10點0分"
+    "enrolled": 29,
+    "paid": 29,
+    "schedule": "每星期四 晚上 7點0分~10點0分",
+    "location": "成德校本部"
   },
   {
     "id": "nangang_9e9b465dfe4cb6a5285e6e783008a0f2",
@@ -3986,14 +4473,16 @@
     "isMixed": true,
     "status": "open",
     "imageUrl": "images_course/nangang/thumb/",
+    "category": "生活藝能－表演藝術類",
     "code": "1152C4030",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 20,
-    "enrolled": 0,
-    "paid": 0,
-    "schedule": "每星期四 晚上 7點0分~10點0分"
+    "enrolled": 12,
+    "paid": 12,
+    "schedule": "每星期四 晚上 7點0分~10點0分",
+    "location": "成德校本部"
   },
   {
     "id": "nangang_6cf0ada198f55b342aef3ca3448521fa",
@@ -4010,14 +4499,17 @@
     "isMixed": true,
     "status": "open",
     "imageUrl": "images_course/nangang/thumb/57e6a2806b856.jpg",
+    "category": "生活藝能－表演藝術類",
     "code": "1152C4441",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 20,
-    "enrolled": 11,
-    "paid": 11,
-    "schedule": "每星期四 晚上 7點0分~10點0分"
+    "enrolled": 14,
+    "paid": 14,
+    "schedule": "每星期四 晚上 7點0分~10點0分",
+    "location": "港工校區 南港高工",
+    "address": "臺北市南港區興中路29號"
   },
   {
     "id": "nangang_98ea740b86f6b21c27793dc0456b69aa",
@@ -4034,12 +4526,16 @@
     "isMixed": true,
     "status": "full",
     "imageUrl": "images_course/nangang/thumb/5b48375856e45.jpg",
+    "category": "生活藝能－表演藝術類",
     "code": "1152C4442",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 25,
-    "schedule": "每星期四 晚上 7點0分~10點0分"
+    "schedule": "每星期四 晚上 7點0分~10點0分",
+    "location": "港工校區 南港高工",
+    "address": "臺北市南港區興中路29號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "nangang_5831870d3fe096477f54b512f963b425",
@@ -4056,14 +4552,16 @@
     "isMixed": true,
     "status": "open",
     "imageUrl": "images_course/nangang/thumb/67dae7993a4dc.JPG",
+    "category": "生活藝能－美術工藝類",
     "code": "1152C5006",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 20,
-    "enrolled": 18,
-    "paid": 18,
-    "schedule": "每星期四 晚上 7點0分~10點0分"
+    "enrolled": 13,
+    "paid": 13,
+    "schedule": "每星期四 晚上 7點0分~10點0分",
+    "location": "成德校本部"
   },
   {
     "id": "nangang_39eed57791ae4bb24dc8354c835b34fb",
@@ -4080,12 +4578,15 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "images_course/nangang/thumb/",
+    "category": "生活藝能－運動舞蹈類",
     "code": "1152C6030",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期四 晚上 7點0分~10點0分"
+    "schedule": "每星期四 晚上 7點0分~10點0分",
+    "location": "成德校本部",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "nangang_6fb44ae625d96de75b581f9cccfdefbb",
@@ -4102,12 +4603,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "images_course/nangang/thumb/676d142101c49.jpg",
+    "category": "生活藝能－運動舞蹈類",
     "code": "1152C6441",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 25,
-    "schedule": "每星期四 晚上 7點0分~10點0分"
+    "schedule": "每星期四 晚上 7點0分~10點0分",
+    "location": "港工校區 南港高工",
+    "address": "臺北市南港區興中路29號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "nangang_a5be078fc28ef850b43a56f108422aed",
@@ -4124,14 +4629,18 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "images_course/nangang/thumb/66f4f9f910ba8.jpg",
+    "category": "生活藝能－運動舞蹈類",
     "code": "1152C6443",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
-    "quota": 24,
+    "quota": 22,
     "enrolled": 23,
     "paid": 23,
-    "schedule": "每星期四 晚上 7點0分~10點0分"
+    "schedule": "每星期四 晚上 7點0分~10點0分",
+    "location": "港工校區 南港高工",
+    "address": "臺北市南港區興中路29號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "nangang_6bc52b908cdcc6a210e544f5284b3fc9",
@@ -4148,12 +4657,15 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "images_course/nangang/thumb/560945756502f.jpg",
+    "category": "生活藝能－養生保健類",
     "code": "1152C7008",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 27,
-    "schedule": "每星期四 晚上 7點0分~10點0分"
+    "schedule": "每星期四 晚上 7點0分~10點0分",
+    "location": "成德校本部",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "nangang_41ebe99906ff8b42645760aaa6e09be0",
@@ -4170,12 +4682,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "images_course/nangang/thumb/676d15a7e4ad7.jpg",
+    "category": "生活藝能－養生保健類",
     "code": "1152C7441",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
-    "quota": 22,
-    "schedule": "每星期四 晚上 7點0分~10點0分"
+    "quota": 20,
+    "schedule": "每星期四 晚上 7點0分~10點0分",
+    "location": "港工校區 南港高工",
+    "address": "臺北市南港區興中路29號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "nangang_122da9fa9e645331732c3597afa02aa8",
@@ -4192,14 +4708,17 @@
     "isMixed": true,
     "status": "open",
     "imageUrl": "images_course/nangang/thumb/69b663cec77fb.jpeg",
+    "category": "生活藝能－生活應用類",
     "code": "1152C8441",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 24,
-    "enrolled": 10,
-    "paid": 10,
-    "schedule": "每星期四 晚上 7點0分~10點0分"
+    "enrolled": 15,
+    "paid": 15,
+    "schedule": "每星期四 晚上 7點0分~10點0分",
+    "location": "港工校區 南港高工",
+    "address": "臺北市南港區興中路29號"
   },
   {
     "id": "nangang_2bb2f46fbafba918ecc232acc4438921",
@@ -4216,6 +4735,7 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "images_course/nangang/thumb/67c5bc5881f56.jpg",
+    "category": "生活藝能－烹飪美食類",
     "code": "1152C9005",
     "credits": 3,
     "fee": 3000,
@@ -4223,7 +4743,9 @@
     "quota": 24,
     "enrolled": 16,
     "paid": 16,
-    "schedule": "每星期四 晚上 7點0分~10點0分"
+    "schedule": "每星期四 晚上 7點0分~10點0分",
+    "location": "成德校本部",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "nangang_2fc35da89af746dccf850bc0b2dadcd1",
@@ -4240,6 +4762,7 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/nangang/thumb/69bb8aa51cbb3.jpg",
+    "category": "生活藝能－烹飪美食類",
     "code": "1152C9341",
     "credits": 3,
     "fee": 3000,
@@ -4247,7 +4770,10 @@
     "quota": 30,
     "enrolled": 0,
     "paid": 0,
-    "schedule": "每星期四 晚上 6點0分~8點40分"
+    "schedule": "每星期四 晚上 6點0分~8點40分",
+    "location": "南軟教室 南軟二期視聽會議中心",
+    "address": "南軟二期F棟3樓視聽會議中心",
+    "enrollmentStatus": "停招"
   },
   {
     "id": "nangang_47b55252a5b88ae76959960498a6c6f9",
@@ -4264,6 +4790,7 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "images_course/nangang/thumb/62397c5af3f49.jpg",
+    "category": "學術－人文科學類",
     "code": "1152A1013",
     "credits": 3,
     "fee": 3000,
@@ -4271,7 +4798,9 @@
     "quota": 20,
     "enrolled": 15,
     "paid": 15,
-    "schedule": "每星期五 下午 2點0分~5點0分"
+    "schedule": "每星期五 下午 2點0分~5點0分",
+    "location": "成德校本部",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "nangang_f48026072168e5de2795eb689ca5d85f",
@@ -4288,14 +4817,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/nangang/thumb/692416f05cb08.jpg",
+    "category": "學術－自然科學類",
     "code": "1152A3007",
     "credits": 2,
     "fee": 2000,
     "weeks": 12,
     "quota": 20,
-    "enrolled": 1,
-    "paid": 1,
-    "schedule": "每星期五 下午 2點0分~5點0分"
+    "enrolled": 10,
+    "paid": 10,
+    "schedule": "每星期五 下午 2點0分~5點0分",
+    "location": "成德校本部"
   },
   {
     "id": "nangang_40c7f957fc80605a194210aabbfee444",
@@ -4312,14 +4843,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/nangang/thumb/",
+    "category": "社團－公共性社團類",
     "code": "1152B1001",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 25,
-    "enrolled": 9,
-    "paid": 9,
-    "schedule": "每星期五 下午 2點0分~5點0分"
+    "enrolled": 21,
+    "paid": 21,
+    "schedule": "每星期五 下午 2點0分~5點0分",
+    "location": "成德校本部"
   },
   {
     "id": "nangang_88aa2f430735b2528e2901e050898e3c",
@@ -4336,14 +4869,16 @@
     "isMixed": true,
     "status": "open",
     "imageUrl": "images_course/nangang/thumb/6a110eac22154.jpg",
+    "category": "生活藝能－表演藝術類",
     "code": "1152C4020",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "enrolled": 19,
-    "paid": 19,
-    "schedule": "每星期五 下午 2點0分~5點0分"
+    "enrolled": 23,
+    "paid": 23,
+    "schedule": "每星期五 下午 2點0分~5點0分",
+    "location": "成德校本部"
   },
   {
     "id": "nangang_a75e8a6318ce73b14cd60e63988e9a10",
@@ -4360,12 +4895,15 @@
     "isMixed": true,
     "status": "full",
     "imageUrl": "images_course/nangang/thumb/5d8c4e0e21113.jpg",
+    "category": "生活藝能－養生保健類",
     "code": "1152C7014",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 24,
-    "schedule": "每星期五 下午 2點0分~5點0分"
+    "schedule": "每星期五 下午 2點0分~5點0分",
+    "location": "成德校本部",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "nangang_b6794396994b623a214f1b8b8d4b3b67",
@@ -4382,14 +4920,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/nangang/thumb/69b611225eca1.jpg",
+    "category": "學術－自然科學類",
     "code": "1152A3002",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 25,
-    "enrolled": 6,
-    "paid": 5,
-    "schedule": "每星期五 早上 9點30分~12點30分"
+    "enrolled": 21,
+    "paid": 21,
+    "schedule": "每星期五 早上 9點30分~12點30分",
+    "location": "成德校本部"
   },
   {
     "id": "nangang_f02d2c58cad090ac976a11f76ef3c747",
@@ -4406,12 +4946,15 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "images_course/nangang/thumb/69bd2005edd5f.jpg",
+    "category": "學術－自然科學類",
     "code": "1152A3003",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期五 早上 9點30分~12點30分"
+    "schedule": "每星期五 早上 9點30分~12點30分",
+    "location": "成德校本部",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "nangang_db993d883fcd8b933789e5aecac70198",
@@ -4428,6 +4971,7 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/nangang/thumb/561227e813dcb.jpg",
+    "category": "社團－非公共性社團類",
     "code": "1152B2001",
     "credits": 3,
     "fee": 3000,
@@ -4435,7 +4979,8 @@
     "quota": 30,
     "enrolled": 12,
     "paid": 12,
-    "schedule": "每星期五 早上 9點30分~12點30分"
+    "schedule": "每星期五 早上 9點30分~12點30分",
+    "location": "成德校本部"
   },
   {
     "id": "nangang_d1f97359278fee7b27789a320ec22139",
@@ -4452,6 +4997,7 @@
     "isMixed": true,
     "status": "full",
     "imageUrl": "images_course/nangang/thumb/67ea9d9125afc.jpg",
+    "category": "生活藝能－資訊科技類",
     "code": "1152C1006",
     "credits": 3,
     "fee": 3000,
@@ -4459,7 +5005,9 @@
     "quota": 23,
     "enrolled": 7,
     "paid": 7,
-    "schedule": "每星期五 早上 9點30分~12點30分"
+    "schedule": "每星期五 早上 9點30分~12點30分",
+    "location": "成德校本部",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "nangang_dcec9da7ef0db12fc2efc0f465a8f4b6",
@@ -4476,14 +5024,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/nangang/thumb/69862cba87027.jpg",
+    "category": "生活藝能－表演藝術類",
     "code": "1152C4013",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 24,
-    "enrolled": 10,
-    "paid": 10,
-    "schedule": "每星期五 早上 9點30分~12點30分"
+    "enrolled": 20,
+    "paid": 20,
+    "schedule": "每星期五 早上 9點30分~12點30分",
+    "location": "成德校本部"
   },
   {
     "id": "nangang_2ed2dd7918392e264c661ca99ff0b86f",
@@ -4500,12 +5050,15 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "images_course/nangang/thumb/69ac26eb06b3e.jpg",
+    "category": "生活藝能－影像視覺類",
     "code": "1152C5004",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 22,
-    "schedule": "每星期五 早上 9點30分~12點30分"
+    "schedule": "每星期五 早上 9點30分~12點30分",
+    "location": "成德校本部",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "nangang_ac08e7c5242ae1f3f8714c318ac8bcf4",
@@ -4522,12 +5075,15 @@
     "isMixed": true,
     "status": "full",
     "imageUrl": "images_course/nangang/thumb/662f06666641c.jpg",
+    "category": "生活藝能－運動舞蹈類",
     "code": "1152C6016",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 24,
-    "schedule": "每星期五 早上 9點30分~12點30分"
+    "schedule": "每星期五 早上 9點30分~12點30分",
+    "location": "成德校本部",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "nangang_d754a4f77cb355b403006ad52fe73c1b",
@@ -4544,6 +5100,7 @@
     "isMixed": true,
     "status": "full",
     "imageUrl": "images_course/nangang/thumb/5b4738002bd4b.jpg",
+    "category": "生活藝能－運動舞蹈類",
     "code": "1152C6025",
     "credits": 3,
     "fee": 3000,
@@ -4551,7 +5108,9 @@
     "quota": 30,
     "enrolled": 17,
     "paid": 17,
-    "schedule": "每星期五 早上 9點30分~12點30分"
+    "schedule": "每星期五 早上 9點30分~12點30分",
+    "location": "成德校本部",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "nangang_1d46b831b220940900f03e1391f53415",
@@ -4568,6 +5127,7 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "images_course/nangang/thumb/68c262d9757f5.jpg",
+    "category": "生活藝能－運動舞蹈類",
     "code": "1152C6451",
     "credits": 3,
     "fee": 3000,
@@ -4575,7 +5135,10 @@
     "quota": 25,
     "enrolled": 24,
     "paid": 24,
-    "schedule": "每星期五 早上 9點30分~12點30分"
+    "schedule": "每星期五 早上 9點30分~12點30分",
+    "location": "港工校區 戶外課程",
+    "address": "上課地點，詳參課表或開學班級確認",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "nangang_a0b9f3de4a487c46a4aedc88f3305d89",
@@ -4592,6 +5155,7 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/nangang/thumb/69b1130a31207.jpg",
+    "category": "學術－人文科學類",
     "code": "1152C8451",
     "credits": 3,
     "fee": 3000,
@@ -4599,7 +5163,10 @@
     "quota": 20,
     "enrolled": 2,
     "paid": 2,
-    "schedule": "每星期五 早上 8點30分~11點30分"
+    "schedule": "每星期五 早上 8點30分~11點30分",
+    "location": "港工校區 戶外課程",
+    "address": "上課地點，詳參課表或開學班級確認",
+    "enrollmentStatus": "停招"
   },
   {
     "id": "nangang_ba8e3f7ccb645f5e5ef473ac4f18ba2c",
@@ -4616,14 +5183,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/nangang/thumb/551587427bee1.jpg",
+    "category": "生活藝能－美術工藝類",
     "code": "1152A1014",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "enrolled": 3,
-    "paid": 3,
-    "schedule": "每星期五 晚上 7點0分~10點0分"
+    "enrolled": 11,
+    "paid": 11,
+    "schedule": "每星期五 晚上 7點0分~10點0分",
+    "location": "成德校本部"
   },
   {
     "id": "nangang_21fa009e2fc187acf43f299b2a8ee889",
@@ -4640,14 +5209,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/nangang/thumb/551d593c5c7b3.JPG",
+    "category": "學術－自然科學類",
     "code": "1152A3004",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 40,
-    "enrolled": 3,
-    "paid": 3,
-    "schedule": "每星期五 晚上 7點0分~10點0分"
+    "enrolled": 12,
+    "paid": 12,
+    "schedule": "每星期五 晚上 7點0分~10點0分",
+    "location": "成德校本部"
   },
   {
     "id": "nangang_0d4ab4931298ace1831d5b31d82d42df",
@@ -4664,12 +5235,15 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "images_course/nangang/thumb/65fbc79b7d31e.jpg",
+    "category": "生活藝能－表演藝術類",
     "code": "1152B2021",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 22,
-    "schedule": "每星期五 晚上 7點0分~10點0分"
+    "schedule": "每星期五 晚上 7點0分~10點0分",
+    "location": "成德校本部",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "nangang_431c60cb8753fe50c559c6b01924d5bb",
@@ -4686,6 +5260,7 @@
     "isMixed": true,
     "status": "full",
     "imageUrl": "images_course/nangang/thumb/67ea9d9125afc.jpg",
+    "category": "生活藝能－資訊科技類",
     "code": "1152C1007",
     "credits": 3,
     "fee": 3000,
@@ -4693,7 +5268,9 @@
     "quota": 25,
     "enrolled": 19,
     "paid": 19,
-    "schedule": "每星期五 晚上 7點0分~10點0分"
+    "schedule": "每星期五 晚上 7點0分~10點0分",
+    "location": "成德校本部",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "nangang_e76342d83a4d4baf76ccceb3cd652cdf",
@@ -4710,14 +5287,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/nangang/thumb/5f5f2c3fd2215.jpg",
+    "category": "生活藝能－國際語文類",
     "code": "1152C2008",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "enrolled": 11,
-    "paid": 11,
-    "schedule": "每星期五 晚上 7點0分~10點0分"
+    "enrolled": 15,
+    "paid": 15,
+    "schedule": "每星期五 晚上 7點0分~10點0分",
+    "location": "成德校本部"
   },
   {
     "id": "nangang_366e1fc5ac65d9020c9063ef1e29f686",
@@ -4734,14 +5313,17 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/nangang/thumb/69b63780d7715.png",
+    "category": "生活藝能－國際語文類",
     "code": "1152C2451",
     "credits": 2,
     "fee": 2000,
     "weeks": 12,
     "quota": 20,
-    "enrolled": 5,
-    "paid": 4,
-    "schedule": "每星期五 晚上 7點0分~10點0分"
+    "enrolled": 17,
+    "paid": 17,
+    "schedule": "每星期五 晚上 7點0分~10點0分",
+    "location": "港工校區 南港高工",
+    "address": "臺北市南港區興中路29號"
   },
   {
     "id": "nangang_f4600f4a47b73a9844cb0ad276b6865f",
@@ -4758,14 +5340,18 @@
     "isMixed": true,
     "status": "full",
     "imageUrl": "images_course/nangang/thumb/676d167425038.jpg",
+    "category": "生活藝能－國際語文類",
     "code": "1152C2452",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
-    "quota": 20,
+    "quota": 30,
     "enrolled": 7,
     "paid": 7,
-    "schedule": "每星期五 晚上 7點0分~10點0分"
+    "schedule": "每星期五 晚上 7點0分~10點0分",
+    "location": "港工校區 南港高工",
+    "address": "臺北市南港區興中路29號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "nangang_4f64dcbf25648e46804035c05f44098e",
@@ -4782,14 +5368,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/nangang/thumb/6858ebbd25232.jpg",
+    "category": "生活藝能－美術工藝類",
     "code": "1152C3008",
     "credits": 2,
     "fee": 2000,
     "weeks": 12,
     "quota": 20,
-    "enrolled": 5,
-    "paid": 4,
-    "schedule": "每星期五 晚上 7點0分~10點0分"
+    "enrolled": 16,
+    "paid": 16,
+    "schedule": "每星期五 晚上 7點0分~10點0分",
+    "location": "成德校本部"
   },
   {
     "id": "nangang_2759aa5a31d385e5e46b050a1692bc04",
@@ -4806,6 +5394,7 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/nangang/thumb/67e935a19ed1e.jpg",
+    "category": "生活藝能－表演藝術類",
     "code": "1152C4451",
     "credits": 2,
     "fee": 2000,
@@ -4813,7 +5402,10 @@
     "quota": 20,
     "enrolled": 5,
     "paid": 5,
-    "schedule": "每星期五 晚上 7點0分~10點0分"
+    "schedule": "每星期五 晚上 7點0分~10點0分",
+    "location": "港工校區 南港高工",
+    "address": "臺北市南港區興中路29號",
+    "enrollmentStatus": "停招"
   },
   {
     "id": "nangang_a6c3dc8b98252dd0f9231b6a5431177b",
@@ -4830,14 +5422,17 @@
     "isMixed": true,
     "status": "open",
     "imageUrl": "images_course/nangang/thumb/6517f53494578.jpg",
+    "category": "生活藝能－表演藝術類",
     "code": "1152C4452",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 25,
-    "enrolled": 0,
-    "paid": 0,
-    "schedule": "每星期五 晚上 7點0分~10點0分"
+    "enrolled": 9,
+    "paid": 9,
+    "schedule": "每星期五 晚上 7點0分~10點0分",
+    "location": "港工校區 南港高工",
+    "address": "臺北市南港區興中路29號"
   },
   {
     "id": "nangang_f411a9c59e3a21f021778f8dd0caea77",
@@ -4854,12 +5449,15 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "images_course/nangang/thumb/",
+    "category": "生活藝能－運動舞蹈類",
     "code": "1152C6026",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 22,
-    "schedule": "每星期五 晚上 7點0分~10點0分"
+    "schedule": "每星期五 晚上 7點0分~10點0分",
+    "location": "成德校本部",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "nangang_b50d984423d5c462570416fe23875b3d",
@@ -4876,14 +5474,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/nangang/thumb/605abd5d567f2.jpg",
+    "category": "生活藝能－運動舞蹈類",
     "code": "1152C6027",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 25,
-    "enrolled": 6,
-    "paid": 6,
-    "schedule": "每星期五 晚上 7點0分~10點0分"
+    "enrolled": 12,
+    "paid": 12,
+    "schedule": "每星期五 晚上 7點0分~10點0分",
+    "location": "成德校本部"
   },
   {
     "id": "nangang_8f6cb99e74859c3121d367dc5e11fb52",
@@ -4900,14 +5500,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/nangang/thumb/68aefd7102438.jpg",
+    "category": "生活藝能－運動舞蹈類",
     "code": "1152C6028",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 22,
-    "enrolled": 0,
-    "paid": 0,
-    "schedule": "每星期五 晚上 7點0分~10點0分"
+    "enrolled": 10,
+    "paid": 10,
+    "schedule": "每星期五 晚上 7點0分~10點0分",
+    "location": "成德校本部"
   },
   {
     "id": "nangang_3ed7f97ced6e2b2d33b2143cd4ec0e0b",
@@ -4924,12 +5526,16 @@
     "isMixed": true,
     "status": "full",
     "imageUrl": "images_course/nangang/thumb/6059686b595bd.jpg",
+    "category": "生活藝能－運動舞蹈類",
     "code": "1152C6251",
     "credits": 2,
     "fee": 1500,
     "weeks": 18,
     "quota": 22,
-    "schedule": "每星期五 晚上 7點0分~8點30分"
+    "schedule": "每星期五 晚上 7點0分~8點30分",
+    "location": "南軟教室 南軟一期多功能教室",
+    "address": "南軟一期B1多功能教室",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "nangang_3965c3b73707e1c51852e394b2745d85",
@@ -4946,12 +5552,16 @@
     "isMixed": true,
     "status": "full",
     "imageUrl": "images_course/nangang/thumb/651eea2420435.jpg",
+    "category": "生活藝能－運動舞蹈類",
     "code": "1152C6452",
     "credits": 1,
     "fee": 1500,
     "weeks": 18,
     "quota": 25,
-    "schedule": "每星期五 晚上 6點50分~8點20分"
+    "schedule": "每星期五 晚上 6點50分~8點20分",
+    "location": "港工校區 南港高工",
+    "address": "臺北市南港區興中路29號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "nangang_0ee2e894db59f0c646e436559ce0f805",
@@ -4968,14 +5578,17 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/nangang/thumb/66e96d93d79e7.jpg",
+    "category": "生活藝能－運動舞蹈類",
     "code": "1152C6453",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 22,
-    "enrolled": 12,
-    "paid": 12,
-    "schedule": "每星期五 晚上 7點0分~10點0分"
+    "enrolled": 21,
+    "paid": 21,
+    "schedule": "每星期五 晚上 7點0分~10點0分",
+    "location": "港工校區 南港高工",
+    "address": "臺北市南港區興中路29號"
   },
   {
     "id": "nangang_d439a733a1a0b3848c64334731214088",
@@ -4992,12 +5605,16 @@
     "isMixed": true,
     "status": "full",
     "imageUrl": "images_course/nangang/thumb/64fed23d39290.jpeg",
+    "category": "生活藝能－運動舞蹈類",
     "code": "1152C6454",
     "credits": 1,
     "fee": 1000,
     "weeks": 12,
     "quota": 25,
-    "schedule": "每星期五 晚上 8點20分~9點50分"
+    "schedule": "每星期五 晚上 8點20分~9點50分",
+    "location": "港工校區 南港高工",
+    "address": "臺北市南港區興中路29號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "nangang_ed6c14132ea16b6adf8888c5769ee4fa",
@@ -5014,6 +5631,7 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/nangang/thumb/69bb8e36eb734.jpg",
+    "category": "生活藝能－運動舞蹈類",
     "code": "1152C6455",
     "credits": 3,
     "fee": 3000,
@@ -5021,7 +5639,10 @@
     "quota": 20,
     "enrolled": 5,
     "paid": 5,
-    "schedule": "每星期五 晚上 7點0分~10點0分"
+    "schedule": "每星期五 晚上 7點0分~10點0分",
+    "location": "港工校區 南港高工",
+    "address": "臺北市南港區興中路29號",
+    "enrollmentStatus": "停招"
   },
   {
     "id": "nangang_6b7aaa4997bfbb5b5c069db80f2d503c",
@@ -5038,14 +5659,17 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/nangang/thumb/",
+    "category": "生活藝能－養生保健類",
     "code": "1152C7009",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 40,
-    "enrolled": 8,
-    "paid": 7,
-    "schedule": "每星期五 晚上 7點0分~10點0分"
+    "enrolled": 28,
+    "paid": 28,
+    "schedule": "每星期五 晚上 7點0分~10點0分",
+    "location": "成德校本部 成德國中",
+    "address": "臺北市南港區東新街108巷23號"
   },
   {
     "id": "nangang_fa05a6d8cefad1bd0d311230a6e52bd0",
@@ -5062,14 +5686,17 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/nangang/thumb/6a38c085bf2df.JPG",
+    "category": "生活藝能－養生保健類",
     "code": "1152C7451",
     "credits": 2,
     "fee": 2000,
     "weeks": 12,
-    "quota": 20,
-    "enrolled": 9,
-    "paid": 9,
-    "schedule": "每星期五 晚上 7點0分~10點0分"
+    "quota": 22,
+    "enrolled": 16,
+    "paid": 16,
+    "schedule": "每星期五 晚上 7點0分~10點0分",
+    "location": "港工校區 南港高工",
+    "address": "臺北市南港區興中路29號"
   },
   {
     "id": "nangang_d70119300fb62df5066372f653f7ee99",
@@ -5086,6 +5713,7 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/nangang/thumb/607655312af4d.jpg",
+    "category": "生活藝能－生活應用類",
     "code": "1152C8011",
     "credits": 2,
     "fee": 2000,
@@ -5093,7 +5721,8 @@
     "quota": 20,
     "enrolled": 14,
     "paid": 14,
-    "schedule": "每星期五 晚上 7點0分~10點0分"
+    "schedule": "每星期五 晚上 7點0分~10點0分",
+    "location": "成德校本部"
   },
   {
     "id": "nangang_2896ef2c07e7e6940b351380f36c9677",
@@ -5110,14 +5739,17 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/nangang/thumb/6a378b6aea84f.jpeg",
+    "category": "生活藝能－生活應用類",
     "code": "1152C8452",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 20,
-    "enrolled": 12,
-    "paid": 10,
-    "schedule": "每星期五 晚上 7點0分~10點0分"
+    "enrolled": 19,
+    "paid": 19,
+    "schedule": "每星期五 晚上 7點0分~10點0分",
+    "location": "港工校區 南港高工",
+    "address": "臺北市南港區興中路29號"
   },
   {
     "id": "nangang_779e3df588c01d09bab1d2bceb91408b",
@@ -5134,14 +5766,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/nangang/thumb/",
+    "category": "生活藝能－烹飪美食類",
     "code": "1152C9003",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 24,
-    "enrolled": 5,
-    "paid": 5,
-    "schedule": "每星期五 晚上 7點0分~10點0分"
+    "enrolled": 8,
+    "paid": 8,
+    "schedule": "每星期五 晚上 7點0分~10點0分",
+    "location": "成德校本部"
   },
   {
     "id": "nangang_a7e85b0212b063d9109f25e0fe5ce910",
@@ -5158,12 +5792,15 @@
     "isMixed": true,
     "status": "open",
     "imageUrl": "images_course/nangang/thumb/",
-    "code": "3f27",
+    "category": "學術－社會科學類",
+    "code": "6a7add0da3f27",
     "weeks": 12,
     "quota": 20,
-    "enrolled": 0,
-    "paid": 0,
-    "schedule": "每 下午 2點0分~4點40分"
+    "enrolled": 2,
+    "paid": 2,
+    "schedule": "每 下午 2點0分~4點40分",
+    "location": "專案課程 特色計畫",
+    "address": "臺北市南港區東新街108巷23號"
   },
   {
     "id": "nangang_ba0a031c0eb3dc5d6a49b2af9cb66757",
@@ -5180,14 +5817,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/nangang/thumb/69b1b44d1b21a.JPG",
+    "category": "學術－自然科學類",
     "code": "1152A3006",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "enrolled": 16,
-    "paid": 15,
-    "schedule": "每星期六 早上 9點30分~12點30分"
+    "enrolled": 21,
+    "paid": 21,
+    "schedule": "每星期六 早上 9點30分~12點30分",
+    "location": "成德校本部"
   },
   {
     "id": "nangang_a0361952dc6f016ce035e813eae05ddc",
@@ -5204,14 +5843,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/nangang/thumb/63f4cd2f8336e.jpg",
+    "category": "社團－公共性社團類",
     "code": "1152B1006",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "enrolled": 19,
-    "paid": 19,
-    "schedule": "每星期六 早上 9點30分~12點30分"
+    "enrolled": 26,
+    "paid": 26,
+    "schedule": "每星期六 早上 9點30分~12點30分",
+    "location": "成德校本部"
   },
   {
     "id": "nangang_d5e0a4c8eede4f1746ac66c10080c070",
@@ -5228,6 +5869,7 @@
     "isMixed": true,
     "status": "open",
     "imageUrl": "images_course/nangang/thumb/56fb7649a7b1c.JPG",
+    "category": "社團－公共性社團類",
     "code": "1152B1007",
     "credits": 2,
     "fee": 2000,
@@ -5235,7 +5877,8 @@
     "quota": 30,
     "enrolled": 14,
     "paid": 14,
-    "schedule": "每星期六 早上 9點30分~12點30分"
+    "schedule": "每星期六 早上 9點30分~12點30分",
+    "location": "成德校本部"
   },
   {
     "id": "nangang_c57804438d1f174e4978d274841505b1",
@@ -5252,6 +5895,7 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/nangang/thumb/68c51da1a2160.jpg",
+    "category": "生活藝能－影像視覺類",
     "code": "1152C5007",
     "credits": 3,
     "fee": 3000,
@@ -5259,7 +5903,9 @@
     "quota": 25,
     "enrolled": 0,
     "paid": 0,
-    "schedule": "每星期六 早上 9點30分~12點30分"
+    "schedule": "每星期六 早上 9點30分~12點30分",
+    "location": "成德校本部",
+    "enrollmentStatus": "停招"
   },
   {
     "id": "nangang_15ccbbf5a1555b7dc7a4eeca5bef0994",
@@ -5276,14 +5922,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/nangang/thumb/67d42ff200958.JPG",
+    "category": "生活藝能－運動舞蹈類",
     "code": "1152C6014",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 20,
-    "enrolled": 3,
-    "paid": 3,
-    "schedule": "每星期六 早上 9點30分~12點30分"
+    "enrolled": 9,
+    "paid": 9,
+    "schedule": "每星期六 早上 9點30分~12點30分",
+    "location": "成德校本部"
   },
   {
     "id": "nangang_ee8a98b24dfd24ea50d132627e1a1cc4",
@@ -5300,6 +5948,7 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "images_course/nangang/thumb/541bc1d37cb10.jpg",
+    "category": "生活藝能－運動舞蹈類",
     "code": "1152C6020",
     "credits": 3,
     "fee": 3000,
@@ -5307,7 +5956,9 @@
     "quota": 30,
     "enrolled": 26,
     "paid": 26,
-    "schedule": "每星期六 早上 10點0分~13點0分"
+    "schedule": "每星期六 早上 10點0分~13點0分",
+    "location": "成德校本部",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "nangang_c4cfa27d4389ce7e9548c609d18b58d7",
@@ -5324,6 +5975,7 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "images_course/nangang/thumb/",
+    "category": "生活藝能－運動舞蹈類",
     "code": "1152C6029",
     "credits": 3,
     "fee": 3000,
@@ -5331,7 +5983,9 @@
     "quota": 22,
     "enrolled": 20,
     "paid": 20,
-    "schedule": "每星期六 早上 9點30分~12點30分"
+    "schedule": "每星期六 早上 9點30分~12點30分",
+    "location": "成德校本部",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "nangang_85a7b7afd7de2585ece9d7ad5ee736fd",
@@ -5348,12 +6002,15 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "images_course/nangang/thumb/641cff53ea7b5.JPG",
+    "category": "生活藝能－養生保健類",
     "code": "1152C7005",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期六 早上 9點30分~12點30分"
+    "schedule": "每星期六 早上 9點30分~12點30分",
+    "location": "成德校本部",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "nangang_315b866a341aa1c089c8eb0184b75be5",
@@ -5370,6 +6027,7 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "images_course/nangang/thumb/5e6f6db13fe6b.png",
+    "category": "生活藝能－養生保健類",
     "code": "1152C7006",
     "credits": 3,
     "fee": 3000,
@@ -5377,7 +6035,9 @@
     "quota": 25,
     "enrolled": 11,
     "paid": 11,
-    "schedule": "每星期六 早上 9點30分~12點30分"
+    "schedule": "每星期六 早上 9點30分~12點30分",
+    "location": "成德校本部",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "nangang_89cb93c6b5aac698d47d1550e58f0524",
@@ -5394,12 +6054,15 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "images_course/nangang/thumb/68c8076a0c27b.jpg",
+    "category": "生活藝能－生活應用類",
     "code": "1152C8007",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 35,
-    "schedule": "每星期六 早上 9點30分~12點30分"
+    "schedule": "每星期六 早上 9點30分~12點30分",
+    "location": "成德校本部",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "nangang_4977176d1999ed286d2889d9ab06c93f",
@@ -5416,6 +6079,7 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/nangang/thumb/66f3befe38f20.jpg",
+    "category": "生活藝能－生活應用類",
     "code": "1152C8008",
     "credits": 3,
     "fee": 3000,
@@ -5423,6 +6087,8 @@
     "quota": 20,
     "enrolled": 0,
     "paid": 0,
-    "schedule": "每星期六 早上 9點30分~12點30分"
+    "schedule": "每星期六 早上 9點30分~12點30分",
+    "location": "成德校本部",
+    "enrollmentStatus": "停招"
   }
 ]

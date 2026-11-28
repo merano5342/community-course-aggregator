@@ -14,12 +14,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "生活藝能－美術工藝類",
     "code": "1152A1004",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期一 晚上 7點0分~9點40分"
+    "schedule": "每星期一 晚上 7點0分~9點40分",
+    "location": "松山社區大學 松山社大七年五班",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "songshan_f028c3ce3c45c81eae90aa4da89d3237",
@@ -36,12 +40,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "學術－人文科學類",
     "code": "1152A1014",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 24,
-    "schedule": "每星期二 晚上 7點0分~9點40分"
+    "schedule": "每星期二 晚上 7點0分~9點40分",
+    "location": "松山社區大學 松山社大美術教室二",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "songshan_9fd6d8526f00f5ef9c6fdb3275f2c298",
@@ -58,12 +66,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "學術－人文科學類",
     "code": "1152A1010",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 24,
-    "schedule": "每星期三 晚上 7點0分~9點40分"
+    "schedule": "每星期三 晚上 7點0分~9點40分",
+    "location": "松山社區大學 松山社大八年一班",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "songshan_db28bfaf61460b1d437e2cbfedc802f6",
@@ -80,12 +92,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "學術－人文科學類",
     "code": "1152A1024",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 25,
-    "schedule": "每星期四 晚上 7點0分~9點40分"
+    "schedule": "每星期四 晚上 7點0分~9點40分",
+    "location": "松山社區大學 松山社大八年一班",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "songshan_c176bb6f37f133eeaf3934257131cb9b",
@@ -102,12 +118,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "生活藝能－表演藝術類",
     "code": "1152A1020",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 28,
-    "schedule": "每星期五 晚上 7點0分~9點40分"
+    "schedule": "每星期五 晚上 7點0分~9點40分",
+    "location": "松山社區大學 松山社大音樂教室二",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "songshan_0c7ec8f3eb3b0bb98248b2a3a73fcb93",
@@ -124,12 +144,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "學術－人文科學類",
     "code": "1152A1005",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 25,
-    "schedule": "每星期一 晚上 7點0分~9點40分"
+    "schedule": "每星期一 晚上 7點0分~9點40分",
+    "location": "松山社區大學 松山社大八年二班",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "songshan_29dfd278da81c76c0d9be9a1b190005d",
@@ -146,12 +170,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "生活藝能－國際語文類",
     "code": "1152A1015",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 25,
-    "schedule": "每星期二 晚上 7點0分~9點40分"
+    "schedule": "每星期二 晚上 7點0分~9點40分",
+    "location": "松山社區大學 松山社大七年六班",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "songshan_13c41afede01d064e047d676d39d71d0",
@@ -168,12 +196,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "學術－人文科學類",
     "code": "1152A1011",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 20,
-    "schedule": "每星期三 晚上 7點0分~9點40分"
+    "schedule": "每星期三 晚上 7點0分~9點40分",
+    "location": "松山社區大學 松山社大七年五班",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "songshan_dff63c52d131a29eecceb87bd332eda8",
@@ -190,12 +222,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "生活藝能－國際語文類",
     "code": "1152A1025",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 25,
-    "schedule": "每星期四 晚上 7點0分~9點40分"
+    "schedule": "每星期四 晚上 7點0分~9點40分",
+    "location": "松山社區大學 松山社大八年七班",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "songshan_88bcc55ac82e3b732c876fc777aac915",
@@ -212,12 +248,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "學術－社會科學類",
     "code": "1152A2003",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 26,
-    "schedule": "每星期五 晚上 7點0分~9點40分"
+    "schedule": "每星期五 晚上 7點0分~9點40分",
+    "location": "松山社區大學 松山社大八年一班",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "songshan_ab1c750403ecbbb3f33a9ba2c1042d9a",
@@ -234,12 +274,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "學術－人文科學類",
     "code": "1152A1006",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 22,
-    "schedule": "每星期一 晚上 7點0分~9點40分"
+    "schedule": "每星期一 晚上 7點0分~9點40分",
+    "location": "松山社區大學 松山社大未投定",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "停招"
   },
   {
     "id": "songshan_8ec258a3b2aa453c45605d4e13e2f0ab",
@@ -256,12 +300,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "學術－人文科學類",
     "code": "1152A1016",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 22,
-    "schedule": "每星期二 晚上 7點0分~9點40分"
+    "schedule": "每星期二 晚上 7點0分~9點40分",
+    "location": "松山社區大學 松山社大八年四班",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "songshan_f26bbe70d8342f0eb8de44f87dde8c3e",
@@ -278,12 +326,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "學術－人文科學類",
     "code": "1152A1012",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期三 晚上 7點0分~9點40分"
+    "schedule": "每星期三 晚上 7點0分~9點40分",
+    "location": "松山社區大學 松山社大七年一班",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "songshan_055d02bc60b32c2936157f3f296c19ea",
@@ -300,12 +352,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "學術－人文科學類",
     "code": "1152A1026",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 25,
-    "schedule": "每星期四 晚上 7點0分~9點40分"
+    "schedule": "每星期四 晚上 7點0分~9點40分",
+    "location": "松山社區大學 松山社大八年二班",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "songshan_1e66310d4c70a2597f601167dc6ba609",
@@ -322,12 +378,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "生活藝能－資訊科技類",
     "code": "1152C1004",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期五 晚上 7點0分~9點40分"
+    "schedule": "每星期五 晚上 7點0分~9點40分",
+    "location": "松山社區大學 松山社大八年二班",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "songshan_ea3c5e107df7804f449a9f6b72695617",
@@ -344,12 +404,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "生活藝能－生活應用類",
     "code": "1152A2001",
     "credits": 2,
     "fee": 2000,
     "weeks": 12,
-    "quota": 20,
-    "schedule": "每星期一 晚上 7點0分~9點40分"
+    "quota": 25,
+    "schedule": "每星期一 晚上 7點0分~9點40分",
+    "location": "松山社區大學 松山社大七年二班",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "songshan_694249973c063ebe7a2a38d41fe88d5f",
@@ -366,12 +430,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "學術－人文科學類",
     "code": "1152A1017",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 22,
-    "schedule": "每星期二 晚上 7點0分~9點40分"
+    "schedule": "每星期二 晚上 7點0分~9點40分",
+    "location": "松山社區大學 松山社大七年二班",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "songshan_49099e846f538367ed1129e564e6a2ef",
@@ -388,12 +456,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "生活藝能－國際語文類",
     "code": "1152A1013",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 20,
-    "schedule": "每星期三 晚上 7點0分~9點40分"
+    "schedule": "每星期三 晚上 7點0分~9點40分",
+    "location": "松山社區大學 松山社大未投定",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "停招"
   },
   {
     "id": "songshan_91ef3ec96707a40866c0a347340d3c4f",
@@ -410,12 +482,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "學術－人文科學類",
     "code": "1152A1027",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 28,
-    "schedule": "每星期四 晚上 7點0分~9點40分"
+    "schedule": "每星期四 晚上 7點0分~9點40分",
+    "location": "松山社區大學 松山社大七年七班",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "songshan_ffc73dd74f8d99dd28a96ff57afeb724",
@@ -432,12 +508,15 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "學術－人文科學類",
     "code": "1152C2011",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 25,
-    "schedule": "每星期五 晚上 7點0分~9點40分"
+    "schedule": "每星期五 晚上 7點0分~9點40分",
+    "location": "松山社區大學",
+    "enrollmentStatus": "停招"
   },
   {
     "id": "songshan_358f5d09d2fd113df73682afc144c1ab",
@@ -454,12 +533,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "學術－自然科學類",
     "code": "1152A3003",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 25,
-    "schedule": "每星期一 晚上 7點0分~9點30分"
+    "schedule": "每星期一 晚上 7點0分~9點30分",
+    "location": "松山社區大學 松山社大七年七班",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "songshan_66a119131b27790e238bdbd0b10ff9fd",
@@ -476,12 +559,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "學術－自然科學類",
     "code": "1152A3009",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 24,
-    "schedule": "每星期二 晚上 7點0分~9點40分"
+    "schedule": "每星期二 晚上 7點0分~9點40分",
+    "location": "松山社區大學 松山社大七年四班",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "songshan_e6a83728d4715ea0aece7de64e7d4fc2",
@@ -498,12 +585,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "學術－自然科學類",
     "code": "1152A3005",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 24,
-    "schedule": "每星期三 晚上 7點0分~9點40分"
+    "schedule": "每星期三 晚上 7點0分~9點40分",
+    "location": "松山社區大學 松山社大七年六班",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "songshan_7b4fcf7b2c9e327813b0557e4cffdc67",
@@ -520,12 +611,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "生活藝能－烹飪美食類",
     "code": "1152A3016",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 24,
-    "schedule": "每星期四 晚上 7點0分~9點30分"
+    "schedule": "每星期四 晚上 7點0分~9點30分",
+    "location": "松山社區大學 松山社大七年六班",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "songshan_a5d36f9e0237dd6d67960eeaba4eb1a0",
@@ -542,12 +637,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "生活藝能－國際語文類",
     "code": "1152C2012",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期五 晚上 7點0分~9點40分"
+    "schedule": "每星期五 晚上 7點0分~9點40分",
+    "location": "松山社區大學 松山社大社區多功能會議室",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "songshan_940c9257c498dd4e97d62ed7ad7c05d1",
@@ -564,12 +663,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "學術－自然科學類",
     "code": "1152A3004",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 24,
-    "schedule": "每星期一 晚上 7點0分~9點40分"
+    "schedule": "每星期一 晚上 7點0分~9點40分",
+    "location": "松山社區大學 松山社大七年四班",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "songshan_ca831e6ca88f99ab58702987d90f3c9a",
@@ -586,12 +689,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "生活藝能－資訊科技類",
     "code": "1152A3010",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 25,
-    "schedule": "每星期二 晚上 7點0分~9點40分"
+    "schedule": "每星期二 晚上 7點0分~9點40分",
+    "location": "松山社區大學 松山社大電腦教室〈國中部〉",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "songshan_fd907594fb1b69ef54b56942e833b7cb",
@@ -608,12 +715,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "學術－自然科學類",
     "code": "1152A3006",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期三 晚上 7點0分~9點40分"
+    "schedule": "每星期三 晚上 7點0分~9點40分",
+    "location": "松山社區大學 松山社大八年六班",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "songshan_f208cfc9cfb5f3182d6f1cfb30b314fe",
@@ -630,12 +741,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "學術－自然科學類",
     "code": "1152A3017",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 25,
-    "schedule": "每星期四 晚上 7點0分~9點40分"
+    "schedule": "每星期四 晚上 7點0分~9點40分",
+    "location": "松山社區大學 松山社大七年五班",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "songshan_efd171adfac338d07c47072f5b671f09",
@@ -652,12 +767,15 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "生活藝能－美術工藝類",
     "code": "1152C3009",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 20,
-    "schedule": "每星期五 晚上 7點0分~9點40分"
+    "schedule": "每星期五 晚上 7點0分~9點40分",
+    "location": "松山社區大學",
+    "enrollmentStatus": "停招"
   },
   {
     "id": "songshan_658c8d17923af1abdacf3fb90b7a4e4a",
@@ -674,12 +792,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "生活藝能－資訊科技類",
     "code": "1152C1001",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 25,
-    "schedule": "每星期一 晚上 7點0分~9點40分"
+    "schedule": "每星期一 晚上 7點0分~9點40分",
+    "location": "松山社區大學 松山社大電腦教室〈國中部〉",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "停招"
   },
   {
     "id": "songshan_e612fb6dc53072441881e836b8fed30f",
@@ -696,12 +818,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "生活藝能－國際語文類",
     "code": "1152C2007",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 25,
-    "schedule": "每星期二 晚上 7點0分~9點30分"
+    "schedule": "每星期二 晚上 7點0分~9點30分",
+    "location": "松山社區大學 松山社大八年二班",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "songshan_bda76cf69ac3970f16dee0bf243ba343",
@@ -718,12 +844,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "學術－自然科學類",
     "code": "1152A3007",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期三 晚上 7點0分~9點40分"
+    "schedule": "每星期三 晚上 7點0分~9點40分",
+    "location": "松山社區大學 松山社大八年五班",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "songshan_97c70200c206fe27d09160ff02750bac",
@@ -740,12 +870,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "學術－自然科學類",
     "code": "1152A3018",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 24,
-    "schedule": "每星期四 晚上 7點0分~9點40分"
+    "schedule": "每星期四 晚上 7點0分~9點40分",
+    "location": "松山社區大學 松山社大八年四班",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "songshan_336c1c57b44e9ce1aef3a046840491bc",
@@ -762,12 +896,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "生活藝能－表演藝術類",
     "code": "1152C4017",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期五 晚上 7點0分~9點40分"
+    "schedule": "每星期五 晚上 7點0分~9點40分",
+    "location": "松山社區大學 松山社大創客教室",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "songshan_dbb1ec3de05155dfa0d5b8d9f5c13486",
@@ -784,12 +922,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "學術－人文科學類",
     "code": "1152C2001",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期一 晚上 7點0分~9點40分"
+    "schedule": "每星期一 晚上 7點0分~9點40分",
+    "location": "松山社區大學 松山社大未投定",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "停招"
   },
   {
     "id": "songshan_60e114ce002e0927d06c935355b3652b",
@@ -806,12 +948,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "生活藝能－國際語文類",
     "code": "1152C2008",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 25,
-    "schedule": "每星期二 晚上 7點0分~9點40分"
+    "schedule": "每星期二 晚上 7點0分~9點40分",
+    "location": "松山社區大學 松山社大八年一班",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "songshan_ab4ec6db5858c105822e4e77a0ca6fa7",
@@ -828,11 +974,15 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "社團－非公共性社團類",
     "code": "1152B2001",
     "credits": 0,
     "weeks": 18,
     "quota": 18,
-    "schedule": "每星期三 晚上 7點0分~9點40分"
+    "schedule": "每星期三 晚上 7點0分~9點40分",
+    "location": "松山社區大學 松山社大未投定",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "songshan_5070fc83aa0652f1c8b71dcc96bffd8d",
@@ -849,12 +999,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "生活藝能－資訊科技類",
     "code": "1152C1007",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 28,
-    "schedule": "每星期四 晚上 7點0分~9點40分"
+    "schedule": "每星期四 晚上 7點0分~9點40分",
+    "location": "松山社區大學 松山社大電腦教室〈國中部〉",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "songshan_8a69d7fe6b4e3698960f1c41bbf02610",
@@ -871,12 +1025,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "生活藝能－表演藝術類",
     "code": "1152C4018",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 22,
-    "schedule": "每星期五 晚上 7點0分~9點40分"
+    "schedule": "每星期五 晚上 7點0分~9點40分",
+    "location": "松山社區大學 松山社大七年四班",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "songshan_7ccd337d82b9f209b79d1907510a3da9",
@@ -893,12 +1051,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "生活藝能－國際語文類",
     "code": "1152C2002",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 25,
-    "schedule": "每星期一 晚上 7點0分~9點40分"
+    "schedule": "每星期一 晚上 7點0分~9點40分",
+    "location": "松山社區大學 松山社大八年一班",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "songshan_158b927b6333fdc55b339528a70968ce",
@@ -915,12 +1077,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "生活藝能－國際語文類",
     "code": "1152C2009",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 25,
-    "schedule": "每星期二 晚上 7點0分~9點40分"
+    "schedule": "每星期二 晚上 7點0分~9點40分",
+    "location": "松山社區大學 松山社大七年一班",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "songshan_eb00363b42ba747375a1c0642124cc58",
@@ -937,12 +1103,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "生活藝能－資訊科技類",
     "code": "1152C1002",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 25,
-    "schedule": "每星期三 晚上 7點0分~9點40分"
+    "schedule": "每星期三 晚上 7點0分~9點40分",
+    "location": "松山社區大學 松山社大八年二班",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "songshan_cb83a6a7f1dbcd6c2118a748c5668261",
@@ -959,12 +1129,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "生活藝能－資訊科技類",
     "code": "1152C1008",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期四 晚上 7點0分~9點40分"
+    "schedule": "每星期四 晚上 7點0分~9點40分",
+    "location": "松山社區大學 松山社大電腦教室〈 高中部〉",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "songshan_6ec35547b4d3ec8e816d70746ce73346",
@@ -981,12 +1155,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "生活藝能－表演藝術類",
     "code": "1152C4019",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期五 晚上 7點0分~9點40分"
+    "schedule": "每星期五 晚上 7點0分~9點40分",
+    "location": "松山社區大學 松山社大韻律教室C",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "songshan_012ee5d6ee5c8c892ffc7f537d721854",
@@ -1003,12 +1181,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "生活藝能－國際語文類",
     "code": "1152C2003",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 20,
-    "schedule": "每星期一 晚上 7點0分~9點40分"
+    "schedule": "每星期一 晚上 7點0分~9點40分",
+    "location": "松山社區大學 松山社大七年三班",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "songshan_1ce49ed1be4e042afd5f0130063370a8",
@@ -1030,7 +1212,10 @@
     "fee": 3000,
     "weeks": 18,
     "quota": 28,
-    "schedule": "每星期二 晚上 7點0分~10點0分"
+    "schedule": "每星期二 晚上 7點0分~10點0分",
+    "location": "松山社區大學 松山社大七年三班",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "songshan_253a58efc63c59ab357f2aad5860af26",
@@ -1047,12 +1232,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "生活藝能－資訊科技類",
     "code": "1152C1003",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 25,
-    "schedule": "每星期三 晚上 7點0分~9點40分"
+    "schedule": "每星期三 晚上 7點0分~9點40分",
+    "location": "松山社區大學 松山社大電腦教室〈國中部〉",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "songshan_2e871a14e8fa55209d24764088abe13a",
@@ -1069,12 +1258,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "生活藝能－國際語文類",
     "code": "1152C2015",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 25,
-    "schedule": "每星期四 晚上 7點0分~9點40分"
+    "schedule": "每星期四 晚上 7點0分~9點40分",
+    "location": "松山社區大學 松山社大七年三班",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "songshan_b9582405108515d93c087024b90b54fd",
@@ -1091,12 +1284,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "生活藝能－表演藝術類",
     "code": "1152C4020",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 45,
-    "schedule": "每星期五 晚上 7點0分~9點40分"
+    "schedule": "每星期五 晚上 7點0分~9點40分",
+    "location": "松山社區大學 松山社大音樂教室一",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "songshan_35c0c7f7afd6a8d3575499b790b3aa1e",
@@ -1113,12 +1310,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "生活藝能－國際語文類",
     "code": "1152C2004",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 25,
-    "schedule": "每星期一 晚上 7點0分~9點40分"
+    "schedule": "每星期一 晚上 7點0分~9點40分",
+    "location": "松山社區大學 松山社大七年一班",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "songshan_59b3d909da0d9d8239180b23f863c8d2",
@@ -1135,12 +1336,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "生活藝能－美術工藝類",
     "code": "1152C3006",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期二 晚上 7點0分~9點30分"
+    "schedule": "每星期二 晚上 7點0分~9點30分",
+    "location": "松山社區大學 松山社大未投定",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "停招"
   },
   {
     "id": "songshan_e7fe046c2b0c03daa3494205e57d624b",
@@ -1157,12 +1362,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "生活藝能－國際語文類",
     "code": "1152C2005",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 22,
-    "schedule": "每星期三 晚上 7點0分~9點30分"
+    "schedule": "每星期三 晚上 7點0分~9點30分",
+    "location": "松山社區大學 松山社大八年三班",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "songshan_6d0c6edd8423ad62c940063160cd7894",
@@ -1179,12 +1388,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "生活藝能－國際語文類",
     "code": "1152C2016",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 15,
-    "schedule": "每星期四 晚上 7點0分~9點40分"
+    "schedule": "每星期四 晚上 7點0分~9點40分",
+    "location": "松山社區大學 松山社大八年三班",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "songshan_7a0330c987aa30ee228841e5d30ff3e2",
@@ -1201,12 +1414,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "生活藝能－美術工藝類",
     "code": "1152C5003",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期五 晚上 7點0分~9點30分"
+    "schedule": "每星期五 晚上 7點0分~9點30分",
+    "location": "松山社區大學 松山社大備課教室B",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "songshan_fd3cffbbaf7699ae4323c3bec96a2f66",
@@ -1223,12 +1440,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "生活藝能－美術工藝類",
     "code": "1152C3001",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
-    "quota": 20,
-    "schedule": "每星期一 晚上 7點0分~9點40分"
+    "quota": 27,
+    "schedule": "每星期一 晚上 7點0分~9點40分",
+    "location": "松山社區大學 松山社大八年四班",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "songshan_4a4a964b6dd979a95370947eb5e20a08",
@@ -1245,12 +1466,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "生活藝能－美術工藝類",
     "code": "1152C3007",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 25,
-    "schedule": "每星期二 晚上 7點0分~9點40分"
+    "schedule": "每星期二 晚上 7點0分~9點40分",
+    "location": "松山社區大學 松山社大美術教室一",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "songshan_be58dac7df3ec7aafbe9be55cedfdc26",
@@ -1267,12 +1492,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "生活藝能－國際語文類",
     "code": "1152C2006",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 20,
-    "schedule": "每星期三 晚上 7點0分~9點40分"
+    "schedule": "每星期三 晚上 7點0分~9點40分",
+    "location": "松山社區大學 松山社大七年三班",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "songshan_3880734a2c2b1be412b4ea5456141d75",
@@ -1289,12 +1518,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "生活藝能－國際語文類",
     "code": "1152C2017",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 25,
-    "schedule": "每星期四 晚上 7點0分~9點40分"
+    "schedule": "每星期四 晚上 7點0分~9點40分",
+    "location": "松山社區大學 松山社大七年一班",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "songshan_599d1a3370ad5502e2f38629379068f9",
@@ -1311,12 +1544,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "生活藝能－影像視覺類",
     "code": "1152C5004",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 25,
-    "schedule": "每星期五 晚上 7點0分~9點40分"
+    "schedule": "每星期五 晚上 7點0分~9點40分",
+    "location": "松山社區大學 松山社大八年四班",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "songshan_f5a0ed084fa2b6d4cf508529993d8a9c",
@@ -1333,12 +1570,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "生活藝能－美術工藝類",
     "code": "1152C3002",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
-    "quota": 25,
-    "schedule": "每星期一 晚上 7點0分~9點40分"
+    "quota": 16,
+    "schedule": "每星期一 晚上 7點0分~9點40分",
+    "location": "松山社區大學 松山社大八年三班",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "songshan_eb78ae58bed0c0ef939c78012a28fe06",
@@ -1355,12 +1596,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "生活藝能－美術工藝類",
     "code": "1152C3008",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 20,
-    "schedule": "每星期二 晚上 7點0分~9點40分"
+    "schedule": "每星期二 晚上 7點0分~9點40分",
+    "location": "松山社區大學 松山社大韻律教室F",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "songshan_c80a897ee3375bbe286d7b3265955fee",
@@ -1377,12 +1622,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "生活藝能－美術工藝類",
     "code": "1152C3003",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 26,
-    "schedule": "每星期三 晚上 7點0分~9點40分"
+    "schedule": "每星期三 晚上 7點0分~9點40分",
+    "location": "松山社區大學 松山社大美術教室二",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "songshan_f0969d50485ec94483a3107cfa8a5403",
@@ -1399,12 +1648,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "生活藝能－美術工藝類",
     "code": "1152C3015",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 25,
-    "schedule": "每星期四 晚上 7點0分~9點40分"
+    "schedule": "每星期四 晚上 7點0分~9點40分",
+    "location": "松山社區大學 松山社大美術教室一",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "songshan_251bdec83632f486289ff5bee1c0ac7b",
@@ -1421,12 +1674,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "生活藝能－運動舞蹈類",
     "code": "1152C6011",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 25,
-    "schedule": "每星期五 晚上 7點0分~9點40分"
+    "schedule": "每星期五 晚上 7點0分~9點40分",
+    "location": "松山社區大學 松山社大韻律教室A",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "songshan_bb643dbb7b9a6bab2fe9388fd633c825",
@@ -1443,12 +1700,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "生活藝能－表演藝術類",
     "code": "1152C4001",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期一 晚上 7點0分~9點40分"
+    "schedule": "每星期一 晚上 7點0分~9點40分",
+    "location": "松山社區大學 松山社大社區多功能會議室",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "songshan_f8ca35baba8291c4c9a81fcda689b285",
@@ -1465,12 +1726,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "生活藝能－表演藝術類",
     "code": "1152C4012",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 22,
-    "schedule": "每星期二 晚上 7點0分~9點40分"
+    "schedule": "每星期二 晚上 7點0分~9點40分",
+    "location": "松山社區大學 松山社大韻律教室G",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "songshan_f425aef1fd151dd9f26cb2826a162d3b",
@@ -1487,12 +1752,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "生活藝能－美術工藝類",
     "code": "1152C3004",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 25,
-    "schedule": "每星期三 晚上 7點0分~9點40分"
+    "schedule": "每星期三 晚上 7點0分~9點40分",
+    "location": "松山社區大學 松山社大韻律教室F",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "songshan_e157e5a0fb9ce122bcb2b04a81695e6d",
@@ -1509,12 +1778,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "生活藝能－美術工藝類",
     "code": "1152C3016",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 25,
-    "schedule": "每星期四 晚上 7點0分~9點40分"
+    "schedule": "每星期四 晚上 7點0分~9點40分",
+    "location": "松山社區大學 松山社大",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "停招"
   },
   {
     "id": "songshan_64998577033405a6205f55c43b14b1b9",
@@ -1531,12 +1804,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "生活藝能－運動舞蹈類",
     "code": "1152C6012",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 25,
-    "schedule": "每星期五 晚上 7點0分~9點40分"
+    "schedule": "每星期五 晚上 7點0分~9點40分",
+    "location": "松山社區大學 松山社大韻律教室D",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "songshan_1feb99f791f3f3f60008de3344a3f408",
@@ -1553,12 +1830,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "生活藝能－表演藝術類",
     "code": "1152C4002",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 43,
-    "schedule": "每星期一 晚上 7點0分~9點40分"
+    "schedule": "每星期一 晚上 7點0分~9點40分",
+    "location": "松山社區大學 松山社大音樂教室一",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "songshan_718591e143379d2b5fb637f92e8ae65d",
@@ -1575,12 +1856,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "生活藝能－表演藝術類",
     "code": "1152C4013",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 35,
-    "schedule": "每星期二 晚上 7點0分~9點40分"
+    "schedule": "每星期二 晚上 7點0分~9點40分",
+    "location": "松山社區大學 松山社大社區多功能會議室",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "songshan_c7915e619d918cc489d9639ede4c2989",
@@ -1597,12 +1882,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "生活藝能－美術工藝類",
     "code": "1152C3005",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期三 晚上 7點0分~9點40分"
+    "schedule": "每星期三 晚上 7點0分~9點40分",
+    "location": "松山社區大學 松山社大美術教室一",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "songshan_717212197ac9fb5fe8d945b3c7d9b8c0",
@@ -1619,12 +1908,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "生活藝能－生活應用類",
     "code": "1152C3017",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 20,
-    "schedule": "每星期四 晚上 7點0分~9點40分"
+    "schedule": "每星期四 晚上 7點0分~9點40分",
+    "location": "松山社區大學 松山社大美術教室二",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "songshan_cedaca77ea493d8eb6abb1690c6fbb0e",
@@ -1641,12 +1934,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "生活藝能－運動舞蹈類",
     "code": "1152C6013",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 25,
-    "schedule": "每星期五 晚上 7點0分~9點40分"
+    "schedule": "每星期五 晚上 7點0分~9點40分",
+    "location": "松山社區大學 松山社大韻律教室G",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "songshan_ded1e10b51e52bc4c9b8bbad662b97e2",
@@ -1663,12 +1960,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "生活藝能－表演藝術類",
     "code": "1152C4003",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 20,
-    "schedule": "每星期一 晚上 7點0分~9點40分"
+    "schedule": "每星期一 晚上 7點0分~9點40分",
+    "location": "松山社區大學 松山社大音樂教室三",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "songshan_96b85f7e09fce81d8144e040916ca92f",
@@ -1685,12 +1986,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "生活藝能－表演藝術類",
     "code": "1152C4014",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 25,
-    "schedule": "每星期二 晚上 7點0分~7點0分"
+    "schedule": "每星期二 晚上 7點0分~7點0分",
+    "location": "松山社區大學 松山社大音樂教室三",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "songshan_af11cadd82764bda1802244b9dbf7fe6",
@@ -1707,12 +2012,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "生活藝能－表演藝術類",
     "code": "1152C4006",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期三 晚上 7點0分~9點40分"
+    "schedule": "每星期三 晚上 7點0分~9點40分",
+    "location": "松山社區大學 松山社大音樂教室一",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "songshan_ce355352f22c309984577a8f3e29ff40",
@@ -1729,12 +2038,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "生活藝能－表演藝術類",
     "code": "1152C4024",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 25,
-    "schedule": "每星期四 晚上 7點0分~9點30分"
+    "schedule": "每星期四 晚上 7點0分~9點30分",
+    "location": "松山社區大學 松山社大備課教室B",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "songshan_209b40e6e96bfc61b471676ea1b33d63",
@@ -1751,12 +2064,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "生活藝能－運動舞蹈類",
     "code": "1152C6014",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 20,
-    "schedule": "每星期五 晚上 7點0分~9點40分"
+    "schedule": "每星期五 晚上 7點0分~9點40分",
+    "location": "松山社區大學 松山社大韻律教室B",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "songshan_8f0c41a39dc613a17ce3df5b33e44296",
@@ -1773,12 +2090,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "生活藝能－表演藝術類",
     "code": "1152C4004",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 25,
-    "schedule": "每星期一 晚上 7點0分~9點40分"
+    "schedule": "每星期一 晚上 7點0分~9點40分",
+    "location": "松山社區大學 松山社大韻律教室G",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "songshan_3398fe38cb6618ab9c35470bcdcfe157",
@@ -1795,12 +2116,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "學術－人文科學類",
     "code": "1152C4015",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 20,
-    "schedule": "每星期二 晚上 7點0分~9點40分"
+    "schedule": "每星期二 晚上 7點0分~9點40分",
+    "location": "松山社區大學 松山社大未投定",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "停招"
   },
   {
     "id": "songshan_31470c54d3d2467d0e9eabb7ccc8d620",
@@ -1817,12 +2142,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "生活藝能－運動舞蹈類",
     "code": "1152C4007",
     "credits": 2,
     "fee": 2000,
-    "weeks": 18,
+    "weeks": 12,
     "quota": 23,
-    "schedule": "每星期三 晚上 7點0分~9點40分"
+    "schedule": "每星期三 晚上 7點0分~9點40分",
+    "location": "松山社區大學 松山社大韻律教室B",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "songshan_446a70f28d9d8573ac542b62d48f9a68",
@@ -1839,12 +2168,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "生活藝能－表演藝術類",
     "code": "1152C4025",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 35,
-    "schedule": "每星期四 晚上 7點0分~9點40分"
+    "schedule": "每星期四 晚上 7點0分~9點40分",
+    "location": "松山社區大學 松山社大音樂教室一",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "songshan_bc1a05c8eb58979b9e6c74f8c05aeceb",
@@ -1861,12 +2194,15 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "生活藝能－養生保健類",
     "code": "1152C7015",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 20,
-    "schedule": "每星期五 晚上 7點0分~9點40分"
+    "schedule": "每星期五 晚上 7點0分~9點40分",
+    "location": "松山社區大學",
+    "enrollmentStatus": "停招"
   },
   {
     "id": "songshan_f7585f53c6db70efc1ac3921403b0612",
@@ -1883,12 +2219,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "生活藝能－表演藝術類",
     "code": "1152C4005",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 20,
-    "schedule": "每星期一 晚上 7點0分~9點30分"
+    "schedule": "每星期一 晚上 7點0分~9點30分",
+    "location": "松山社區大學 松山社大創客教室",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "songshan_6bcb53c1de1c36713636cebe07a8b5b9",
@@ -1905,12 +2245,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "生活藝能－表演藝術類",
     "code": "1152C4016",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 35,
-    "schedule": "每星期二 晚上 7點0分~9點40分"
+    "schedule": "每星期二 晚上 7點0分~9點40分",
+    "location": "松山社區大學 松山社大音樂教室一",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "songshan_72ba362612e313ee365ae7dbb441ea41",
@@ -1927,12 +2271,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "生活藝能－表演藝術類",
     "code": "1152C4008",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 25,
-    "schedule": "每星期三 晚上 7點0分~9點40分"
+    "schedule": "每星期三 晚上 7點0分~9點40分",
+    "location": "松山社區大學 松山社大七年四班",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "songshan_5c0ac36a3a710de9190cba5c3e7e2f12",
@@ -1949,12 +2297,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "生活藝能－表演藝術類",
     "code": "1152C4026",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 23,
-    "schedule": "每星期四 晚上 7點0分~9點40分"
+    "schedule": "每星期四 晚上 7點0分~9點40分",
+    "location": "松山社區大學 松山社大韻律教室C",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "songshan_086afba1cf66cea191800e5994ac8f3b",
@@ -1971,12 +2323,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "生活藝能－養生保健類",
     "code": "1152C7016",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期五 晚上 7點0分~9點30分"
+    "schedule": "每星期五 晚上 7點0分~9點30分",
+    "location": "松山社區大學 松山社大音樂教室三",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "songshan_a4a45af500e20e2985df3730da951de1",
@@ -1993,12 +2349,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "生活藝能－運動舞蹈類",
     "code": "1152C6001",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 25,
-    "schedule": "每星期一 晚上 7點0分~9點40分"
+    "schedule": "每星期一 晚上 7點0分~9點40分",
+    "location": "松山社區大學 松山社大韻律教室A",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "songshan_8350b7a68ba64294558e747c04abbfb1",
@@ -2015,12 +2375,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "生活藝能－影像視覺類",
     "code": "1152C5002",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 25,
-    "schedule": "每星期二 晚上 7點0分~9點30分"
+    "schedule": "每星期二 晚上 7點0分~9點30分",
+    "location": "松山社區大學 松山社大八年五班",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "songshan_ea7d8e2e40656fd52d1f50b68df1c8ca",
@@ -2037,12 +2401,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "生活藝能－表演藝術類",
     "code": "1152C4009",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 25,
-    "schedule": "每星期三 晚上 7點0分~9點40分"
+    "schedule": "每星期三 晚上 7點0分~9點40分",
+    "location": "松山社區大學 松山社大八年四班",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "songshan_6bcebba8f1be7b48e5edf225bbb02438",
@@ -2059,12 +2427,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "生活藝能－表演藝術類",
     "code": "1152C4027",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 28,
-    "schedule": "每星期四 晚上 7點0分~9點40分"
+    "schedule": "每星期四 晚上 7點0分~9點40分",
+    "location": "松山社區大學 松山社大八年六班",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "songshan_1b845e5add5e36124b7ff0bdad119c3e",
@@ -2081,12 +2453,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "生活藝能－養生保健類",
     "code": "1152C7017",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期五 晚上 7點0分~9點40分"
+    "schedule": "每星期五 晚上 7點0分~9點40分",
+    "location": "松山社區大學 松山社大圓心廣場",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "songshan_917190542b460d196942a981220d48c0",
@@ -2103,12 +2479,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "生活藝能－運動舞蹈類",
     "code": "1152C6002",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期一 晚上 7點0分~9點40分"
+    "schedule": "每星期一 晚上 7點0分~9點40分",
+    "location": "松山社區大學 松山社大韻律教室C",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "songshan_56390fe02f145906843e248778d5bb50",
@@ -2125,12 +2505,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "生活藝能－運動舞蹈類",
     "code": "1152C6006",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 26,
-    "schedule": "每星期二 晚上 7點0分~9點30分"
+    "schedule": "每星期二 晚上 7點0分~9點30分",
+    "location": "松山社區大學 松山社大韻律教室B",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "songshan_aeb64386bd4f129e0d581745118c3b9a",
@@ -2147,12 +2531,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "生活藝能－運動舞蹈類",
     "code": "1152C4010",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 22,
-    "schedule": "每星期三 晚上 7點0分~9點40分"
+    "schedule": "每星期三 晚上 7點0分~9點40分",
+    "location": "松山社區大學 松山社大韻律教室A",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "songshan_9bf0b0c386a271a33f12f689eefaaf65",
@@ -2169,12 +2557,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "生活藝能－表演藝術類",
     "code": "1152C4028",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 22,
-    "schedule": "每星期四 晚上 7點0分~9點40分"
+    "schedule": "每星期四 晚上 7點0分~9點40分",
+    "location": "松山社區大學 松山社大韻律教室A",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "songshan_9b14a17d60753b71e4e8a54a46b6d143",
@@ -2191,12 +2583,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "生活藝能－生活應用類",
     "code": "1152C8008",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 23,
-    "schedule": "每星期五 晚上 7點0分~9點40分"
+    "schedule": "每星期五 晚上 7點0分~9點40分",
+    "location": "松山社區大學 松山社大木工教室",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "songshan_ed5850b00b720928a43f1270fd6cbafd",
@@ -2213,12 +2609,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "生活藝能－養生保健類",
     "code": "1152C7001",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 35,
-    "schedule": "每星期一 晚上 7點0分~9點40分"
+    "schedule": "每星期一 晚上 7點0分~9點40分",
+    "location": "松山社區大學 松山社大韻律教室D",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "songshan_96dbfe03deb9e7c032ed5f082f92588c",
@@ -2235,12 +2635,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "生活藝能－運動舞蹈類",
     "code": "1152C6007",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 25,
-    "schedule": "每星期二 晚上 7點0分~9點40分"
+    "schedule": "每星期二 晚上 7點0分~9點40分",
+    "location": "松山社區大學 松山社大韻律教室D",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "songshan_8153d0c1c282942aa25be0d7bf7f169c",
@@ -2257,12 +2661,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "生活藝能－表演藝術類",
     "code": "1152C4011",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期三 晚上 7點0分~9點40分"
+    "schedule": "每星期三 晚上 7點0分~9點40分",
+    "location": "松山社區大學 松山社大社區多功能會議室",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "songshan_1ae417547e5709b1f71f04b17915c0e7",
@@ -2279,12 +2687,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "生活藝能－表演藝術類",
     "code": "1152C4029",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期四 晚上 7點0分~9點40分"
+    "schedule": "每星期四 晚上 7點0分~9點40分",
+    "location": "松山社區大學 松山社大社區多功能會議室",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "songshan_04911d0990bf9af341b8c0e72feae9a4",
@@ -2301,12 +2713,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "學術－人文科學類",
     "code": "1152C8016",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期五 晚上 7點0分~9點40分"
+    "schedule": "每星期五 晚上 7點0分~9點40分",
+    "location": "松山社區大學 松山社大七年一班",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "songshan_ccbf77159754be9395d0a82e4d53ec8b",
@@ -2323,12 +2739,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "生活藝能－養生保健類",
     "code": "1152C7002",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期一 晚上 7點0分~9點40分"
+    "schedule": "每星期一 晚上 7點0分~9點40分",
+    "location": "松山社區大學 松山社大司令台空地〈內側〉",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "songshan_fa16993dee6267dc0f59f59253c675c9",
@@ -2345,12 +2765,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "生活藝能－運動舞蹈類",
     "code": "1152C6008",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期二 晚上 7點0分~9點40分"
+    "schedule": "每星期二 晚上 7點0分~9點40分",
+    "location": "松山社區大學 松山社大韻律教室C",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "songshan_b56f32c4fd5b32f3bee24ed5649807ad",
@@ -2367,12 +2791,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "生活藝能－運動舞蹈類",
     "code": "1152C6003",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期三 晚上 7點0分~9點40分"
+    "schedule": "每星期三 晚上 7點0分~9點40分",
+    "location": "松山社區大學 松山社大韻律教室G",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "songshan_dcb2630e7af7c69d0a59f9e318574f37",
@@ -2389,12 +2817,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "生活藝能－影像視覺類",
     "code": "1152C5007",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 25,
-    "schedule": "每星期四 晚上 7點0分~9點40分"
+    "schedule": "每星期四 晚上 7點0分~9點40分",
+    "location": "松山社區大學 松山社大七年二班",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "songshan_8618290efb8e670be65d102d6caccde5",
@@ -2411,12 +2843,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "生活藝能－烹飪美食類",
     "code": "1152C9005",
     "credits": 2,
     "fee": 2000,
     "weeks": 12,
     "quota": 20,
-    "schedule": "每星期五 晚上 7點0分~9點40分"
+    "schedule": "每星期五 晚上 7點0分~9點40分",
+    "location": "松山社區大學 松山社大烹飪教室",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "songshan_446b3c4d95c0a4bcfe32c19c790900cd",
@@ -2433,12 +2869,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "生活藝能－養生保健類",
     "code": "1152C7003",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 21,
-    "schedule": "每星期一 晚上 7點0分~9點40分"
+    "schedule": "每星期一 晚上 7點0分~9點40分",
+    "location": "松山社區大學 松山社大韻律教室B",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "songshan_719167eb72570f5e038bcf61a7886783",
@@ -2455,12 +2895,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "生活藝能－運動舞蹈類",
     "code": "1152C6009",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 25,
-    "schedule": "每星期二 晚上 7點0分~9點40分"
+    "schedule": "每星期二 晚上 7點0分~9點40分",
+    "location": "松山社區大學 松山社大桌球室",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "songshan_4d53c9c95b4a50a130727ef3dd1682bf",
@@ -2477,12 +2921,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "生活藝能－運動舞蹈類",
     "code": "1152C6004",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 25,
-    "schedule": "每星期三 晚上 7點0分~9點40分"
+    "schedule": "每星期三 晚上 7點0分~9點40分",
+    "location": "松山社區大學 松山社大桌球室",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "songshan_eb67f01bf80c856ab14d64d6731a3465",
@@ -2499,12 +2947,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "生活藝能－運動舞蹈類",
     "code": "1152C6019",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 25,
-    "schedule": "每星期四 晚上 7點0分~9點30分"
+    "schedule": "每星期四 晚上 7點0分~9點30分",
+    "location": "松山社區大學 松山社大韻律教室G",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "songshan_2eebe1bb6c041e83ca103ce903c1955d",
@@ -2521,11 +2973,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "生活藝能－投資理財類",
+    "code": "1152CA003",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 24,
-    "schedule": "每星期五 晚上 7點0分~9點40分"
+    "schedule": "每星期五 晚上 7點0分~9點40分",
+    "location": "松山社區大學 松山社大七年二班",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "songshan_49feb4db20b25b4d5e2b3b069d9fd72e",
@@ -2542,12 +2999,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "生活藝能－養生保健類",
     "code": "1152C7004",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期一 晚上 7點0分~9點40分"
+    "schedule": "每星期一 晚上 7點0分~9點40分",
+    "location": "松山社區大學 松山社大圓心廣場",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "songshan_feb802c748f9815766d914dbe369e5f7",
@@ -2564,12 +3025,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "生活藝能－運動舞蹈類",
     "code": "1152C6010",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 22,
-    "schedule": "每星期二 晚上 7點0分~9點40分"
+    "schedule": "每星期二 晚上 7點0分~9點40分",
+    "location": "松山社區大學 松山社大韻律教室A",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "songshan_8d509bd3fc044d3df89e65f4c5acccca",
@@ -2586,12 +3051,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "生活藝能－運動舞蹈類",
     "code": "1152C6005",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期三 晚上 7點0分~9點40分"
+    "schedule": "每星期三 晚上 7點0分~9點40分",
+    "location": "松山社區大學 松山社大韻律教室C",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "songshan_8af3881f8932f27e35ce85deb982452e",
@@ -2608,12 +3077,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "生活藝能－運動舞蹈類",
     "code": "1152C6020",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 25,
-    "schedule": "每星期四 晚上 7點0分~9點40分"
+    "schedule": "每星期四 晚上 7點0分~9點40分",
+    "location": "松山社區大學 松山社大韻律教室B",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "songshan_63992fb536fbe254f8c66b56708930d1",
@@ -2630,12 +3103,15 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
-    "code": "27f71373",
+    "code": "6a7ae27f71373",
     "credits": 1,
     "fee": 1000,
     "weeks": 6,
     "quota": 25,
-    "schedule": "每星期五 晚上 7點0分~9點0分"
+    "schedule": "每星期五 晚上 7點0分~9點0分",
+    "location": "松山社區大學 松山社大未投定",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "停招"
   },
   {
     "id": "songshan_cf51e0fa430108ff67618c321eba1aba",
@@ -2652,12 +3128,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "生活藝能－生活應用類",
     "code": "1152C8001",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 26,
-    "schedule": "每星期一 晚上 7點0分~9點40分"
+    "schedule": "每星期一 晚上 7點0分~9點40分",
+    "location": "松山社區大學 松山社大美術教室二",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "songshan_5995b5461e1ad8653b7bb440c4aea97f",
@@ -2674,12 +3154,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "生活藝能－養生保健類",
     "code": "1152C7011",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期二 晚上 7點0分~9點30分"
+    "schedule": "每星期二 晚上 7點0分~9點30分",
+    "location": "松山社區大學 松山社大司令台空地〈外側〉",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "songshan_3ba671f6df4a51fb7327bca63b8327b3",
@@ -2696,12 +3180,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "生活藝能－養生保健類",
     "code": "1152C7005",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 25,
-    "schedule": "每星期三 晚上 7點0分~9點40分"
+    "schedule": "每星期三 晚上 7點0分~9點40分",
+    "location": "松山社區大學 松山社大備課教室B",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "songshan_f7f51decb2f1808a76cdb136aacc9e28",
@@ -2718,12 +3206,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "生活藝能－養生保健類",
     "code": "1152C7024",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期四 晚上 7點0分~9點40分"
+    "schedule": "每星期四 晚上 7點0分~9點40分",
+    "location": "松山社區大學 松山社大音樂教室二",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "songshan_2f7d2fa9cad8f511180a658f04c35c38",
@@ -2740,12 +3232,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "生活藝能－烹飪美食類",
     "code": "1152C9001",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
-    "quota": 30,
-    "schedule": "每星期一 晚上 7點0分~9點40分"
+    "quota": 25,
+    "schedule": "每星期一 晚上 7點0分~9點40分",
+    "location": "松山社區大學 松山社大美術教室一",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "songshan_a34aef9d7a53ffbbcb0cf927a24de974",
@@ -2762,12 +3258,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "生活藝能－養生保健類",
     "code": "1152C7012",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 42,
-    "schedule": "每星期二 晚上 7點0分~9點30分"
+    "schedule": "每星期二 晚上 7點0分~9點30分",
+    "location": "松山社區大學 松山社大音樂教室二",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "songshan_7a895138ac30728245f7025eab413fcb",
@@ -2784,12 +3284,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "生活藝能－養生保健類",
     "code": "1152C7006",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 25,
-    "schedule": "每星期三 晚上 7點0分~9點40分"
+    "schedule": "每星期三 晚上 7點0分~9點40分",
+    "location": "松山社區大學 松山社大音樂教室二",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "songshan_064f475be7488556872da6c3450c71bd",
@@ -2806,12 +3310,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "生活藝能－養生保健類",
     "code": "1152C7025",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 26,
-    "schedule": "每星期四 晚上 7點0分~9點40分"
+    "schedule": "每星期四 晚上 7點0分~9點40分",
+    "location": "松山社區大學 松山社大韻律教室D",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "songshan_eb8905538516fb5dc3eb3bc774df9ba2",
@@ -2828,12 +3336,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "生活藝能－烹飪美食類",
     "code": "1152C9002",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期一 晚上 7點0分~9點40分"
+    "schedule": "每星期一 晚上 7點0分~9點40分",
+    "location": "松山社區大學 松山社大烹飪教室",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "songshan_c7532b27044d1a3739dfda0b95fa79d8",
@@ -2850,12 +3362,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "生活藝能－養生保健類",
     "code": "1152C7013",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 25,
-    "schedule": "每星期二 晚上 7點0分~9點40分"
+    "schedule": "每星期二 晚上 7點0分~9點40分",
+    "location": "松山社區大學 松山社大圓心廣場",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "songshan_083f96ea9f10c1946399c5fb82c4ed91",
@@ -2872,12 +3388,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "生活藝能－養生保健類",
     "code": "1152C7007",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 35,
-    "schedule": "每星期三 晚上 7點0分~9點40分"
+    "schedule": "每星期三 晚上 7點0分~9點40分",
+    "location": "松山社區大學 松山社大韻律教室D",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "songshan_3401427eb28cc1bfd99abf5b1fbcafa5",
@@ -2894,12 +3414,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "生活藝能－養生保健類",
     "code": "1152C7026",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期四 晚上 7點0分~9點40分"
+    "schedule": "每星期四 晚上 7點0分~9點40分",
+    "location": "松山社區大學 松山社大司令台空地〈外側〉",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "songshan_0bc99d7605ee1aa3302f5354437e07a8",
@@ -2916,11 +3440,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "生活藝能－投資理財類",
+    "code": "1152CA001",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 25,
-    "schedule": "每星期一 晚上 7點0分~9點40分"
+    "schedule": "每星期一 晚上 7點0分~9點40分",
+    "location": "松山社區大學 松山社大七年六班",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "songshan_1b8a65e70c88c4a024e6ef2d1c1ae766",
@@ -2937,12 +3466,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "生活藝能－養生保健類",
     "code": "1152C7014",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 20,
-    "schedule": "每星期二 晚上 7點0分~9點40分"
+    "schedule": "每星期二 晚上 7點0分~9點40分",
+    "location": "松山社區大學 松山社大司令台空地〈內側〉",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "songshan_76293715691410582d95eaaacaea61d3",
@@ -2959,12 +3492,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "學術－人文科學類",
     "code": "1152C7008",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 25,
-    "schedule": "每星期三 晚上 7點0分~9點40分"
+    "schedule": "每星期三 晚上 7點0分~9點40分",
+    "location": "松山社區大學 松山社大音樂教室三",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "songshan_fa4e84c91d8ba2c97bc219fabea9e01e",
@@ -2981,12 +3518,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "生活藝能－養生保健類",
     "code": "1152C7027",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 20,
-    "schedule": "每星期四 晚上 7點0分~9點40分"
+    "schedule": "每星期四 晚上 7點0分~9點40分",
+    "location": "松山社區大學 松山社大七年四班",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "songshan_cb2e9755f47655123d8ec2b91ef3bcb1",
@@ -3003,12 +3544,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "生活藝能－生活應用類",
     "code": "1152C8005",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 23,
-    "schedule": "每星期二 晚上 7點0分~9點40分"
+    "schedule": "每星期二 晚上 7點0分~9點40分",
+    "location": "松山社區大學 松山社大木工教室",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "songshan_b112e6efbae20ca7554000093dff2eef",
@@ -3025,12 +3570,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "生活藝能－養生保健類",
     "code": "1152C7009",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 35,
-    "schedule": "每星期三 晚上 7點0分~10點0分"
+    "schedule": "每星期三 晚上 7點0分~10點0分",
+    "location": "松山社區大學 松山社大七年七班",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "songshan_c970f9498dd79120d481f00c840d4a7c",
@@ -3047,12 +3596,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "生活藝能－生活應用類",
     "code": "1152C7028",
     "credits": 2,
     "fee": 2000,
     "weeks": 12,
     "quota": 24,
-    "schedule": "每星期四 晚上 7點0分~9點40分"
+    "schedule": "每星期四 晚上 7點0分~9點40分",
+    "location": "松山社區大學 松山社大音樂教室三",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "songshan_84f60620e1236fda28ed2ec5719d1a8b",
@@ -3069,12 +3622,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "生活藝能－烹飪美食類",
     "code": "1152C9004",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 28,
-    "schedule": "每星期二 晚上 7點0分~9點40分"
+    "schedule": "每星期二 晚上 7點0分~9點40分",
+    "location": "松山社區大學 松山社大烹飪教室",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "songshan_b4d4f415e7fb9659529cc3b072a5aa70",
@@ -3091,12 +3648,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "生活藝能－生活應用類",
     "code": "1152C8002",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 24,
-    "schedule": "每星期三 晚上 7點0分~9點40分"
+    "schedule": "每星期三 晚上 7點0分~9點40分",
+    "location": "松山社區大學 松山社大木工教室",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "songshan_8f9a1ea1a4bc4ee5211724267fa5892f",
@@ -3113,12 +3674,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "生活藝能－生活應用類",
     "code": "1152C8012",
     "credits": 2,
     "fee": 2000,
     "weeks": 12,
     "quota": 20,
-    "schedule": "每星期四 晚上 7點0分~9點40分"
+    "schedule": "每星期四 晚上 7點0分~9點40分",
+    "location": "松山社區大學 松山社大韻律教室F",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "songshan_d14adb3bfec066fde4ff2ff8129fbe6d",
@@ -3135,11 +3700,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "生活藝能－投資理財類",
+    "code": "1152CA002",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 28,
-    "schedule": "每星期二 晚上 7點0分~9點40分"
+    "schedule": "每星期二 晚上 7點0分~9點40分",
+    "location": "松山社區大學 松山社大未投定",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "songshan_8a0fb453e076eb5a0e5f35304354c945",
@@ -3156,12 +3726,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "生活藝能－烹飪美食類",
     "code": "1152C9003",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 25,
-    "schedule": "每星期三 晚上 7點0分~9點40分"
+    "schedule": "每星期三 晚上 7點0分~9點40分",
+    "location": "松山社區大學 松山社大烹飪教室",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "songshan_17bdc822698ddd0242ba30768267bfb6",
@@ -3178,12 +3752,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "生活藝能－生活應用類",
     "code": "1152C8013",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 22,
-    "schedule": "每星期四 晚上 7點0分~9點40分"
+    "schedule": "每星期四 晚上 7點0分~9點40分",
+    "location": "松山社區大學 松山社大木工教室",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "songshan_ba97b55fbde175fd41bd31398e6d5088",
@@ -3200,12 +3778,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
-    "code": "69b35",
+    "category": "生活藝能－國際語文類",
+    "code": "6a28042e69b35",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 15,
-    "schedule": "每星期二 晚上 7點0分~9點40分"
+    "schedule": "每星期二 晚上 7點0分~9點40分",
+    "location": "松山社區大學 松山社大八年三班",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "songshan_0280aa154536e86279a1b58eb0d82092",
@@ -3222,11 +3804,15 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "生活藝能－生活應用類",
+    "code": "6a2f83b46d21d",
     "credits": 2,
     "fee": 2000,
     "weeks": 12,
     "quota": 20,
-    "schedule": "每星期三 晚上 7點0分~9點40分"
+    "schedule": "每星期三 晚上 7點0分~9點40分",
+    "location": "松山社區大學",
+    "enrollmentStatus": "停招"
   },
   {
     "id": "songshan_4842f0e66fa2037292ac32eeb3886ef7",
@@ -3243,12 +3829,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "生活藝能－烹飪美食類",
     "code": "1152C9008",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 20,
-    "schedule": "每星期四 晚上 7點0分~9點40分"
+    "schedule": "每星期四 晚上 7點0分~9點40分",
+    "location": "松山社區大學 松山社大烹飪教室",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "songshan_eb8ac02ff001dbac23a58d0457c65511",
@@ -3265,12 +3855,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "學術－社會科學類",
     "code": "1152A1001",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 25,
-    "schedule": "每星期一 下午 2點0分~4點40分"
+    "schedule": "每星期一 下午 2點0分~4點40分",
+    "location": "松山社區大學 松山社大八年五班",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "songshan_248bf34266097b386b56d52563f572a6",
@@ -3287,12 +3881,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "生活藝能－運動舞蹈類",
     "code": "1152C7010",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期二 下午 2點0分~4點40分"
+    "schedule": "每星期二 下午 2點0分~4點40分",
+    "location": "松山社區大學 松山社大社區多功能會議室",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "songshan_59d209118cc94a34f54d6de77f528e0d",
@@ -3309,12 +3907,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "學術－人文科學類",
     "code": "1152A1007",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期三 下午 1點30分~4點0分"
+    "schedule": "每星期三 下午 1點30分~4點0分",
+    "location": "松山社區大學 松山社大七年二班",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "songshan_b969fa5278b145670f5181a78a62ac69",
@@ -3331,12 +3933,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "學術－人文科學類",
     "code": "1152C8007",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期五 下午 1點30分~4點40分"
+    "schedule": "每星期五 下午 1點30分~4點40分",
+    "location": "松山社區大學 松山社大七年三班",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "songshan_6a8b8b66e583f84825e62f64659794bb",
@@ -3353,12 +3959,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "學術－人文科學類",
     "code": "1152A1022",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 25,
-    "schedule": "每星期六 下午 2點0分~4點40分"
+    "schedule": "每星期六 下午 2點0分~4點40分",
+    "location": "松山社區大學 松山社大七年二班",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "songshan_45d59844cf0cf24bcfbb487aa25836f5",
@@ -3375,12 +3985,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "生活藝能－影像視覺類",
     "code": "1152C5001",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 26,
-    "schedule": "每星期一 下午 2點0分~5點0分"
+    "schedule": "每星期一 下午 2點0分~5點0分",
+    "location": "松山社區大學 松山社大社區多功能會議室",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "songshan_6890f2eed2004d7295d1ec3f509adb9c",
@@ -3397,12 +4011,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "學術－人文科學類",
     "code": "1152A1008",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期三 下午 1點30分~4點30分"
+    "schedule": "每星期三 下午 1點30分~4點30分",
+    "location": "松山社區大學 松山社大未投定",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "songshan_680c9471577e29041d1070edaa9e7429",
@@ -3419,12 +4037,15 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "學術－人文科學類",
     "code": "1152A1018",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 24,
-    "schedule": "每星期五 下午 2點0分~5點0分"
+    "schedule": "每星期五 下午 2點0分~5點0分",
+    "location": "松山社區大學",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "songshan_37a662718b0a2aba26a692cb339a2c71",
@@ -3441,12 +4062,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "學術－人文科學類",
     "code": "1152A1023",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 25,
-    "schedule": "每星期六 下午 2點0分~4點40分"
+    "schedule": "每星期六 下午 2點0分~4點40分",
+    "location": "松山社區大學 松山社大音樂教室三",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "songshan_c4aec9cb7343c84141d5b5e2517900a4",
@@ -3463,12 +4088,15 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "學術－人文科學類",
     "code": "1152A1009",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 24,
-    "schedule": "每星期三 下午 2點0分~5點0分"
+    "schedule": "每星期三 下午 2點0分~5點0分",
+    "location": "松山社區大學",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "songshan_5371b833b883e6755e18b5a8dbc04d16",
@@ -3485,12 +4113,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "學術－自然科學類",
     "code": "1152A3020",
     "credits": 2,
     "fee": 2000,
     "weeks": 12,
     "quota": 20,
-    "schedule": "每星期五 下午 2點20分~4點40分"
+    "schedule": "每星期五 下午 2點20分~4點40分",
+    "location": "松山社區大學 松山社大社區多功能會議室",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "songshan_e3af750780e89a910ad18a3705c7285e",
@@ -3507,12 +4139,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "學術－自然科學類",
     "code": "1152A3013",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 20,
-    "schedule": "每星期六 下午 2點0分~4點40分"
+    "schedule": "每星期六 下午 2點0分~4點40分",
+    "location": "松山社區大學 松山社大七年三班",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "songshan_8890a1ae274ccd0cae3224445b418348",
@@ -3529,12 +4165,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "學術－社會科學類",
     "code": "1152C8003",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
-    "quota": 20,
-    "schedule": "每星期三 下午 2點0分~4點40分"
+    "quota": 25,
+    "schedule": "每星期三 下午 2點0分~4點40分",
+    "location": "松山社區大學 松山社大八年七班",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "songshan_3eee4e7b25c0291bf592dd4e35823795",
@@ -3551,12 +4191,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "學術－自然科學類",
     "code": "1152A3014",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期六 下午 2點0分~4點40分"
+    "schedule": "每星期六 下午 2點0分~4點40分",
+    "location": "松山社區大學 松山社大七年一班",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "songshan_6803d533d8512552833f1d064305bcfe",
@@ -3573,12 +4217,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "社團－非公共性社團類",
     "code": "1152B2004",
     "credits": 2,
     "fee": 2000,
     "weeks": 12,
     "quota": 25,
-    "schedule": "每星期六 下午 2點0分~4點40分"
+    "schedule": "每星期六 下午 2點0分~4點40分",
+    "location": "松山社區大學 松山社大社區多功能會議室",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "songshan_e885a438b3ee8cbb48d64900785c85a7",
@@ -3595,12 +4243,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "社團－公共性社團類",
     "code": "1152C1005",
     "credits": 2,
     "fee": 2000,
     "weeks": 12,
     "quota": 28,
-    "schedule": "每星期六 下午 2點0分~4點40分"
+    "schedule": "每星期六 下午 2點0分~4點40分",
+    "location": "松山社區大學 松山社大電腦教室〈國中部〉",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "songshan_655457665bae2a1a91ec9b68ce97745b",
@@ -3617,12 +4269,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "生活藝能－資訊科技類",
     "code": "1152C1006",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 25,
-    "schedule": "每星期六 下午 2點0分~5點0分"
+    "schedule": "每星期六 下午 2點0分~5點0分",
+    "location": "松山社區大學 松山社大備課教室B",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "songshan_ce58d88f0d580a7670139ab61ce5e48b",
@@ -3639,12 +4295,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "生活藝能－國際語文類",
     "code": "1152C2014",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期六 下午 2點0分~4點40分"
+    "schedule": "每星期六 下午 2點0分~4點40分",
+    "location": "松山社區大學 松山社大音樂教室一",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "songshan_41e4b5aebd636fc0cf6f20b48819522b",
@@ -3661,12 +4321,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "生活藝能－美術工藝類",
     "code": "1152C3013",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 20,
-    "schedule": "每星期六 下午 2點0分~4點40分"
+    "schedule": "每星期六 下午 2點0分~4點40分",
+    "location": "松山社區大學 松山社大八年一班",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "songshan_b97fbd899cc7500307734113d90c7f2f",
@@ -3683,12 +4347,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "生活藝能－美術工藝類",
     "code": "1152C3014",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 25,
-    "schedule": "每星期六 下午 2點0分~4點40分"
+    "schedule": "每星期六 下午 2點0分~4點40分",
+    "location": "松山社區大學 松山社大美術教室一",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "songshan_b08f33225b5226ec012bff5480f75fe4",
@@ -3705,12 +4373,15 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "生活藝能－運動舞蹈類",
     "code": "1152C6017",
     "credits": 2,
     "fee": 2000,
     "weeks": 12,
     "quota": 25,
-    "schedule": "每星期六 下午 2點0分~4點40分"
+    "schedule": "每星期六 下午 2點0分~4點40分",
+    "location": "松山社區大學",
+    "enrollmentStatus": "停招"
   },
   {
     "id": "songshan_74b47bea682bb47ace684f71371f8c5d",
@@ -3727,12 +4398,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "生活藝能－運動舞蹈類",
     "code": "1152C6018",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期六 下午 2點0分~4點40分"
+    "schedule": "每星期六 下午 2點0分~4點40分",
+    "location": "松山社區大學 松山社大韻律教室C",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "songshan_10ecf795098e8a45f62f2bfaaf97613e",
@@ -3749,12 +4424,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "生活藝能－養生保健類",
     "code": "1152C7022",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 21,
-    "schedule": "每星期六 下午 2點0分~4點40分"
+    "schedule": "每星期六 下午 2點0分~4點40分",
+    "location": "松山社區大學 松山社大韻律教室A",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "songshan_6a84c484b1c2de72532df3392a47bd18",
@@ -3771,12 +4450,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "生活藝能－生活應用類",
     "code": "1152C8010",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 22,
-    "schedule": "每星期六 下午 2點0分~4點40分"
+    "schedule": "每星期六 下午 2點0分~4點40分",
+    "location": "松山社區大學 松山社大木工教室",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "songshan_d15796ba953630bc07d9f8a666e75b7f",
@@ -3793,12 +4476,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "生活藝能－生活應用類",
     "code": "1152C8011",
     "credits": 2,
     "fee": 2000,
     "weeks": 12,
     "quota": 20,
-    "schedule": "每星期六 下午 2點0分~4點40分"
+    "schedule": "每星期六 下午 2點0分~4點40分",
+    "location": "松山社區大學 松山社大韻律教室F",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "songshan_d1100ea8b46cdefb1a3888a4911084aa",
@@ -3815,12 +4502,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "生活藝能－養生保健類",
     "code": "1152C7023",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 42,
-    "schedule": "每星期六 下午 2點20分~4點40分"
+    "schedule": "每星期六 下午 2點20分~4點40分",
+    "location": "松山社區大學 松山社大韻律教室D",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "songshan_01976b1a71b146c1848292aa3acead62",
@@ -3837,12 +4528,15 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "學術－自然科學類",
     "code": "1152A3001",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 35,
-    "schedule": "每星期一 早上 9點0分~12點0分"
+    "schedule": "每星期一 早上 9點0分~12點0分",
+    "location": "松山社區大學",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "songshan_b4990004612f2beb0f4d2c4359ca9dba",
@@ -3859,12 +4553,15 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "學術－自然科學類",
     "code": "1152A3008",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 32,
-    "schedule": "每星期二 早上 9點0分~12點0分"
+    "schedule": "每星期二 早上 9點0分~12點0分",
+    "location": "松山社區大學",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "songshan_9838cc38ce8dffc8bcc0603d6cb97c93",
@@ -3881,12 +4578,15 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "學術－自然科學類",
     "code": "1152A3015",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 26,
-    "schedule": "每星期三 早上 9點0分~11點50分"
+    "schedule": "每星期三 早上 9點0分~11點50分",
+    "location": "自然步道協會",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "songshan_d8707a934f4b3822b60f800e95d69842",
@@ -3903,12 +4603,15 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "學術－自然科學類",
     "code": "1152A3015",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期四 早上 9點30分~12點10分"
+    "schedule": "每星期四 早上 9點30分~12點10分",
+    "location": "松山社區大學",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "songshan_2300ef6e6ff3c4e60d29277511670f80",
@@ -3925,12 +4628,15 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "學術－自然科學類",
     "code": "1152A3011",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 25,
-    "schedule": "每星期五 早上 9點0分~12點0分"
+    "schedule": "每星期五 早上 9點0分~12點0分",
+    "location": "松山社區大學",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "songshan_750a114eb8f325f38bffe49679893877",
@@ -3947,12 +4653,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "生活藝能－國際語文類",
     "code": "1152A1021",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 25,
-    "schedule": "每星期六 早上 9點30分~12點10分"
+    "schedule": "每星期六 早上 9點30分~12點10分",
+    "location": "松山社區大學 松山社大七年六班",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "songshan_ec3905ca1c95297d91a87fab81010f19",
@@ -3969,12 +4679,15 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "學術－自然科學類",
     "code": "1152A3002",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期一 早上 9點0分~12點0分"
+    "schedule": "每星期一 早上 9點0分~12點0分",
+    "location": "松山社區大學",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "songshan_dc6d78bf934892d1c8e1376cf0535ae6",
@@ -3991,12 +4704,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "學術－社會科學類",
     "code": "1152C8004",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 25,
-    "schedule": "每星期二 早上 9點30分~12點10分"
+    "schedule": "每星期二 早上 9點30分~12點10分",
+    "location": "松山社區大學 松山社大七年五班",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "songshan_9e4a69e0b7561e0afc7d151097298bfe",
@@ -4013,12 +4730,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "學術－人文科學類",
     "code": "1152C8006",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 25,
-    "schedule": "每星期五 早上 9點0分~12點0分"
+    "schedule": "每星期五 早上 9點0分~12點0分",
+    "location": "松山社區大學 松山社大校外場地",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "songshan_3f94a6897934115a7df7a4a71738b436",
@@ -4035,12 +4756,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "學術－社會科學類",
     "code": "1152A2004",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 25,
-    "schedule": "每星期六 早上 9點30分~12點10分"
+    "schedule": "每星期六 早上 9點30分~12點10分",
+    "location": "松山社區大學 松山社大八年三班",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "songshan_41bbfc95a0e8ab382f2848d336bb4f10",
@@ -4057,14 +4782,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
-    "code": "34c145",
+    "category": "學術－社會科學類",
+    "code": "6a15cef34c145",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 20,
     "enrolled": 0,
     "paid": 0,
-    "schedule": "每星期二 早上 9點30分~12點30分"
+    "schedule": "每星期二 早上 9點30分~12點30分",
+    "location": "松山社區大學"
   },
   {
     "id": "songshan_50fbed60f24b64ddc8bcc98ce806548d",
@@ -4081,12 +4808,15 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "學術－自然科學類",
     "code": "1152A3012",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 25,
-    "schedule": "每星期六 早上 9點30分~12點10分"
+    "schedule": "每星期六 早上 9點30分~12點10分",
+    "location": "松山社區大學",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "songshan_a6e9407c963f20e7bc156526595cb1c2",
@@ -4103,11 +4833,15 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "學術－人文科學類",
+    "code": "6a2e58388cd42",
     "credits": 2,
     "fee": 2000,
     "weeks": 12,
     "quota": 15,
-    "schedule": "每星期二 早上 10點0分~12點40分"
+    "schedule": "每星期二 早上 10點0分~12點40分",
+    "location": "松山社區大學",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "songshan_4c3db35b7b6974f438a62c39de699c12",
@@ -4124,12 +4858,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "生活藝能－國際語文類",
     "code": "1152C2013",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 261,
-    "schedule": "每星期六 早上 9點30分~12點10分"
+    "schedule": "每星期六 早上 9點30分~12點10分",
+    "location": "松山社區大學 松山社大八年二班",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "songshan_7016dbee1ff27a1cbf88d0c180c7e22b",
@@ -4146,12 +4884,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "生活藝能－美術工藝類",
     "code": "1152C3010",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 25,
-    "schedule": "每星期六 早上 9點30分~12點10分"
+    "schedule": "每星期六 早上 9點30分~12點10分",
+    "location": "松山社區大學 松山社大八年一班",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "songshan_b7714baebf7547a9b5c51060cc3f823d",
@@ -4168,12 +4910,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "生活藝能－美術工藝類",
     "code": "1152C3011",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期六 早上 9點30分~12點10分"
+    "schedule": "每星期六 早上 9點30分~12點10分",
+    "location": "松山社區大學 松山社大美術教室二",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "songshan_a47c7397dde5245c1d64162ee68ddaa7",
@@ -4190,12 +4936,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "生活藝能－表演藝術類",
     "code": "1152C4021",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 20,
-    "schedule": "每星期六 早上 9點30分~12點0分"
+    "schedule": "每星期六 早上 9點30分~12點0分",
+    "location": "松山社區大學 松山社大備課教室B",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "songshan_936b1917fa71ab03f61dd66a01a3b989",
@@ -4212,12 +4962,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "生活藝能－表演藝術類",
     "code": "1152C4022",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期六 早上 9點30分~12點10分"
+    "schedule": "每星期六 早上 9點30分~12點10分",
+    "location": "松山社區大學 松山社大音樂教室一",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "songshan_3a2c9e68ad8cbac2f007a55a83bdc1cd",
@@ -4234,12 +4988,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "生活藝能－表演藝術類",
     "code": "1152C4023",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期六 早上 9點30分~12點10分"
+    "schedule": "每星期六 早上 9點30分~12點10分",
+    "location": "松山社區大學 松山社大七年一班",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "songshan_6b0f7f77e92ffd77f2c05c82416ee167",
@@ -4256,12 +5014,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "生活藝能－影像視覺類",
     "code": "1152C5005",
     "credits": 3,
     "fee": 3000,
     "weeks": 12,
     "quota": 30,
-    "schedule": "每星期六 早上 9點30分~12點0分"
+    "schedule": "每星期六 早上 9點30分~12點0分",
+    "location": "松山社區大學 松山社大七年四班",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "songshan_22bca51d6fd17ada64cea72a2a6f41a6",
@@ -4278,12 +5040,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "生活藝能－影像視覺類",
     "code": "1152C5006",
     "credits": 3,
     "fee": 3000,
     "weeks": 12,
     "quota": 25,
-    "schedule": "每星期六 早上 9點30分~12點0分"
+    "schedule": "每星期六 早上 9點30分~12點0分",
+    "location": "松山社區大學 松山社大七年四班",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "songshan_80f38607dd1137ad7010ca5c9238b7ab",
@@ -4300,12 +5066,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "生活藝能－運動舞蹈類",
     "code": "1152C6015",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 22,
-    "schedule": "每星期六 早上 9點30分~12點10分"
+    "schedule": "每星期六 早上 9點30分~12點10分",
+    "location": "松山社區大學 松山社大韻律教室C",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "songshan_2c1ebb8fc3e4a9839f800eb90a559ad2",
@@ -4322,12 +5092,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "生活藝能－運動舞蹈類",
     "code": "1152C6016",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 22,
-    "schedule": "每星期六 早上 9點30分~12點10分"
+    "schedule": "每星期六 早上 9點30分~12點10分",
+    "location": "松山社區大學 松山社大韻律教室B",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "songshan_0a2a67a4c470ded484eefae118b4138b",
@@ -4344,12 +5118,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "生活藝能－養生保健類",
     "code": "1152C7018",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 28,
-    "schedule": "每星期六 早上 9點30分~12點10分"
+    "schedule": "每星期六 早上 9點30分~12點10分",
+    "location": "松山社區大學 松山社大韻律教室D",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "songshan_beec0e9f05b1fb78c7554748c33fb974",
@@ -4366,12 +5144,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "生活藝能－養生保健類",
     "code": "1152C7019",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 42,
-    "schedule": "每星期六 早上 9點30分~12點10分"
+    "schedule": "每星期六 早上 9點30分~12點10分",
+    "location": "松山社區大學 松山社大音樂教室二",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "songshan_5426c9847ca8bf5cdbef43c30857fdd0",
@@ -4388,12 +5170,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "生活藝能－運動舞蹈類",
     "code": "1152C7020",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 22,
-    "schedule": "每星期六 早上 9點30分~12點10分"
+    "schedule": "每星期六 早上 9點30分~12點10分",
+    "location": "松山社區大學 松山社大社區多功能會議室",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "songshan_852ba13d8c1e2a6b223a0158b2be2e22",
@@ -4410,12 +5196,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "生活藝能－養生保健類",
     "code": "1152C7021",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 22,
-    "schedule": "每星期六 早上 9點30分~12點10分"
+    "schedule": "每星期六 早上 9點30分~12點10分",
+    "location": "松山社區大學 松山社大韻律教室A",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "songshan_a8ba717f69a8197890c060b7c82734bf",
@@ -4432,12 +5222,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "生活藝能－生活應用類",
     "code": "1152C8009",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 23,
-    "schedule": "每星期六 早上 9點30分~12點10分"
+    "schedule": "每星期六 早上 9點30分~12點10分",
+    "location": "松山社區大學 松山社大韻律教室F",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "songshan_89ca740a0fd29bd8dcf38ec4201b273c",
@@ -4454,12 +5248,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "生活藝能－烹飪美食類",
     "code": "1152C9006",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 25,
-    "schedule": "每星期六 早上 9點30分~12點10分"
+    "schedule": "每星期六 早上 9點30分~12點10分",
+    "location": "松山社區大學 松山社大音樂教室三",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "songshan_1d033135d9554ac9ba60e01197258aac",
@@ -4476,12 +5274,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "生活藝能－烹飪美食類",
     "code": "1152C9007",
     "credits": 2,
     "fee": 2000,
     "weeks": 12,
     "quota": 20,
-    "schedule": "每星期六 早上 9點30分~12點30分"
+    "schedule": "每星期六 早上 9點30分~12點30分",
+    "location": "松山社區大學 松山社大烹飪教室",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "songshan_46997eef16987dbdc7263be45aa6136d",
@@ -4498,11 +5300,15 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "生活藝能－美術工藝類",
     "code": "1152C3012",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 25,
-    "schedule": "每星期六 早上 10點0分~12點40分"
+    "schedule": "每星期六 早上 10點0分~12點40分",
+    "location": "松山社區大學 松山社大美術教室一",
+    "address": "臺北市松山區八德路4段101號",
+    "enrollmentStatus": "招生中"
   }
 ]

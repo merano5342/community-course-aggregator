@@ -82,8 +82,20 @@ export function getUniqueValues<K extends keyof Course>(courses: Course[], key: 
   return result;
 }
 
+export const UNCATEGORIZED = '未分類';
+
+/** Official 教育部 categories in their standard order (學術 → 社團 → 生活藝能); 未分類 last. */
 export function getUniqueCategories(courses: Course[]): string[] {
-  return [...new Set(courses.map((c) => c.category))].sort();
+  return [...new Set(courses.map((c) => c.category))].sort((a, b) => {
+    if (a === UNCATEGORIZED) return 1;
+    if (b === UNCATEGORIZED) return -1;
+    return a.localeCompare(b, 'zh-Hant');
+  });
+}
+
+/** '生活藝能－運動舞蹈類' → '運動舞蹈類' for compact tags; the group prefix is dropped. */
+export function getCategoryShort(category: string): string {
+  return category.split('－').pop() ?? category;
 }
 
 export function getUniqueSchools(courses: Course[]): string[] {

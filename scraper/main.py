@@ -58,16 +58,40 @@ async def scrape_school(session: aiohttp.ClientSession, school: str) -> None:
             list_html = await fetch(session, list_url, delay=DELAY if i > 0 else 0)
             items = frog.parse_list_page(list_html, school, sem_label)
             print(f'  [{sem_label}] {len(items)} courses')
-            all_list_items.extend(items)
         except RuntimeError as exc:
             print(f'  [error] cannot fetch semester {sem_label}: {exc}')
+            continue
+
+        # The list page has no category column, so query once per official category (c=…)
+        categories = await fetch_frog_categories(session, list_url, frog.get_category_options(index_html))
+        for item in items:
+            item['category'] = categories.get(item['u_hash'])
+        print(f'    categorized {sum(1 for it in items if it["category"])} / {len(items)}')
+        all_list_items.extend(items)
 
     print(f'  total: {len(all_list_items)} courses across {len(semesters)} semesters')
     await finish_school(
         session, school, all_list_items,
         lambda u_hash: f'{base_url}/course/m_course_detail.php?u={u_hash}',
         frog.parse_detail_page,
+        frog.DETAIL_VERSION,
     )
+
+
+async def fetch_frog_categories(
+    session: aiohttp.ClientSession, list_url: str, options: list[tuple[str, str]],
+) -> dict[str, str]:
+    """Map u_hash → official category by fetching the semester's list filtered by each category."""
+    mapping: dict[str, str] = {}
+    for cat_hash, label in options:
+        try:
+            html = await fetch(session, f'{list_url}&c={cat_hash}', delay=DELAY)
+        except RuntimeError as exc:
+            print(f'  [warn] category {label} failed: {exc}')
+            continue
+        for u_hash in dict.fromkeys(frog.HASH_RE.findall(html)):
+            mapping.setdefault(u_hash, label)
+    return mapping
 
 
 async def scrape_zzcc_school(session: aiohttp.ClientSession, school: str) -> None:
@@ -101,6 +125,7 @@ async def scrape_zzcc_school(session: aiohttp.ClientSession, school: str) -> Non
     detail_urls = {item['u_hash']: item['detail_url'] for item in all_list_items}
     await finish_school(
         session, school, all_list_items, detail_urls.__getitem__, zzcc.parse_detail_page,
+        zzcc.DETAIL_VERSION,
     )
 
 
@@ -110,6 +135,7 @@ async def finish_school(
     list_items: list[dict],
     detail_url_for: Callable[[str], str],
     parse_detail: Callable[[str], dict],
+    detail_version: int,
 ) -> None:
     """Steps 3–5: diff against existing JSON, scrape new detail pages, merge and save."""
     if not list_items:
@@ -119,7 +145,7 @@ async def finish_school(
 
     # ── 3. Find new courses (not yet in JSON) ────────────────────────────────
     existing = load_existing(school, DATA_DIR)
-    new_hashes = find_new_hashes(list_items, existing)
+    new_hashes = find_new_hashes(list_items, existing, detail_version)
     print(f'  new courses to scrape: {len(new_hashes)} / {len(list_items)}')
 
     # ── 4. Scrape detail pages for new courses ───────────────────────────────

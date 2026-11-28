@@ -36,12 +36,13 @@ def load_existing(school: str, data_dir: str) -> dict[str, dict]:
     return result
 
 
-def find_new_hashes(list_items: list[dict], existing: dict[str, dict]) -> list[str]:
-    """Return u_hashes not yet in JSON (no detail data scraped for them yet)."""
+def find_new_hashes(list_items: list[dict], existing: dict[str, dict], detail_version: int = 0) -> list[str]:
+    """Return u_hashes whose detail page needs (re-)scraping: new, never detailed, or parsed by an older parser."""
     return [
         item["u_hash"] for item in list_items
         if item["u_hash"] not in existing
         or existing[item["u_hash"]].get("code") is None  # detail not yet scraped
+        or (existing[item["u_hash"]].get("detail_version") or 0) < detail_version
     ]
 
 
@@ -85,7 +86,7 @@ def merge(
     return merged
 
 
-_DETAIL_FIELDS = {'description', 'targetAudience', 'outline', 'teacherBio'}
+_DETAIL_FIELDS = {'description', 'targetAudience', 'outline', 'teacherBio', 'infoSections', 'detailVersion'}
 
 
 def save(courses: list[Course], school: str, data_dir: str) -> None:

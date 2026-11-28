@@ -1,8 +1,9 @@
 import type { Course, TimeSlot } from '@/types/course';
 import { Badge } from '@/components/core/Badge';
+import { Tag } from '@/components/core/Tag';
 import {
   getSchoolInfo, STATUS_INFO, formatFee, formatOriginalFee,
-  formatDaySlot, DISCOUNT_MAP, TIME_SLOT_ICON, getSemesterColors,
+  formatDaySlot, DISCOUNT_MAP, TIME_SLOT_ICON, getSemesterColors, getCategoryShort, UNCATEGORIZED,
 } from '@/lib/courseUtils';
 
 function TimeSlotIcon({ slot, size = 13 }: { slot: TimeSlot; size?: number }) {
@@ -94,6 +95,11 @@ export function CourseCard({
                 </span>
               );
             })()}
+            {course.category !== UNCATEGORIZED && (
+              <span title={course.category} style={{ display: 'inline-flex' }}>
+                <Tag size="sm">{getCategoryShort(course.category)}</Tag>
+              </span>
+            )}
           </div>
           {/* Icon-only action buttons */}
           <div style={{ display: 'flex', gap: 2, flexShrink: 0 }}>
@@ -229,6 +235,11 @@ export function CourseCard({
             </span>
           );
         })()}
+        {course.category !== UNCATEGORIZED && (
+          <span title={course.category} style={{ display: 'inline-flex' }}>
+            <Tag size="sm">{getCategoryShort(course.category)}</Tag>
+          </span>
+        )}
       </div>
 
       {/* Course name */}

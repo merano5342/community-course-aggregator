@@ -36,12 +36,14 @@ There are two distinct UI layers; know which one to reach for:
 `src/styles/tokens/{colors,typography,spacing,effects}.css` are copied verbatim from `design-system/tokens/`. If the design system is regenerated, re-sync these files rather than hand-editing token values. `src/index.css` is the single place that (a) imports the tokens, (b) maps shadcn's semantic variables onto them, (c) sets up the Tailwind `@theme inline` block. Brand facts worth knowing: accent is Morandi blue-green (`--color-accent: #3e8a84`, not the orange typical of dashboard templates this was modeled on), flat design (no shadows), Space Grotesk for numerals + Noto Sans TC for Chinese text, pill-shaped buttons/badges, 120ms transitions only.
 
 ### Routing and layout
-`src/App.tsx` defines all routes nested under a single `Layout` (`src/components/layout/Layout.tsx`), which renders the dark icon-only `AppSidebar` + `Header` persistently and an `<Outlet>` for page content. Routes map 1:1 to PRD files under `PRD/2.0-前端核心/` and `PRD/3.0-資料呈現/`: `/` (課程列表, 2.1), `/compare` (跨校比較, 2.3), `/favorites` (我的最愛, 2.4), `/schedule` (時間表, 3.1), `/about` (關於, 4.3). The 課程詳細 Modal (PRD 2.2) is an overlay, not a route — implement it as a modal triggered from the course list, not a page.
+`src/App.tsx` defines all routes nested under a single `Layout` (`src/components/layout/Layout.tsx`), which renders the sticky `Header` (logo + text nav on desktop) and, on mobile, a fixed bottom nav. Page content goes in an `<Outlet>` wrapped in one centered column capped at `--page-max-width` (declared in `src/index.css`), so every page shares the same content width — don't add per-page max widths; use `PageContainer` only for the page's vertical stack/gap. The design-system `AppSidebar` is no longer mounted (it duplicated the header nav). Routes map 1:1 to PRD files under `PRD/2.0-前端核心/` and `PRD/3.0-資料呈現/`: `/` (課程列表, 2.1), `/compare` (跨校比較, 2.3), `/favorites` (我的最愛, 2.4), `/schedule` (時間表, 3.1), `/about` (關於, 4.3). The 課程詳細 Modal (PRD 2.2) is an overlay, not a route — implement it as a modal triggered from the course list, not a page.
 
 There is currently no catch-all (`*`) route — an unmatched path renders nothing (not even the Layout), since React Router only mounts a matched leaf.
 
-### Data layer (per execution plan, not yet implemented)
-- Course data: static JSON per school under `data/courses/*.json` (scraped weekly via a GitHub Actions cron + `scraper/`), fetched client-side via TanStack Query — no backend.
+### Data layer
+- Course data: static JSON per school under `public/data/courses/{list,detail}/{school}.json` (scraped weekly via a GitHub Actions cron + `scraper/`), fetched client-side via TanStack Query — no backend. `list/` omits heavy fields (`description`, `outline`, `infoSections`…) and feeds the course grid; `detail/` is loaded per school when the detail modal opens.
+- Scrapers: `scraper/parser/frog.py` (7 frog.tw schools) and `scraper/parser/zzcc.py` (中正社大's own CMS, JSON API). Category comes from the official 15-category filter (frog: one list request per category); 萬華 doesn't assign categories, so its courses are 未分類.
+- Detail pages are only fetched for new courses. When a parser starts producing new or fixed fields, bump its `DETAIL_VERSION`: records with an older `detailVersion` are re-fetched on the next run.
 - Favorites: persisted to `localStorage` (`cca_favorites`), an array of course IDs.
 - Compare list: Zustand, in-memory only (max 3 courses, clears on refresh).
 - User filter/theme preferences: `localStorage`.

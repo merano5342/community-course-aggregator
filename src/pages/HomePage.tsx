@@ -159,7 +159,7 @@ export function HomePage() {
   });
 
   return (
-    <PageContainer width="narrow" gap="lg">
+    <PageContainer gap="lg">
       <SemesterBanner />
 
       {/* Quick actions */}

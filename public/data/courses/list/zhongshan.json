@@ -14,12 +14,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "images_course/zscc/thumb/",
+    "category": "學術－人文科學類",
     "code": "1152A1002",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 43,
-    "schedule": "每星期一 下午 2點0分~5點0分"
+    "schedule": "每星期一 下午 2點0分~5點0分",
+    "location": "稻江護家教學點 稻江護家233備用",
+    "address": "臺北市中山區新生北路3段55號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "zhongshan_ba3597b7f502e84262f7ee426420ad08",
@@ -36,12 +40,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/zscc/thumb/57e5936049df9.jpg",
+    "category": "學術－人文科學類",
     "code": "1152A1001",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期一 早上 9點30分~12點30分"
+    "schedule": "每星期一 早上 9點30分~12點30分",
+    "location": "稻江護家教學點 稻江護家",
+    "address": "臺北市中山區新生北路3段55號",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "zhongshan_cc0719701a9588f32e6c96396b2e750b",
@@ -58,12 +66,15 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "images_course/zscc/thumb/62423641a3b24.jpg",
+    "category": "學術－自然科學類",
     "code": "1152A3001",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期一 早上 9點30分~12點30分"
+    "schedule": "每星期一 早上 9點30分~12點30分",
+    "location": "稻江護家教學點",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "zhongshan_f4e818783a4525dec868ae5dcf693fc5",
@@ -80,12 +91,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "images_course/zscc/thumb/",
+    "category": "生活藝能－資訊科技類",
     "code": "1152C1001",
     "credits": 2,
     "fee": 2000,
     "weeks": 12,
     "quota": 30,
-    "schedule": "每星期一 早上 9點30分~12點30分"
+    "schedule": "每星期一 早上 9點30分~12點30分",
+    "location": "稻江護家教學點 稻江護家",
+    "address": "臺北市中山區新生北路3段55號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "zhongshan_de7e4c4a5d41f64296896c29d444f037",
@@ -102,12 +117,15 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "images_course/zscc/thumb/69b173429a232.jpg",
+    "category": "生活藝能－運動舞蹈類",
     "code": "1152C6001",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期一 早上 9點30分~12點30分"
+    "schedule": "每星期一 早上 9點30分~12點30分",
+    "location": "稻江護家教學點",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "zhongshan_41cfc753b067434d64f26a25490259df",
@@ -124,12 +142,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/zscc/thumb/66028a1c36618.JPG",
+    "category": "學術－人文科學類",
     "code": "1152A1003",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期一 晚上 7點0分~10點0分"
+    "schedule": "每星期一 晚上 7點0分~10點0分",
+    "location": "稻江護家教學點 稻江護家313",
+    "address": "臺北市中山區新生北路3段55號",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "zhongshan_a618176046f201326b3e93a0983e073d",
@@ -146,12 +168,15 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/zscc/thumb/650f04bb0fbcc.jpeg",
+    "category": "學術－人文科學類",
     "code": "1152A1004",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期一 晚上 7點0分~10點0分"
+    "schedule": "每星期一 晚上 7點0分~10點0分",
+    "location": "稻江護家教學點",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "zhongshan_0f838c1fc085d56e035f68b1cd518198",
@@ -168,12 +193,15 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/zscc/thumb/",
+    "category": "學術－人文科學類",
     "code": "1152A1005",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期一 晚上 7點0分~10點0分"
+    "schedule": "每星期一 晚上 7點0分~10點0分",
+    "location": "稻江護家教學點",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "zhongshan_52a4737b659aee7ea66d6ba16eb2fa4a",
@@ -190,12 +218,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/zscc/thumb/67d382b5f0f15.jpg",
+    "category": "學術－人文科學類",
     "code": "1152A1006",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期一 晚上 7點0分~10點0分"
+    "schedule": "每星期一 晚上 7點0分~10點0分",
+    "location": "稻江護家教學點 稻江護家312",
+    "address": "臺北市中山區新生北路3段55號",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "zhongshan_b16f3bf164e506c21a2a324f29cb20fb",
@@ -212,12 +244,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "images_course/zscc/thumb/",
+    "category": "學術－人文科學類",
     "code": "1152A1007",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期一 晚上 7點0分~10點0分"
+    "schedule": "每星期一 晚上 7點0分~10點0分",
+    "location": "稻江護家教學點 稻江護家",
+    "address": "臺北市中山區新生北路3段55號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "zhongshan_21f5ba162dd79e52bb19b632361b4442",
@@ -234,12 +270,15 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/zscc/thumb/62385f5c2b97f.jpg",
+    "category": "學術－社會科學類",
     "code": "1152A2001",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期一 晚上 7點0分~10點0分"
+    "schedule": "每星期一 晚上 7點0分~10點0分",
+    "location": "稻江護家教學點",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "zhongshan_be6188eec87ae680c20f9ec02e90e975",
@@ -256,12 +295,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/zscc/thumb/67da7aed02cce.jpg",
+    "category": "學術－社會科學類",
     "code": "1152A2002",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期一 晚上 7點0分~10點0分"
+    "schedule": "每星期一 晚上 7點0分~10點0分",
+    "location": "稻江護家教學點 稻江護家",
+    "address": "臺北市中山區新生北路3段55號",
+    "enrollmentStatus": "停招"
   },
   {
     "id": "zhongshan_9ea49f337b77834624efe7443e12a8fa",
@@ -278,12 +321,15 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "images_course/zscc/thumb/5d8712b131faa.jpg",
+    "category": "學術－自然科學類",
     "code": "1152A3002",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
-    "quota": 30,
-    "schedule": "每星期一 晚上 7點0分~10點0分"
+    "quota": 22,
+    "schedule": "每星期一 晚上 7點0分~10點0分",
+    "location": "稻江護家教學點",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "zhongshan_c7bdcd41a309af8d6723d78af64e8fd3",
@@ -300,12 +346,15 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/zscc/thumb/68c0eab74f917.jpg",
+    "category": "社團－非公共性社團類",
     "code": "1152B2001",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期一 晚上 7點0分~10點0分"
+    "schedule": "每星期一 晚上 7點0分~10點0分",
+    "location": "稻江護家教學點",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "zhongshan_758220241fe0c2e924feda37d99fcd38",
@@ -322,12 +371,15 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/zscc/thumb/",
+    "category": "社團－非公共性社團類",
     "code": "1152B2002",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期一 晚上 7點0分~10點0分"
+    "schedule": "每星期一 晚上 7點0分~10點0分",
+    "location": "稻江護家教學點",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "zhongshan_974c3b76984995a19dd3f672efc77cda",
@@ -344,12 +396,15 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "images_course/zscc/thumb/68da3634ae3bf.jpg",
+    "category": "生活藝能－資訊科技類",
     "code": "1152C1002",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期一 晚上 7點0分~10點0分"
+    "schedule": "每星期一 晚上 7點0分~10點0分",
+    "location": "稻江護家教學點",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "zhongshan_eb3f4daf0e53f64d316a5b4fc1e5de0c",
@@ -366,12 +421,15 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/zscc/thumb/69c49987c75b0.jpg",
+    "category": "生活藝能－美術工藝類",
     "code": "1152C3001",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期一 晚上 7點0分~10點0分"
+    "schedule": "每星期一 晚上 7點0分~10點0分",
+    "location": "稻江護家教學點",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "zhongshan_4fb8bfd1116f7ed8be2a283fb38109b5",
@@ -388,12 +446,15 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/zscc/thumb/5e65e204d3eaa.jpg",
+    "category": "生活藝能－表演藝術類",
     "code": "1152C4001",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期一 晚上 7點0分~10點0分"
+    "schedule": "每星期一 晚上 7點0分~10點0分",
+    "location": "稻江護家教學點",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "zhongshan_74267e861bf08fc336f4fbca05bb999b",
@@ -410,12 +471,15 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/zscc/thumb/54215e0084f9a.jpg",
+    "category": "生活藝能－表演藝術類",
     "code": "1152C4002",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 60,
-    "schedule": "每星期一 晚上 7點0分~10點0分"
+    "schedule": "每星期一 晚上 7點0分~10點0分",
+    "location": "稻江護家教學點",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "zhongshan_2043520e4f0c73417daaa927786788f5",
@@ -432,12 +496,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/zscc/thumb/66058240c8c5c.jpg",
+    "category": "生活藝能－表演藝術類",
     "code": "1152C4003",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期一 晚上 7點0分~10點0分"
+    "schedule": "每星期一 晚上 7點0分~10點0分",
+    "location": "稻江護家教學點 稻江護家",
+    "address": "臺北市中山區新生北路3段55號",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "zhongshan_dd69d58ef9f9fbad838a059fdc91fc93",
@@ -454,12 +522,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "images_course/zscc/thumb/618225c907407.JPG",
+    "category": "生活藝能－表演藝術類",
     "code": "1152C4004",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 35,
-    "schedule": "每星期一 晚上 7點0分~10點0分"
+    "schedule": "每星期一 晚上 7點0分~10點0分",
+    "location": "稻江護家教學點 稻江護家321",
+    "address": "臺北市中山區新生北路3段55號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "zhongshan_21c2072b43338570c59940de00caf79c",
@@ -476,12 +548,15 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "images_course/zscc/thumb/67c6cd0b71e85.jpg",
+    "category": "生活藝能－運動舞蹈類",
     "code": "1152C6002",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期一 晚上 7點0分~10點0分"
+    "schedule": "每星期一 晚上 7點0分~10點0分",
+    "location": "稻江護家教學點",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "zhongshan_5d98d94ca8d6c76a17401930edcc0a96",
@@ -498,12 +573,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/zscc/thumb/",
+    "category": "生活藝能－養生保健類",
     "code": "1152C7002",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期一 晚上 7點0分~10點0分"
+    "schedule": "每星期一 晚上 7點0分~10點0分",
+    "location": "稻江護家教學點 稻江護家346",
+    "address": "臺北市中山區新生北路3段55號",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "zhongshan_3f64de4c5510c289e229c78e132d331a",
@@ -520,12 +599,15 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/zscc/thumb/54f45f9c96f36.jpg",
+    "category": "生活藝能－養生保健類",
     "code": "1152C7003",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期一 晚上 7點0分~10點0分"
+    "schedule": "每星期一 晚上 7點0分~10點0分",
+    "location": "稻江護家教學點",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "zhongshan_ead8f0733ccb0de58d47176f2fbf200c",
@@ -542,12 +624,15 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "images_course/zscc/thumb/5c8f33d388439.JPG",
+    "category": "生活藝能－養生保健類",
     "code": "1152C7004",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期一 晚上 7點0分~10點0分"
+    "schedule": "每星期一 晚上 7點0分~10點0分",
+    "location": "稻江護家教學點",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "zhongshan_3b6eedb28fb62c7d88e4a3348cf37b37",
@@ -564,12 +649,15 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "images_course/zscc/thumb/",
+    "category": "生活藝能－生活應用類",
     "code": "1152C8001",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期一 晚上 7點0分~10點0分"
+    "schedule": "每星期一 晚上 7點0分~10點0分",
+    "location": "稻江護家教學點",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "zhongshan_7cf164564a81e903b6c6db698f71a8b0",
@@ -586,12 +674,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/zscc/thumb/5f6b105f91990.jpg",
+    "category": "生活藝能－生活應用類",
     "code": "1152C8002",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期一 晚上 7點0分~10點0分"
+    "schedule": "每星期一 晚上 7點0分~10點0分",
+    "location": "稻江護家教學點 稻江護家",
+    "address": "臺北市中山區新生北路3段55號",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "zhongshan_d863513393a5c7850e7275265eda2bce",
@@ -608,12 +700,15 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "images_course/zscc/thumb/69abd96e32b45.JPG",
+    "category": "生活藝能－烹飪美食類",
     "code": "1152C9001",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期一 晚上 7點0分~10點0分"
+    "schedule": "每星期一 晚上 7點0分~10點0分",
+    "location": "稻江護家教學點",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "zhongshan_b3d24e56f609bf89ebca726fbe3f2f7f",
@@ -630,12 +725,15 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "images_course/zscc/thumb/58cd518b1fdb2.jpg",
+    "category": "生活藝能－烹飪美食類",
     "code": "1152C9002",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期一 晚上 7點0分~10點0分"
+    "schedule": "每星期一 晚上 7點0分~10點0分",
+    "location": "稻江護家教學點",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "zhongshan_68cdd758e8fded1eb4e8efd6c4659888",
@@ -652,12 +750,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "images_course/zscc/thumb/",
+    "category": "學術－人文科學類",
     "code": "1152A1017",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 43,
-    "schedule": "每星期二 下午 2點0分~5點0分"
+    "schedule": "每星期二 下午 2點0分~5點0分",
+    "location": "稻江護家教學點 稻江護家233備用",
+    "address": "臺北市中山區新生北路3段55號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "zhongshan_99ec74671e4cd6a72e7fb37043b16cee",
@@ -674,12 +776,15 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "images_course/zscc/thumb/59b0eef8013b8.jpg",
+    "category": "生活藝能－表演藝術類",
     "code": "1152C4012",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期二 下午 2點0分~5點0分"
+    "schedule": "每星期二 下午 2點0分~5點0分",
+    "location": "稻江護家教學點",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "zhongshan_29a7b1a2fe5947e2f2c8e7e14aff6492",
@@ -696,12 +801,15 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/zscc/thumb/67df9b77d93d7.jpg",
+    "category": "生活藝能－表演藝術類",
     "code": "1152C4013",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期二 下午 2點0分~5點0分"
+    "schedule": "每星期二 下午 2點0分~5點0分",
+    "location": "稻江護家教學點",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "zhongshan_a99f05059d9c5270756d3112b0c1a0f9",
@@ -718,12 +826,15 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "images_course/zscc/thumb/548878b663bb9.png",
+    "category": "學術－人文科學類",
     "code": "1152A1016",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期二 早上 9點30分~12點30分"
+    "schedule": "每星期二 早上 9點30分~12點30分",
+    "location": "稻江護家教學點",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "zhongshan_ac27ff542a39dbb270fdfcde79a6d48b",
@@ -740,12 +851,15 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "images_course/zscc/thumb/6390787444481.jpg",
+    "category": "學術－自然科學類",
     "code": "1152A3003",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期二 早上 9點30分~12點30分"
+    "schedule": "每星期二 早上 9點30分~12點30分",
+    "location": "稻江護家教學點",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "zhongshan_9adedadb8f9284fd6a779c11e4ac2417",
@@ -762,12 +876,15 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "images_course/zscc/thumb/68d8f37336982.jpg",
+    "category": "學術－自然科學類",
     "code": "1152A3004",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期二 早上 9點30分~12點30分"
+    "schedule": "每星期二 早上 9點30分~12點30分",
+    "location": "稻江護家教學點",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "zhongshan_6c3cc0309b1e3e4d789eef662b47cb28",
@@ -784,12 +901,15 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/zscc/thumb/681f7a7e6135d.jpg",
+    "category": "學術－人文科學類",
     "code": "1152A1018",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期二 晚上 7點0分~10點0分"
+    "schedule": "每星期二 晚上 7點0分~10點0分",
+    "location": "稻江護家教學點",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "zhongshan_4e29db8a14bf3703a1da6a4d40990c8e",
@@ -806,12 +926,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/zscc/thumb/6335f4548d971.jpg",
+    "category": "學術－人文科學類",
     "code": "1152A1019",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
-    "quota": 30,
-    "schedule": "每星期二 晚上 7點0分~10點0分"
+    "quota": 40,
+    "schedule": "每星期二 晚上 7點0分~10點0分",
+    "location": "稻江護家教學點 稻江護家",
+    "address": "臺北市中山區新生北路3段55號",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "zhongshan_3e6a42d94780bdceb0ade701f4ff6541",
@@ -828,12 +952,15 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/zscc/thumb/",
+    "category": "學術－人文科學類",
     "code": "1152A1020",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期二 晚上 7點0分~10點0分"
+    "schedule": "每星期二 晚上 7點0分~10點0分",
+    "location": "稻江護家教學點",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "zhongshan_628f9293aedefd664e2360e1b35a1f27",
@@ -850,12 +977,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/zscc/thumb/605555ab1d215.jpg",
+    "category": "學術－社會科學類",
     "code": "1152A2005",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 25,
-    "schedule": "每星期二 晚上 7點0分~10點0分"
+    "schedule": "每星期二 晚上 7點0分~10點0分",
+    "location": "稻江護家教學點 稻江護家213敏班",
+    "address": "臺北市中山區新生北路3段55號",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "zhongshan_cee06f6dd3dd4335f92ed72e9ec9eee5",
@@ -872,12 +1003,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/zscc/thumb/",
+    "category": "學術－社會科學類",
     "code": "1152A2006",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 32,
-    "schedule": "每星期二 晚上 7點0分~10點0分"
+    "schedule": "每星期二 晚上 7點0分~10點0分",
+    "location": "稻江護家教學點 稻江護家314",
+    "address": "臺北市中山區新生北路3段55號",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "zhongshan_3de0a776296790d4ba61c99c26c52a20",
@@ -894,12 +1029,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/zscc/thumb/",
+    "category": "學術－社會科學類",
     "code": "1152A2007",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 85,
-    "schedule": "每星期二 晚上 7點0分~10點0分"
+    "schedule": "每星期二 晚上 7點0分~10點0分",
+    "location": "稻江護家教學點 稻江護家",
+    "address": "臺北市中山區新生北路3段55號",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "zhongshan_1fb13aae59ded8506a25d3fd7499c880",
@@ -916,12 +1055,15 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "images_course/zscc/thumb/",
+    "category": "社團－公共性社團類",
     "code": "1152B1001",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 28,
-    "schedule": "每星期二 晚上 7點0分~10點0分"
+    "schedule": "每星期二 晚上 7點0分~10點0分",
+    "location": "稻江護家教學點",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "zhongshan_687fc77883f302c1e2a721b9ab0877bd",
@@ -938,12 +1080,15 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/zscc/thumb/5bd7b6c248ab2.jpg",
+    "category": "社團－非公共性社團類",
     "code": "1152B2003",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期二 晚上 7點0分~9點30分"
+    "schedule": "每星期二 晚上 7點0分~10點0分",
+    "location": "稻江護家教學點",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "zhongshan_161d309f1a55c14e35b37e173565e469",
@@ -960,12 +1105,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/zscc/thumb/5a9fdcff24a5b.png",
+    "category": "社團－非公共性社團類",
     "code": "1152B2004",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期二 晚上 7點0分~10點0分"
+    "schedule": "每星期二 晚上 7點0分~10點0分",
+    "location": "稻江護家教學點 稻江護家",
+    "address": "臺北市中山區新生北路3段55號",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "zhongshan_bc371d7528e5c1eb78276211080e776d",
@@ -982,12 +1131,15 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "images_course/zscc/thumb/69a9881d9f6ef.jpg",
+    "category": "生活藝能－資訊科技類",
     "code": "1152C1005",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期二 晚上 7點0分~10點0分"
+    "schedule": "每星期二 晚上 7點0分~10點0分",
+    "location": "稻江護家教學點",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "zhongshan_2e82d577e836577373dddcae8af4f1d1",
@@ -1004,12 +1156,15 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/zscc/thumb/",
+    "category": "生活藝能－國際語文類",
     "code": "1152C2001",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期二 晚上 7點0分~10點0分"
+    "schedule": "每星期二 晚上 7點0分~10點0分",
+    "location": "稻江護家教學點",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "zhongshan_c09aa1a798e61ffc0099ab7faad3bde4",
@@ -1026,12 +1181,15 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/zscc/thumb/5c93a0b8702fb.jpg",
+    "category": "生活藝能－美術工藝類",
     "code": "1152C3006",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期二 晚上 7點0分~10點0分"
+    "schedule": "每星期二 晚上 7點0分~10點0分",
+    "location": "稻江護家教學點",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "zhongshan_b9e7b0a2b34e2b9a26b5c1855983ca4b",
@@ -1048,12 +1206,15 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/zscc/thumb/62a98b5d3a652.jpg",
+    "category": "生活藝能－美術工藝類",
     "code": "1152C3007",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期二 晚上 7點0分~10點0分"
+    "schedule": "每星期二 晚上 7點0分~10點0分",
+    "location": "稻江護家教學點",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "zhongshan_c497e71e9cbe9f303a9fcd4864119cfe",
@@ -1070,12 +1231,15 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/zscc/thumb/69ba57cff35c3.jpeg",
+    "category": "生活藝能－美術工藝類",
     "code": "1152C3008",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期二 晚上 7點0分~10點0分"
+    "schedule": "每星期二 晚上 7點0分~10點0分",
+    "location": "稻江護家教學點",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "zhongshan_a1058f75f502e77b1cc40a611ef24d9b",
@@ -1092,12 +1256,15 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/zscc/thumb/6a37ff30ae738.jpg",
+    "category": "生活藝能－美術工藝類",
     "code": "1152C3009",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期二 晚上 7點0分~10點0分"
+    "schedule": "每星期二 晚上 7點0分~10點0分",
+    "location": "稻江護家教學點",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "zhongshan_f99b99560919953b5a35c0a433a5ba67",
@@ -1114,12 +1281,15 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "images_course/zscc/thumb/615477103d111.jpg",
+    "category": "生活藝能－美術工藝類",
     "code": "1152C3010",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 28,
-    "schedule": "每星期二 晚上 7點0分~10點0分"
+    "schedule": "每星期二 晚上 7點0分~10點0分",
+    "location": "稻江護家教學點",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "zhongshan_51593a576069e71e3e22ed4f5604e515",
@@ -1136,12 +1306,15 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/zscc/thumb/6412d388c8a64.jpg",
+    "category": "生活藝能－表演藝術類",
     "code": "1152C4014",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期二 晚上 7點0分~10點0分"
+    "schedule": "每星期二 晚上 7點0分~10點0分",
+    "location": "稻江護家教學點",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "zhongshan_ebe60a01388db0a457ae904a49934309",
@@ -1158,12 +1331,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/zscc/thumb/",
+    "category": "生活藝能－表演藝術類",
     "code": "1152C4015",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期二 晚上 7點0分~10點0分"
+    "schedule": "每星期二 晚上 7點0分~10點0分",
+    "location": "稻江護家教學點 稻江護家233備用",
+    "address": "臺北市中山區新生北路3段55號",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "zhongshan_6497b366c4581aaa5d05bf3289bafceb",
@@ -1180,12 +1357,15 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/zscc/thumb/",
+    "category": "生活藝能－表演藝術類",
     "code": "1152C4016",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期二 晚上 7點0分~10點0分"
+    "schedule": "每星期二 晚上 7點0分~10點0分",
+    "location": "稻江護家教學點",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "zhongshan_0b585076cd4bda001e64e3697511728f",
@@ -1202,12 +1382,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/zscc/thumb/6054dc37687af.jpg",
+    "category": "生活藝能－表演藝術類",
     "code": "1152C4017",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期二 晚上 7點0分~10點0分"
+    "schedule": "每星期二 晚上 7點0分~10點0分",
+    "location": "稻江護家教學點 稻江護家",
+    "address": "臺北市中山區新生北路3段55號",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "zhongshan_f60bd29da851a134a19bee2d763afe6e",
@@ -1224,12 +1408,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/zscc/thumb/641e70fd5da22.jpg",
+    "category": "生活藝能－運動舞蹈類",
     "code": "1152C6004",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期二 晚上 7點0分~10點0分"
+    "schedule": "每星期二 晚上 7點0分~10點0分",
+    "location": "稻江護家教學點 稻江護家茶道教室",
+    "address": "臺北市中山區新生北路3段55號",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "zhongshan_de51b99b6411777e04763d34fc04a6d3",
@@ -1246,12 +1434,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/zscc/thumb/6055aad65b0da.jpg",
+    "category": "生活藝能－養生保健類",
     "code": "1152C7010",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 35,
-    "schedule": "每星期二 晚上 7點0分~10點0分"
+    "schedule": "每星期二 晚上 7點0分~10點0分",
+    "location": "稻江護家教學點 稻江護家韻律教室",
+    "address": "臺北市中山區新生北路3段55號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "zhongshan_ef6b1c8eabb5af35bc33ac3054b89660",
@@ -1268,12 +1460,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/zscc/thumb/",
+    "category": "生活藝能－養生保健類",
     "code": "1152C7011",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 25,
-    "schedule": "每星期二 晚上 7點0分~10點0分"
+    "schedule": "每星期二 晚上 7點0分~10點0分",
+    "location": "稻江護家教學點 稻江護家",
+    "address": "臺北市中山區新生北路3段55號",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "zhongshan_663ae469f6f06fc15442bfc3d5a9ca91",
@@ -1290,12 +1486,15 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "images_course/zscc/thumb/5d8a4c91c6fbb.jpg",
+    "category": "生活藝能－養生保健類",
     "code": "1152C7012",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期二 晚上 7點0分~10點0分"
+    "schedule": "每星期二 晚上 7點0分~10點0分",
+    "location": "稻江護家教學點",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "zhongshan_90dbf6aebd551c481c8fbc003d0590cf",
@@ -1312,12 +1511,15 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/zscc/thumb/6138bb7340467.jpg",
+    "category": "生活藝能－生活應用類",
     "code": "1152C8005",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期二 晚上 7點0分~10點0分"
+    "schedule": "每星期二 晚上 7點0分~10點0分",
+    "location": "稻江護家教學點",
+    "enrollmentStatus": "停招"
   },
   {
     "id": "zhongshan_14d48da01f1d9ea4addc0451fdbdfc15",
@@ -1334,12 +1536,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/zscc/thumb/69be020ba123a.jpg",
+    "category": "生活藝能－生活應用類",
     "code": "1152C8006",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 20,
-    "schedule": "每星期二 晚上 7點0分~10點0分"
+    "schedule": "每星期二 晚上 7點0分~10點0分",
+    "location": "稻江護家教學點 稻江護家",
+    "address": "臺北市中山區新生北路3段55號",
+    "enrollmentStatus": "停招"
   },
   {
     "id": "zhongshan_bda9538a63a710e19da53fb629fda014",
@@ -1356,12 +1562,15 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/zscc/thumb/5f6af18938c64.jpg",
+    "category": "生活藝能－烹飪美食類",
     "code": "1152C9004",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期二 晚上 7點0分~10點0分"
+    "schedule": "每星期二 晚上 7點0分~10點0分",
+    "location": "稻江護家教學點",
+    "enrollmentStatus": "停招"
   },
   {
     "id": "zhongshan_f4f6eba531de7dc977270782c55ad424",
@@ -1378,12 +1587,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/zscc/thumb/",
+    "category": "生活藝能－烹飪美食類",
     "code": "1152C9005",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 24,
-    "schedule": "每星期二 晚上 7點0分~10點0分"
+    "schedule": "每星期二 晚上 7點0分~10點0分",
+    "location": "稻江護家教學點 稻江護家烘焙教室",
+    "address": "臺北市中山區新生北路3段55號",
+    "enrollmentStatus": "停招"
   },
   {
     "id": "zhongshan_4e1ee7ce9e870bb7b6180b86d4cc75f3",
@@ -1400,12 +1613,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "images_course/zscc/thumb/6607c8c6a8fb5.jpeg",
+    "category": "生活藝能－養生保健類",
     "code": "1152C7005",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期三 下午 2點0分~5點0分"
+    "schedule": "每星期三 下午 2點0分~5點0分",
+    "location": "稻江護家教學點 稻江護家",
+    "address": "臺北市中山區新生北路3段55號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "zhongshan_ca8c036a07b881548b765ba772b00d93",
@@ -1422,12 +1639,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "images_course/zscc/thumb/",
+    "category": "生活藝能－養生保健類",
     "code": "1152C7006",
     "credits": 1,
     "fee": 1000,
     "weeks": 18,
-    "quota": 30,
-    "schedule": "每星期三 下午 4點30分~5點30分"
+    "quota": 20,
+    "schedule": "每星期三 下午 4點30分~5點30分",
+    "location": "稻江護家教學點 稻江護家",
+    "address": "臺北市中山區新生北路3段55號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "zhongshan_c5e27e94a6bfa0cfb393fc4eca23fd4a",
@@ -1444,12 +1665,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "images_course/zscc/thumb/57e5936049df9.jpg",
+    "category": "學術－人文科學類",
     "code": "1152A1009",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期三 早上 9點30分~12點30分"
+    "schedule": "每星期三 早上 9點30分~12點30分",
+    "location": "稻江護家教學點 稻江護家",
+    "address": "臺北市中山區新生北路3段55號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "zhongshan_c253576610cab1a75fa1df30acab5507",
@@ -1466,12 +1691,15 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "images_course/zscc/thumb/69c99a9da0326.jpg",
+    "category": "學術－人文科學類",
     "code": "1152A1010",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期三 早上 9點30分~12點30分"
+    "schedule": "每星期三 早上 9點30分~12點30分",
+    "location": "稻江護家教學點",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "zhongshan_5f667f3fc3769aef09b906e99b23fb84",
@@ -1488,12 +1716,15 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "images_course/zscc/thumb/5abba3ca801ab.jpg",
+    "category": "生活藝能－資訊科技類",
     "code": "1152C1003",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期三 早上 9點30分~12點30分"
+    "schedule": "每星期三 早上 9點30分~12點30分",
+    "location": "稻江護家教學點",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "zhongshan_aa1a02609efb7b9c91eeb7fb7772e5f1",
@@ -1510,12 +1741,15 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/zscc/thumb/694d38442b6a4.jpg",
+    "category": "生活藝能－表演藝術類",
     "code": "1152C4005",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期三 早上 9點30分~12點30分"
+    "schedule": "每星期三 早上 9點30分~12點30分",
+    "location": "稻江護家教學點",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "zhongshan_85792d29534b6ce341caaeb0683eeeab",
@@ -1532,12 +1766,15 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "images_course/zscc/thumb/641d1a0156753.jpeg",
+    "category": "生活藝能－運動舞蹈類",
     "code": "1152C6003",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期三 早上 9點30分~12點30分"
+    "schedule": "每星期三 早上 9點30分~12點30分",
+    "location": "稻江護家教學點",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "zhongshan_130c10bb5d22f3d3519940b323c15839",
@@ -1554,12 +1791,15 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/zscc/thumb/67e1fed3cff2c.JPG",
+    "category": "學術－人文科學類",
     "code": "1152A1011",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期三 晚上 7點0分~10點0分"
+    "schedule": "每星期三 晚上 7點0分~10點0分",
+    "location": "稻江護家教學點",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "zhongshan_144b575169d20a6cec7ea18f01069b88",
@@ -1576,12 +1816,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/zscc/thumb/640d48036527a.JPG",
+    "category": "學術－人文科學類",
     "code": "1152A1012",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期三 晚上 7點0分~10點0分"
+    "schedule": "每星期三 晚上 7點0分~10點0分",
+    "location": "稻江護家教學點 稻江護家312",
+    "address": "臺北市中山區新生北路3段55號",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "zhongshan_5ff5b60e7070c6204f9f6e571034e107",
@@ -1598,12 +1842,15 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/zscc/thumb/6331e6c443e6f.jpg",
+    "category": "學術－人文科學類",
     "code": "1152A1013",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期三 晚上 7點0分~10點0分"
+    "schedule": "每星期三 晚上 7點0分~10點0分",
+    "location": "稻江護家教學點",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "zhongshan_1ad3215badad2b626e251c972603b423",
@@ -1620,12 +1867,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/zscc/thumb/641f6d030c78d.jpg",
+    "category": "學術－人文科學類",
     "code": "1152A1014",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期三 晚上 7點0分~10點0分"
+    "schedule": "每星期三 晚上 7點0分~10點0分",
+    "location": "稻江護家教學點 稻江護家312",
+    "address": "臺北市中山區新生北路3段55號",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "zhongshan_cf90a0722fdb1d0e4bf1d4e1a3bbee84",
@@ -1642,12 +1893,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/zscc/thumb/",
+    "category": "學術－人文科學類",
     "code": "1152A1015",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期三 晚上 7點0分~10點0分"
+    "schedule": "每星期三 晚上 7點0分~10點0分",
+    "location": "稻江護家教學點 稻江護家",
+    "address": "臺北市中山區新生北路3段55號",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "zhongshan_42e9d0bd5a7530efaf612371d946ad15",
@@ -1664,12 +1919,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/zscc/thumb/641fbf2797754.JPG",
+    "category": "學術－社會科學類",
     "code": "1152A2003",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期三 晚上 7點0分~10點0分"
+    "schedule": "每星期三 晚上 7點0分~10點0分",
+    "location": "稻江護家教學點 稻江護家",
+    "address": "臺北市中山區新生北路3段55號",
+    "enrollmentStatus": "停招"
   },
   {
     "id": "zhongshan_13f95e58d6b5314cf490261dcd370960",
@@ -1686,12 +1945,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/zscc/thumb/69c73af8a63f4.jpg",
+    "category": "學術－社會科學類",
     "code": "1152A2004",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
-    "quota": 30,
-    "schedule": "每星期三 晚上 7點0分~10點0分"
+    "quota": 40,
+    "schedule": "每星期三 晚上 7點0分~10點0分",
+    "location": "稻江護家教學點 稻江護家321",
+    "address": "臺北市中山區新生北路3段55號",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "zhongshan_f010971a48f5bbe484061d2b03379ead",
@@ -1708,12 +1971,15 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "images_course/zscc/thumb/5abba3ca801ab.jpg",
+    "category": "生活藝能－資訊科技類",
     "code": "1152C1004",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期三 晚上 7點0分~10點0分"
+    "schedule": "每星期三 晚上 7點0分~10點0分",
+    "location": "稻江護家教學點",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "zhongshan_704a4c5ed4882c1a32df4330a646d312",
@@ -1730,12 +1996,15 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "images_course/zscc/thumb/62a98a0e01b1c.jpg",
+    "category": "生活藝能－美術工藝類",
     "code": "1152C3002",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期三 晚上 7點0分~10點0分"
+    "schedule": "每星期三 晚上 7點0分~10點0分",
+    "location": "稻江護家教學點",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "zhongshan_d054bb84ef2747a4a43921214bf1e46c",
@@ -1752,12 +2021,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/zscc/thumb/67d61d908e41c.jpg",
+    "category": "生活藝能－美術工藝類",
     "code": "1152C3003",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期三 晚上 7點0分~10點0分"
+    "schedule": "每星期三 晚上 7點0分~10點0分",
+    "location": "稻江護家教學點 稻江護家322",
+    "address": "臺北市中山區新生北路3段55號",
+    "enrollmentStatus": "停招"
   },
   {
     "id": "zhongshan_f7e1c0f9460a5a978c39538814479d07",
@@ -1774,12 +2047,15 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/zscc/thumb/",
+    "category": "生活藝能－美術工藝類",
     "code": "1152C3004",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期三 晚上 7點0分~10點0分"
+    "schedule": "每星期三 晚上 7點0分~10點0分",
+    "location": "稻江護家教學點",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "zhongshan_128f41648e818703f6ea4b0b4cc4b227",
@@ -1796,12 +2072,15 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/zscc/thumb/69bca93371e24.jpeg",
+    "category": "生活藝能－美術工藝類",
     "code": "1152C3005",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期三 晚上 7點0分~10點0分"
+    "schedule": "每星期三 晚上 7點0分~10點0分",
+    "location": "稻江護家教學點",
+    "enrollmentStatus": "停招"
   },
   {
     "id": "zhongshan_d8a9a3799e856f3ff444f37d610f7e36",
@@ -1818,12 +2097,15 @@
     "isMixed": true,
     "status": "open",
     "imageUrl": "images_course/zscc/thumb/69a6a86667303.jpg",
+    "category": "生活藝能－表演藝術類",
     "code": "1152C4006",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期三 晚上 7點0分~10點0分"
+    "schedule": "每星期三 晚上 7點0分~10點0分",
+    "location": "稻江護家教學點",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "zhongshan_3b2372508d79fa04f1b92595c1a9c5f9",
@@ -1840,12 +2122,15 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/zscc/thumb/5e65e204d3eaa.jpg",
+    "category": "生活藝能－表演藝術類",
     "code": "1152C4007",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期三 晚上 7點0分~10點0分"
+    "schedule": "每星期三 晚上 7點0分~10點0分",
+    "location": "稻江護家教學點",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "zhongshan_76158da94995c2df9c5a8d6492bef788",
@@ -1862,12 +2147,15 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/zscc/thumb/6045b46aaa3fb.jpg",
+    "category": "生活藝能－表演藝術類",
     "code": "1152C4008",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期三 晚上 7點0分~10點0分"
+    "schedule": "每星期三 晚上 7點0分~10點0分",
+    "location": "稻江護家教學點",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "zhongshan_a4908b95a86b3baadab170093e64ff5e",
@@ -1884,12 +2172,15 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/zscc/thumb/623bdbee705b0.jpeg",
+    "category": "生活藝能－表演藝術類",
     "code": "1152C4009",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期三 晚上 7點0分~10點0分"
+    "schedule": "每星期三 晚上 7點0分~10點0分",
+    "location": "稻江護家教學點",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "zhongshan_d96ee35d4922f0365570c1a9ddfd57d2",
@@ -1906,12 +2197,15 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/zscc/thumb/64205f568bd7a.jpg",
+    "category": "生活藝能－表演藝術類",
     "code": "1152C4010",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期三 晚上 7點0分~10點0分"
+    "schedule": "每星期三 晚上 7點0分~10點0分",
+    "location": "稻江護家教學點",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "zhongshan_4d30621a91577397e70410026228d146",
@@ -1928,12 +2222,15 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/zscc/thumb/69ca5acbb9d22.jpeg",
+    "category": "生活藝能－表演藝術類",
     "code": "1152C4011",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期三 晚上 7點0分~10點0分"
+    "schedule": "每星期三 晚上 7點0分~10點0分",
+    "location": "稻江護家教學點",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "zhongshan_e0732e203711bdedc52c41241ea59db2",
@@ -1950,12 +2247,15 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/zscc/thumb/5ea505b19bad0.jpg",
+    "category": "生活藝能－養生保健類",
     "code": "1152C7007",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 28,
-    "schedule": "每星期三 晚上 7點0分~10點0分"
+    "schedule": "每星期三 晚上 7點0分~10點0分",
+    "location": "稻江護家教學點",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "zhongshan_83e1c71eca1ce7c6ae0cb11820a385d0",
@@ -1972,12 +2272,15 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/zscc/thumb/54fe56ea820af.jpg",
+    "category": "生活藝能－養生保健類",
     "code": "1152C7008",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期三 晚上 7點0分~10點0分"
+    "schedule": "每星期三 晚上 7點0分~10點0分",
+    "location": "稻江護家教學點",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "zhongshan_c815b16220d019bdbda70d7cadb1a68c",
@@ -1994,12 +2297,15 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/zscc/thumb/69c489c49aac4.jpg",
+    "category": "生活藝能－養生保健類",
     "code": "1152C7009",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期三 晚上 7點0分~10點0分"
+    "schedule": "每星期三 晚上 7點0分~10點0分",
+    "location": "稻江護家教學點",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "zhongshan_8928c4abe0f60ab2fc1da31f5ad51a36",
@@ -2016,12 +2322,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/zscc/thumb/",
+    "category": "生活藝能－生活應用類",
     "code": "1152C8003",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期三 晚上 7點0分~10點0分"
+    "schedule": "每星期三 晚上 7點0分~10點0分",
+    "location": "稻江護家教學點 稻江護家323",
+    "address": "臺北市中山區新生北路3段55號",
+    "enrollmentStatus": "停招"
   },
   {
     "id": "zhongshan_2c76a5c0356d533c51736d0a49fc038b",
@@ -2038,12 +2348,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/zscc/thumb/",
+    "category": "生活藝能－生活應用類",
     "code": "1152C8004",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期三 晚上 7點0分~10點0分"
+    "schedule": "每星期三 晚上 7點0分~10點0分",
+    "location": "稻江護家教學點 稻江護家325",
+    "address": "臺北市中山區新生北路3段55號",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "zhongshan_5bf3e3e32ad6be25fe10def2aad97fba",
@@ -2060,12 +2374,15 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/zscc/thumb/",
+    "category": "生活藝能－烹飪美食類",
     "code": "1152C9003",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 40,
-    "schedule": "每星期三 晚上 7點0分~10點0分"
+    "schedule": "每星期三 晚上 7點0分~10點0分",
+    "location": "稻江護家教學點",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "zhongshan_6a941f642014a2ae85e9f5e7c0092d0c",
@@ -2082,12 +2399,15 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "images_course/zscc/thumb/548878b663bb9.png",
+    "category": "學術－人文科學類",
     "code": "1152A1027",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期四 下午 2點0分~5點0分"
+    "schedule": "每星期四 下午 2點0分~5點0分",
+    "location": "稻江護家教學點",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "zhongshan_b47a61baf9f77ae2cfdd46aee0e89a39",
@@ -2104,12 +2424,15 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/zscc/thumb/57ea31ca82573.JPG",
+    "category": "學術－自然科學類",
     "code": "1152A3010",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期四 下午 2點0分~5點0分"
+    "schedule": "每星期四 下午 2點0分~5點0分",
+    "location": "稻江護家教學點",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "zhongshan_39ec927097c406b767cfcd1d5d8a0b1b",
@@ -2126,12 +2449,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/zscc/thumb/5e8deef2321bd.jpg",
+    "category": "社團－公共性社團類",
     "code": "1152B1002",
     "credits": 3,
     "fee": 1000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期四 下午 2點0分~5點0分"
+    "schedule": "每星期四 下午 2點0分~5點0分",
+    "location": "稻江護家教學點 稻江護家",
+    "address": "臺北市中山區新生北路3段55號",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "zhongshan_27f44cc11e1e028251f6ca2597ca9f6b",
@@ -2148,12 +2475,15 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/zscc/thumb/694a6a5f256c3.jpg",
+    "category": "生活藝能－運動舞蹈類",
     "code": "1152C6010",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期四 下午 2點0分~5點0分"
+    "schedule": "每星期四 下午 2點0分~5點0分",
+    "location": "稻江護家教學點",
+    "enrollmentStatus": "停招"
   },
   {
     "id": "zhongshan_2c65141859722c36f27038720dec52aa",
@@ -2170,12 +2500,15 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "images_course/zscc/thumb/68da57b238f23.jpg",
+    "category": "生活藝能－養生保健類",
     "code": "1152C7020",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期四 下午 2點0分~5點0分"
+    "schedule": "每星期四 下午 2點0分~5點0分",
+    "location": "稻江護家教學點",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "zhongshan_4129ce19d9db085923d88c835d419a8c",
@@ -2192,12 +2525,15 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/zscc/thumb/",
+    "category": "學術－自然科學類",
     "code": "1152A3008",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期四 早上 9點30分~12點30分"
+    "schedule": "每星期四 早上 9點30分~12點30分",
+    "location": "稻江護家教學點",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "zhongshan_147742909b5379a0cf8e3ee2ba901da9",
@@ -2214,12 +2550,15 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "images_course/zscc/thumb/6512a1321c4e4.jpg",
+    "category": "學術－自然科學類",
     "code": "1152A3009",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期四 早上 9點30分~12點30分"
+    "schedule": "每星期四 早上 9點30分~12點30分",
+    "location": "稻江護家教學點",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "zhongshan_a1d738e840abe78d9cfb8e887419a435",
@@ -2236,12 +2575,15 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/zscc/thumb/59b0eef8013b8.jpg",
+    "category": "生活藝能－表演藝術類",
     "code": "1152C4021",
     "credits": 2,
     "fee": 2000,
     "weeks": 12,
     "quota": 35,
-    "schedule": "每星期四 早上 9點30分~12點30分"
+    "schedule": "每星期四 早上 9點30分~12點30分",
+    "location": "稻江護家教學點",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "zhongshan_84a6d05a3e1842e2a402bb6b0abd1d8d",
@@ -2258,12 +2600,15 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "images_course/zscc/thumb/69b172a255fd7.jpg",
+    "category": "生活藝能－運動舞蹈類",
     "code": "1152C6009",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期四 早上 9點30分~12點30分"
+    "schedule": "每星期四 早上 9點30分~12點30分",
+    "location": "稻江護家教學點",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "zhongshan_9a4a911647775a49d11a098a0dcc678c",
@@ -2280,12 +2625,15 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/zscc/thumb/",
+    "category": "學術－人文科學類",
     "code": "1152A1028",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期四 晚上 7點0分~10點0分"
+    "schedule": "每星期四 晚上 7點0分~10點0分",
+    "location": "稻江護家教學點",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "zhongshan_5b4401157da7ecc68be0ab1bc94eefed",
@@ -2302,12 +2650,15 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/zscc/thumb/",
+    "category": "學術－人文科學類",
     "code": "1152A1029",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期四 晚上 7點0分~10點0分"
+    "schedule": "每星期四 晚上 7點0分~10點0分",
+    "location": "稻江護家教學點",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "zhongshan_4f31e0a161b1b7c0e0645e5ae98060ee",
@@ -2324,12 +2675,15 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/zscc/thumb/5f4ca45aac8f1.jpeg",
+    "category": "學術－人文科學類",
     "code": "1152A1031",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期四 晚上 7點0分~10點0分"
+    "schedule": "每星期四 晚上 7點0分~10點0分",
+    "location": "稻江護家教學點",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "zhongshan_194946e18b1e1f8735b7e26d56cd3a86",
@@ -2346,12 +2700,15 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/zscc/thumb/548878b663bb9.png",
+    "category": "學術－人文科學類",
     "code": "1152A1032",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期四 晚上 7點0分~10點0分"
+    "schedule": "每星期四 晚上 7點0分~10點0分",
+    "location": "稻江護家教學點",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "zhongshan_a45e2ff4be288d6d32389b01efe56c05",
@@ -2368,12 +2725,15 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/zscc/thumb/66067f73f2ca8.jpg",
+    "category": "學術－社會科學類",
     "code": "1152A2009",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期四 晚上 7點0分~10點0分"
+    "schedule": "每星期四 晚上 7點0分~10點0分",
+    "location": "稻江護家教學點",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "zhongshan_dc1f4a8214d0edbb9d1fbc618ab44ab4",
@@ -2390,12 +2750,16 @@
     "isMixed": true,
     "status": "open",
     "imageUrl": "images_course/zscc/thumb/",
+    "category": "學術－社會科學類",
     "code": "1152A2010",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 60,
-    "schedule": "每星期四 晚上 7點0分~10點0分"
+    "schedule": "每星期四 晚上 7點0分~10點0分",
+    "location": "稻江護家教學點 稻江護家",
+    "address": "臺北市中山區新生北路3段55號",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "zhongshan_508bd51807761f77460588451e15adfb",
@@ -2412,12 +2776,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/zscc/thumb/66fa15b205197.JPG",
+    "category": "學術－自然科學類",
     "code": "1152A3011",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期四 晚上 7點0分~10點0分"
+    "schedule": "每星期四 晚上 7點0分~10點0分",
+    "location": "稻江護家教學點 稻江護家",
+    "address": "臺北市中山區新生北路3段55號",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "zhongshan_afec84b0bfa84503edc7249f256e9ebb",
@@ -2434,12 +2802,15 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/zscc/thumb/68c0ea5a9c6f4.jpg",
+    "category": "社團－非公共性社團類",
     "code": "1152B2009",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期四 晚上 7點0分~10點0分"
+    "schedule": "每星期四 晚上 7點0分~10點0分",
+    "location": "稻江護家教學點",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "zhongshan_0493cffe206b360b7caa6a453521f0ac",
@@ -2456,12 +2827,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/zscc/thumb/",
+    "category": "社團－非公共性社團類",
     "code": "1152B2010",
     "credits": 2,
     "fee": 2000,
     "weeks": 12,
     "quota": 25,
-    "schedule": "每星期四 晚上 7點0分~10點0分"
+    "schedule": "每星期四 晚上 7點0分~10點0分",
+    "location": "稻江護家教學點 稻江護家",
+    "address": "臺北市中山區新生北路3段55號",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "zhongshan_55728b94d480300cc23b2bf65b7d3a65",
@@ -2478,11 +2853,15 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/zscc/thumb/",
+    "category": "社團－非公共性社團類",
     "code": "1152B2011",
     "credits": 1,
     "weeks": 6,
     "quota": 40,
-    "schedule": "每星期四 晚上 7點0分~9點0分"
+    "schedule": "每星期四 晚上 7點0分~9點0分",
+    "location": "稻江護家教學點 稻江護家",
+    "address": "臺北市中山區新生北路3段55號",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "zhongshan_e1df3375bfd49d972a235afeaf95198b",
@@ -2499,12 +2878,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/zscc/thumb/67ce80aa7fec2.jpg",
+    "category": "生活藝能－美術工藝類",
     "code": "1152C3015",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期四 晚上 7點0分~10點0分"
+    "schedule": "每星期四 晚上 7點0分~10點0分",
+    "location": "稻江護家教學點 稻江護家",
+    "address": "臺北市中山區新生北路3段55號",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "zhongshan_011389d5e7f437b77ef98fca41a0d7c6",
@@ -2521,12 +2904,15 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "images_course/zscc/thumb/",
+    "category": "生活藝能－表演藝術類",
     "code": "1152C4022",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期四 晚上 7點0分~10點0分"
+    "schedule": "每星期四 晚上 7點0分~10點0分",
+    "location": "稻江護家教學點",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "zhongshan_6d21d886dac32f83ff71232b71e7d4df",
@@ -2543,12 +2929,15 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/zscc/thumb/66f98a5ed8d43.JPG",
+    "category": "生活藝能－表演藝術類",
     "code": "1152C4023",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期四 晚上 7點0分~10點0分"
+    "schedule": "每星期四 晚上 7點0分~10點0分",
+    "location": "稻江護家教學點",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "zhongshan_b13f8a2da07c8884747dd5340822d83f",
@@ -2565,12 +2954,15 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/zscc/thumb/69c349eadc61d.jpeg",
+    "category": "生活藝能－運動舞蹈類",
     "code": "1152C6011",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期四 晚上 7點0分~10點0分"
+    "schedule": "每星期四 晚上 7點0分~10點0分",
+    "location": "稻江護家教學點",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "zhongshan_dc652a63dd95a05042297293cf441f4d",
@@ -2587,12 +2979,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/zscc/thumb/",
+    "category": "生活藝能－養生保健類",
     "code": "1152C7021",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期四 晚上 7點0分~10點0分"
+    "schedule": "每星期四 晚上 7點0分~10點0分",
+    "location": "稻江護家教學點 稻江護家茶道教室",
+    "address": "臺北市中山區新生北路3段55號",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "zhongshan_6d31037762a2eb70d1693df469d73cb4",
@@ -2609,12 +3005,15 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/zscc/thumb/613ec1bf7915f.jpg",
+    "category": "生活藝能－生活應用類",
     "code": "1152C8008",
     "credits": 2,
     "fee": 2000,
     "weeks": 12,
     "quota": 30,
-    "schedule": "每星期四 晚上 7點0分~10點0分"
+    "schedule": "每星期四 晚上 7點0分~10點0分",
+    "location": "稻江護家教學點",
+    "enrollmentStatus": "停招"
   },
   {
     "id": "zhongshan_7681681422f8c15fde10518c92bd925a",
@@ -2631,12 +3030,41 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/zscc/thumb/",
+    "category": "生活藝能－烹飪美食類",
     "code": "1152C9011",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 24,
-    "schedule": "每星期四 晚上 7點0分~10點0分"
+    "schedule": "每星期四 晚上 7點0分~10點0分",
+    "location": "稻江護家教學點",
+    "enrollmentStatus": "開課中"
+  },
+  {
+    "id": "zhongshan_1a490cc5ff6f6a0e239752df053f0be3",
+    "school": "zhongshan",
+    "uHash": "1a490cc5ff6f6a0e239752df053f0be3",
+    "name": "訴訟策略及執行技巧(法拍高手養成捷徑)",
+    "teacher": "鄭麗燕",
+    "semester": "115-秋季班",
+    "area": "稻江",
+    "startDate": "0000-00-00",
+    "dayOfWeek": 0,
+    "timeSlot": "evening",
+    "hasVideo": false,
+    "isMixed": true,
+    "status": "open",
+    "imageUrl": "images_course/zscc/thumb/",
+    "category": "學術－社會科學類",
+    "code": "6b03b609e9e67",
+    "credits": 3,
+    "fee": 3000,
+    "weeks": 18,
+    "quota": 60,
+    "schedule": "每 晚上 7點0分~10點0分",
+    "location": "稻江護家教學點 稻江護家",
+    "address": "臺北市中山區新生北路3段55號",
+    "enrollmentStatus": "尚未開放報名"
   },
   {
     "id": "zhongshan_307903d1614f991d593b3800f363f55a",
@@ -2653,12 +3081,15 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "images_course/zscc/thumb/548878b663bb9.png",
+    "category": "學術－人文科學類",
     "code": "1152A1021",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期五 下午 2點0分~5點0分"
+    "schedule": "每星期五 下午 2點0分~5點0分",
+    "location": "稻江護家教學點",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "zhongshan_9fd9d3526e2e4c7aaec1de714f3aefc7",
@@ -2675,12 +3106,15 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "images_course/zscc/thumb/5baaf84253c64.jpg",
+    "category": "生活藝能－美術工藝類",
     "code": "1152C3011",
     "credits": 2,
     "fee": 2000,
     "weeks": 12,
     "quota": 30,
-    "schedule": "每星期五 下午 2點0分~5點0分"
+    "schedule": "每星期五 下午 2點0分~5點0分",
+    "location": "稻江護家教學點",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "zhongshan_9fa60dfc76cc2f7580962f4b72c4d3bb",
@@ -2697,12 +3131,15 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "images_course/zscc/thumb/69b4302da93a1.jpg",
+    "category": "生活藝能－影像視覺類",
     "code": "1152C5002",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
-    "quota": 30,
-    "schedule": "每星期五 下午 2點0分~5點0分"
+    "quota": 35,
+    "schedule": "每星期五 下午 2點0分~5點0分",
+    "location": "稻江護家教學點",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "zhongshan_998663630188151accb4ac72e1acb29c",
@@ -2719,12 +3156,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "images_course/zscc/thumb/",
+    "category": "生活藝能－養生保健類",
     "code": "1152C7014",
     "credits": 1,
     "fee": 1000,
     "weeks": 18,
-    "quota": 25,
-    "schedule": "每星期五 下午 4點30分~5點30分"
+    "quota": 23,
+    "schedule": "每星期五 下午 4點30分~5點30分",
+    "location": "稻江護家教學點 稻江護家",
+    "address": "臺北市中山區新生北路3段55號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "zhongshan_b16abd2085abdaf4f86e7b816b27615f",
@@ -2741,12 +3182,15 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "images_course/zscc/thumb/68da4441c15b3.jpg",
+    "category": "學術－自然科學類",
     "code": "1152A3005",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期五 早上 9點30分~12點30分"
+    "schedule": "每星期五 早上 9點30分~12點30分",
+    "location": "稻江護家教學點",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "zhongshan_d56df64628e8eec87a159cf4ef583a7a",
@@ -2763,12 +3207,15 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "images_course/zscc/thumb/542a7ba84a8dc.jpg",
+    "category": "學術－自然科學類",
     "code": "1152A3006",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
-    "quota": 30,
-    "schedule": "每星期五 早上 9點30分~15點30分"
+    "quota": 36,
+    "schedule": "每星期五 早上 9點30分~15點30分",
+    "location": "稻江護家教學點",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "zhongshan_f62de6ecbf378a19d336abed0324350f",
@@ -2785,12 +3232,15 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/zscc/thumb/69b17a98ed29e.jpg",
+    "category": "生活藝能－運動舞蹈類",
     "code": "1152C6005",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期五 早上 9點30分~12點30分"
+    "schedule": "每星期五 早上 9點30分~12點30分",
+    "location": "稻江護家教學點",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "zhongshan_e2eef8c51e1f6e276690359f22920afa",
@@ -2807,12 +3257,15 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/zscc/thumb/",
+    "category": "學術－人文科學類",
     "code": "1152A1022",
     "credits": 2,
     "fee": 2000,
     "weeks": 12,
     "quota": 30,
-    "schedule": "每星期五 晚上 7點0分~10點0分"
+    "schedule": "每星期五 晚上 7點0分~10點0分",
+    "location": "稻江護家教學點",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "zhongshan_7266055722a4c4e9edec77b7e1d20101",
@@ -2829,12 +3282,15 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/zscc/thumb/",
+    "category": "學術－人文科學類",
     "code": "1152A1023",
     "credits": 2,
     "fee": 2000,
     "weeks": 12,
     "quota": 30,
-    "schedule": "每星期五 晚上 7點0分~10點0分"
+    "schedule": "每星期五 晚上 7點0分~10點0分",
+    "location": "稻江護家教學點",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "zhongshan_6df40fd0a355f5f06162091a09fa4597",
@@ -2851,12 +3307,15 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/zscc/thumb/",
+    "category": "學術－人文科學類",
     "code": "1152A1024",
     "credits": 2,
     "fee": 2000,
     "weeks": 12,
     "quota": 30,
-    "schedule": "每星期五 晚上 7點0分~10點0分"
+    "schedule": "每星期五 晚上 7點0分~10點0分",
+    "location": "稻江護家教學點",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "zhongshan_4b1d9a539c654afd5ef5a216e0822c23",
@@ -2873,12 +3332,15 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/zscc/thumb/548878b663bb9.png",
+    "category": "學術－人文科學類",
     "code": "1152A1025",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期五 晚上 7點0分~10點0分"
+    "schedule": "每星期五 晚上 7點0分~10點0分",
+    "location": "稻江護家教學點",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "zhongshan_6f62dcfb5b639a7b1f0bde3796861718",
@@ -2895,12 +3357,15 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/zscc/thumb/59d2c15df028f.jpg",
+    "category": "學術－社會科學類",
     "code": "1152A2008",
     "credits": 2,
     "fee": 2000,
     "weeks": 12,
     "quota": 30,
-    "schedule": "每星期五 晚上 7點0分~10點0分"
+    "schedule": "每星期五 晚上 7點0分~10點0分",
+    "location": "稻江護家教學點",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "zhongshan_ff1f0f9341556879b2b434a70e7bd59c",
@@ -2917,12 +3382,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/zscc/thumb/633a3454d897f.jpg",
+    "category": "學術－自然科學類",
     "code": "1152A3007",
     "credits": 2,
     "fee": 2000,
     "weeks": 12,
     "quota": 30,
-    "schedule": "每星期五 晚上 7點0分~10點0分"
+    "schedule": "每星期五 晚上 7點0分~10點0分",
+    "location": "稻江護家教學點 稻江護家",
+    "address": "臺北市中山區新生北路3段55號",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "zhongshan_2137aacbd4983f50de7a4229d7454f8b",
@@ -2939,12 +3408,15 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/zscc/thumb/59c95c9e57f6b.jpg",
+    "category": "社團－非公共性社團類",
     "code": "1152B2005",
     "credits": 2,
     "fee": 2000,
     "weeks": 12,
     "quota": 30,
-    "schedule": "每星期五 晚上 7點0分~10點0分"
+    "schedule": "每星期五 晚上 7點0分~10點0分",
+    "location": "稻江護家教學點",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "zhongshan_2fa58b70ad45469372c3bd782894c67f",
@@ -2961,12 +3433,15 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "images_course/zscc/thumb/6a3be621dedde.png",
+    "category": "生活藝能－資訊科技類",
     "code": "1152C1006",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期五 晚上 7點0分~10點0分"
+    "schedule": "每星期五 晚上 7點0分~10點0分",
+    "location": "稻江護家教學點",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "zhongshan_bfb3640a29fea672884f469884621820",
@@ -2983,12 +3458,15 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "images_course/zscc/thumb/69bfddc851a0f.jpeg",
+    "category": "生活藝能－美術工藝類",
     "code": "1152C3012",
-    "credits": 3,
-    "fee": 3000,
-    "weeks": 18,
+    "credits": 2,
+    "fee": 2000,
+    "weeks": 12,
     "quota": 30,
-    "schedule": "每星期五 晚上 7點0分~10點0分"
+    "schedule": "每星期五 晚上 7點0分~10點0分",
+    "location": "稻江護家教學點",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "zhongshan_8e47a6902fdfcd10772d7569668222fc",
@@ -3005,12 +3483,15 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/zscc/thumb/54215e0084f9a.jpg",
+    "category": "生活藝能－表演藝術類",
     "code": "1152C4018",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 60,
-    "schedule": "每星期五 晚上 7點0分~10點0分"
+    "schedule": "每星期五 晚上 7點0分~10點0分",
+    "location": "稻江護家教學點",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "zhongshan_8dcc3a20fabaf4b0f0f5713c9763acdb",
@@ -3027,12 +3508,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/zscc/thumb/",
+    "category": "生活藝能－表演藝術類",
     "code": "1152C4019",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期五 晚上 7點0分~10點0分"
+    "schedule": "每星期五 晚上 7點0分~10點0分",
+    "location": "稻江護家教學點 稻江護家234備用",
+    "address": "臺北市中山區新生北路3段55號",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "zhongshan_31404b3d914f9674fd7d2f63722a6694",
@@ -3049,12 +3534,15 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/zscc/thumb/5c9789751b401.jpg",
+    "category": "生活藝能－表演藝術類",
     "code": "1152C4020",
     "credits": 2,
     "fee": 2000,
     "weeks": 12,
     "quota": 30,
-    "schedule": "每星期五 晚上 7點0分~10點0分"
+    "schedule": "每星期五 晚上 7點0分~10點0分",
+    "location": "稻江護家教學點",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "zhongshan_1488fad65e8e863258b1ac7f8bc30735",
@@ -3071,12 +3559,15 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "images_course/zscc/thumb/65055efece0b1.jpeg",
+    "category": "生活藝能－影像視覺類",
     "code": "1152C5003",
     "credits": 2,
     "fee": 2000,
     "weeks": 12,
     "quota": 30,
-    "schedule": "每星期五 晚上 7點0分~10點0分"
+    "schedule": "每星期五 晚上 7點0分~10點0分",
+    "location": "稻江護家教學點",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "zhongshan_8db486d1cbe8e8ae67d769ca5f09d024",
@@ -3093,12 +3584,15 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/zscc/thumb/69bde25998fef.jpg",
+    "category": "生活藝能－運動舞蹈類",
     "code": "1152C6006",
     "credits": 2,
     "fee": 2000,
     "weeks": 12,
     "quota": 30,
-    "schedule": "每星期五 晚上 7點0分~10點0分"
+    "schedule": "每星期五 晚上 7點0分~10點0分",
+    "location": "稻江護家教學點",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "zhongshan_d8b2ebb633625d6974e02470fcbee095",
@@ -3115,12 +3609,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/zscc/thumb/",
+    "category": "生活藝能－運動舞蹈類",
     "code": "1152C6007",
     "credits": 2,
     "fee": 2000,
     "weeks": 12,
     "quota": 25,
-    "schedule": "每星期五 晚上 7點0分~10點0分"
+    "schedule": "每星期五 晚上 7點0分~10點0分",
+    "location": "稻江護家教學點 稻江護家",
+    "address": "臺北市中山區新生北路3段55號",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "zhongshan_dc5afab76bd617277d8e6c504b1034e4",
@@ -3137,12 +3635,15 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "images_course/zscc/thumb/5f5a05c735346.jpg",
+    "category": "生活藝能－養生保健類",
     "code": "1152C7015",
     "credits": 2,
     "fee": 2000,
     "weeks": 12,
     "quota": 30,
-    "schedule": "每星期五 晚上 7點0分~10點0分"
+    "schedule": "每星期五 晚上 7點0分~10點0分",
+    "location": "稻江護家教學點",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "zhongshan_03f23aea9df213e2b5871f76e0ad21fb",
@@ -3159,12 +3660,15 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/zscc/thumb/54f45f9c96f36.jpg",
+    "category": "生活藝能－養生保健類",
     "code": "1152C7016",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期五 晚上 7點0分~10點0分"
+    "schedule": "每星期五 晚上 7點0分~10點0分",
+    "location": "稻江護家教學點",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "zhongshan_63d5c454af538421a6d60e67cf47e479",
@@ -3181,12 +3685,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/zscc/thumb/",
+    "category": "生活藝能－生活應用類",
     "code": "1152C8007",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期五 晚上 7點0分~10點0分"
+    "schedule": "每星期五 晚上 7點0分~10點0分",
+    "location": "稻江護家教學點 稻江護家336",
+    "address": "臺北市中山區新生北路3段55號",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "zhongshan_d149f6e15b4835ea176908201f0ec68b",
@@ -3203,12 +3711,15 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/zscc/thumb/64f837683f0aa.JPG",
+    "category": "生活藝能－烹飪美食類",
     "code": "1152C9006",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期五 晚上 7點0分~10點0分"
+    "schedule": "每星期五 晚上 7點0分~10點0分",
+    "location": "稻江護家教學點",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "zhongshan_ecbe40d3140c3ded1690a6acb9cd9314",
@@ -3225,12 +3736,15 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/zscc/thumb/6326b7387afab.jpg",
+    "category": "生活藝能－烹飪美食類",
     "code": "1152C9007",
     "credits": 2,
     "fee": 2000,
     "weeks": 12,
     "quota": 30,
-    "schedule": "每星期五 晚上 7點0分~10點0分"
+    "schedule": "每星期五 晚上 7點0分~10點0分",
+    "location": "稻江護家教學點",
+    "enrollmentStatus": "停招"
   },
   {
     "id": "zhongshan_72a17326533110a45bd535ae5b2d5428",
@@ -3247,12 +3761,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "images_course/zscc/thumb/69aff83eef519.jpg",
+    "category": "生活藝能－美術工藝類",
     "code": "1152C3014",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期六 下午 2點0分~5點0分"
+    "schedule": "每星期六 下午 2點0分~5點0分",
+    "location": "稻江護家教學點 稻江護家",
+    "address": "臺北市中山區新生北路3段55號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "zhongshan_9e6b628e3c86872bfb21228f8012035d",
@@ -3269,12 +3787,15 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "images_course/zscc/thumb/67c6cb66b14fc.jpg",
+    "category": "生活藝能－運動舞蹈類",
     "code": "1152C6008",
     "credits": 2,
     "fee": 2000,
     "weeks": 12,
     "quota": 30,
-    "schedule": "每星期六 下午 2點0分~5點0分"
+    "schedule": "每星期六 下午 2點0分~5點0分",
+    "location": "稻江護家教學點",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "zhongshan_b5603e26440d434a2553155722bb24a6",
@@ -3291,12 +3812,15 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "images_course/zscc/thumb/5c8f33d388439.JPG",
+    "category": "生活藝能－養生保健類",
     "code": "1152C7019",
     "credits": 2,
     "fee": 2000,
     "weeks": 12,
     "quota": 30,
-    "schedule": "每星期六 下午 2點0分~5點0分"
+    "schedule": "每星期六 下午 2點0分~5點0分",
+    "location": "稻江護家教學點",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "zhongshan_9cea5a31cd1000fdc5ecea7d53709a60",
@@ -3313,12 +3837,15 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "images_course/zscc/thumb/",
+    "category": "生活藝能－烹飪美食類",
     "code": "1152C9009",
     "credits": 2,
     "fee": 2000,
     "weeks": 12,
     "quota": 24,
-    "schedule": "每星期六 下午 2點0分~5點0分"
+    "schedule": "每星期六 下午 2點0分~5點0分",
+    "location": "稻江護家教學點",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "zhongshan_2f6c8ed66da61dda965b7705aa836dcc",
@@ -3335,12 +3862,15 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "images_course/zscc/thumb/5e74241c067c8.jpg",
+    "category": "生活藝能－烹飪美食類",
     "code": "1152C9010",
     "credits": 2,
     "fee": 2000,
     "weeks": 12,
     "quota": 30,
-    "schedule": "每星期六 下午 2點0分~5點0分"
+    "schedule": "每星期六 下午 2點0分~5點0分",
+    "location": "稻江護家教學點",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "zhongshan_fbbfe475b95fc571dad072d07b05c13c",
@@ -3357,12 +3887,15 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "images_course/zscc/thumb/548878b663bb9.png",
+    "category": "學術－人文科學類",
     "code": "1152A1026",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期六 早上 9點30分~12點30分"
+    "schedule": "每星期六 早上 9點30分~12點30分",
+    "location": "稻江護家教學點",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "zhongshan_5609f92c2632f870ab8d7821360e0cc0",
@@ -3379,12 +3912,15 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/zscc/thumb/5a5392f5708cb.jpg",
+    "category": "社團－非公共性社團類",
     "code": "1152B2006",
     "credits": 2,
     "fee": 2000,
     "weeks": 12,
     "quota": 30,
-    "schedule": "每星期五 晚上 7點0分~10點0分"
+    "schedule": "每星期六 早上 9點30分~12點30分",
+    "location": "稻江護家教學點",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "zhongshan_b9476c5bfc30af2d0326d4531a6df755",
@@ -3401,12 +3937,15 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "images_course/zscc/thumb/67c6c384c8676.jpg",
+    "category": "社團－非公共性社團類",
     "code": "1152B2007",
     "credits": 2,
     "fee": 2000,
     "weeks": 12,
     "quota": 30,
-    "schedule": "每星期六 早上 9點30分~12點30分"
+    "schedule": "每星期六 早上 9點30分~12點30分",
+    "location": "稻江護家教學點",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "zhongshan_6b9a51d4a8e9c6159afd8bfa625711cb",
@@ -3423,12 +3962,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/zscc/thumb/6335f69d01ef5.jpg",
+    "category": "社團－非公共性社團類",
     "code": "1152B2008",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
-    "quota": 30,
-    "schedule": "每星期六 早上 9點30分~12點30分"
+    "quota": 40,
+    "schedule": "每星期六 早上 9點30分~12點30分",
+    "location": "稻江護家教學點 稻江護家",
+    "address": "臺北市中山區新生北路3段55號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "zhongshan_a3bbfcec79247445626e0c5c0aa30534",
@@ -3445,12 +3988,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/zscc/thumb/5bacb5b00fabe.jpg",
+    "category": "生活藝能－美術工藝類",
     "code": "1152C3013",
     "credits": 2,
     "fee": 2000,
     "weeks": 12,
     "quota": 20,
-    "schedule": "每星期六 早上 9點30分~12點30分"
+    "schedule": "每星期六 早上 9點30分~12點30分",
+    "location": "稻江護家教學點 稻江護家",
+    "address": "臺北市中山區新生北路3段55號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "zhongshan_030eb9ae22a8aab0e95f88f87f0a0eb6",
@@ -3467,12 +4014,15 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "images_course/zscc/thumb/57d6a89f937b2.jpg",
+    "category": "生活藝能－養生保健類",
     "code": "1152C7017",
     "credits": 2,
     "fee": 2000,
     "weeks": 12,
     "quota": 30,
-    "schedule": "每星期六 早上 9點30分~12點30分"
+    "schedule": "每星期六 早上 9點30分~12點30分",
+    "location": "稻江護家教學點",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "zhongshan_71432bed62784ac00a70b0a9202ba6e2",
@@ -3489,12 +4039,15 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/zscc/thumb/54fe56ea820af.jpg",
+    "category": "生活藝能－養生保健類",
     "code": "1152C7018",
     "credits": 2,
     "fee": 2000,
     "weeks": 12,
     "quota": 30,
-    "schedule": "每星期六 早上 9點30分~12點30分"
+    "schedule": "每星期六 早上 9點30分~12點30分",
+    "location": "稻江護家教學點",
+    "enrollmentStatus": "開課中"
   },
   {
     "id": "zhongshan_1c89431a49af83858511c109516d6e05",
@@ -3511,11 +4064,14 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "images_course/zscc/thumb/",
+    "category": "生活藝能－烹飪美食類",
     "code": "1152C9008",
     "credits": 2,
     "fee": 2000,
     "weeks": 12,
     "quota": 24,
-    "schedule": "每星期六 早上 9點30分~12點30分"
+    "schedule": "每星期六 早上 9點30分~12點30分",
+    "location": "稻江護家教學點",
+    "enrollmentStatus": "開課中"
   }
 ]

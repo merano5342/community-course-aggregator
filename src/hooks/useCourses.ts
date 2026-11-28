@@ -1,6 +1,6 @@
 import { useQuery } from '@tanstack/react-query';
-import type { Course } from '@/types/course';
-import { SCHOOL_INFO } from '@/lib/courseUtils';
+import type { Course, CourseInfoSection } from '@/types/course';
+import { SCHOOL_INFO, UNCATEGORIZED } from '@/lib/courseUtils';
 import { MOCK_COURSES } from '@/data/mockCourses';
 
 const FROG_BASE: Record<string, string> = {
@@ -40,6 +40,11 @@ interface RawCourse {
   targetAudience?: string;
   teacherBio?: string;
   notes?: string;
+  code?: string;
+  credits?: number;
+  address?: string;
+  enrollmentStatus?: string;
+  infoSections?: CourseInfoSection[];
 }
 
 function normalizeScrapedCourse(raw: RawCourse, school: string): Course {
@@ -69,7 +74,8 @@ function normalizeScrapedCourse(raw: RawCourse, school: string): Course {
     school,
     name: raw.name ?? '',
     teacher: raw.teacher ? raw.teacher.split('、').filter(Boolean) : [],
-    category: raw.category ?? '其他',
+    // strip the '(11)'-style code some schools append, so all schools share one label
+    category: raw.category?.replace(/\s*[（(]\d+[)）]\s*$/, '') || UNCATEGORIZED,
     dayOfWeek,
     timeSlot,
     startDate: raw.startDate ?? '',
@@ -89,6 +95,11 @@ function normalizeScrapedCourse(raw: RawCourse, school: string): Course {
     teacherBio: raw.teacherBio ?? undefined,
     notes: raw.notes ?? undefined,
     semester: raw.semester ?? undefined,
+    code: raw.code || undefined,
+    credits: raw.credits ?? undefined,
+    address: raw.address ?? undefined,
+    enrollmentStatus: raw.enrollmentStatus ?? undefined,
+    infoSections: raw.infoSections ?? undefined,
   };
 }
 

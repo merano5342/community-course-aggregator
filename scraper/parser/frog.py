@@ -55,7 +55,7 @@ from bs4 import BeautifulSoup, Tag, NavigableString
 _DAY_MAP = {'日': 0, '一': 1, '二': 2, '三': 3, '四': 4, '五': 5, '六': 6}
 
 # ── regex helpers ────────────────────────────────────────────────────────────
-_HASH_RE          = re.compile(r'\?u=([a-f0-9]{32})', re.I)
+HASH_RE          = re.compile(r'\?u=([a-f0-9]{32})', re.I)
 _NUMBER_RE        = re.compile(r'(\d+)')
 _DATE_RE          = re.compile(r'(\d{4}-\d{2}-\d{2})')
 _WEEKS_RE         = re.compile(r'共(\d+)週')
@@ -77,6 +77,24 @@ def get_semester_options(html: str) -> list[tuple[str, str]]:
         for opt in sel.find_all('option')
         if opt.get('value')
     ]
+
+
+def get_category_options(html: str) -> list[tuple[str, str]]:
+    """Return [(hash, label), …] from the official category <select id="q_cat"> (skips 不分類別)."""
+    soup = BeautifulSoup(html, 'lxml')
+    sel = soup.find('select', id='q_cat')
+    if not sel:
+        return []
+    return [
+        (opt['value'], normalize_category(opt.get_text(strip=True)))
+        for opt in sel.find_all('option')
+        if opt.get('value')
+    ]
+
+
+def normalize_category(label: str) -> str:
+    """'生活藝能－運動舞蹈類(11)' → '生活藝能－運動舞蹈類' (the numeric suffix only some schools show)."""
+    return re.sub(r'\s*[（(]\d+[)）]\s*$', '', label.strip())
 
 
 def get_latest_semester(html: str) -> Optional[tuple[str, str]]:
@@ -184,9 +202,9 @@ def parse_list_page(html: str, school: str, semester_label: str) -> list[dict]:
     soup = BeautifulSoup(html, 'lxml')
     results: list[dict] = []
 
-    for link in soup.find_all('a', href=_HASH_RE):
+    for link in soup.find_all('a', href=HASH_RE):
         href = link.get('href', '')
-        m = _HASH_RE.search(href)
+        m = HASH_RE.search(href)
         if not m:
             continue
         u_hash = m.group(1)
@@ -288,11 +306,61 @@ def parse_list_page(html: str, school: str, semester_label: str) -> list[dict]:
 
 
 # ── detail page ───────────────────────────────────────────────────────────────
+#
+# Every frog.tw detail page shares one template:
+#   top card:  <i class="fa …">&nbsp;招生人數：</i>28人      (label and value in one <div>)
+#   sections:  <div style="font-size:20px">課前資訊</div>
+#              <i class="fa …">&nbsp;這門課適合誰</i>
+#              <div class="w3-margin …">value</div>          (value is the next sibling <div>)
+# Sections are captured generically as info_sections so nothing but images is lost.
 
-def _int_after_label(text: str, label: str) -> Optional[int]:
-    pattern = re.escape(label) + r'[^\d]*(\d+)'
-    m = re.search(pattern, text)
-    return int(m.group(1)) if m else None
+# Bump when the detail parser starts producing new/fixed fields: courses scraped with an
+# older version get their detail page fetched again on the next run (see output.find_new_hashes).
+DETAIL_VERSION = 2
+
+# Sections kept as label/value lists. 課程大綱 is parsed into `outline`; 講師其他相關課程 is just links.
+_INFO_SECTIONS = ('課前資訊', '課程簡介', '課程相關費用', '講師介紹')
+# Items that only hold images / QR codes
+_SKIP_LABELS = {'課程QR CODE網址', '課程相關照片'}
+
+
+def _clean_label(text: str) -> str:
+    return text.replace('\xa0', ' ').strip().rstrip('：:').strip()
+
+
+_CJK = r'[\u3000-\u9fff\uff00-\uffef]'
+
+
+def _unwrap(text: str) -> str:
+    """Join lines the HTML source hard-wrapped inside one text node (no space between CJK chars)."""
+    text = re.sub(rf'(?<={_CJK})\s*\n\s*(?={_CJK})', '', text)
+    return re.sub(r'\s*\n\s*', ' ', text).strip()
+
+
+def _clean_value(tag: Tag) -> str:
+    """Text of a value node: each text node / <br>-separated line on its own line, source wraps undone."""
+    lines = [_unwrap(str(t)) for t in tag.find_all(string=True)]
+    return '\n'.join(ln for ln in lines if ln)
+
+
+def _parse_outline(table: Tag) -> list[dict]:
+    rows: list[dict] = []
+    last_week = ''
+    for tr in table.find_all('tr'):
+        # Drop the mobile-only week-number cell (class w3-hide-large) that duplicates 第N週
+        tds = [td for td in tr.find_all('td') if 'w3-hide-large' not in (td.get('class') or [])]
+        if len(tds) >= 3:
+            week = tds[0].get_text(strip=True) or last_week
+            topic, content = _clean_value(tds[1]), _clean_value(tds[2])
+        elif len(tds) == 2:
+            # rowspan continuation: topic | content under the previous week
+            week, topic, content = last_week, _clean_value(tds[0]), _clean_value(tds[1])
+        else:
+            continue
+        last_week = week
+        if topic or content:
+            rows.append({'week': week, 'topic': topic or content, 'content': content if topic else ''})
+    return rows
 
 
 def parse_detail_page(html: str) -> dict:
@@ -301,113 +369,108 @@ def parse_detail_page(html: str) -> dict:
     Returns dict with all available fields; caller merges into the list-page dict.
     """
     soup = BeautifulSoup(html, 'lxml')
-    out: dict = {}
+    for tag in soup(['script', 'style']):
+        tag.decompose()
+    out: dict = {'detail_version': DETAIL_VERSION}
 
     # ── title: "115-秋季班 1152A1001-課程名-校名" ────────────────────────────
     title_tag = soup.find('title')
     if title_tag:
-        title_text = title_tag.get_text(strip=True)
-        # Extract code + name: "1152A1001-用畫筆走讀城市風景"
-        m = re.search(r'(\d+[A-Za-z]\d+)-([^-]+)', title_text)
+        # code may be letters+digits (1152A1001) or digits only (262088)
+        m = re.search(r'^\S+\s+([0-9A-Za-z]+)-([^-]+)', title_tag.get_text(strip=True))
+        out['code'] = m.group(1) if m else ''
         if m:
-            out['code'] = m.group(1)
             out['name'] = m.group(2).strip()
 
-    # ── w3-card-2: quota, schedule, location ─────────────────────────────────
-    card = soup.find('div', class_=lambda c: c and 'w3-card-2' in c)
-    if card:
-        card_text = card.get_text(separator='\n', strip=True)
-        q  = _int_after_label(card_text, '招生人數：')
-        en = _int_after_label(card_text, '報名人數：')
-        pa = _int_after_label(card_text, '繳費人數：')
-        if q  is not None: out['quota']    = q
-        if en is not None: out['enrolled'] = en
-        if pa is not None: out['paid']     = pa
+    card: dict[str, str] = {}
+    sections: list[dict] = []
+    current: Optional[dict] = None   # section being filled (None = top card / skipped section)
+    in_header = True
 
-        dm = _DATE_RE.search(card_text)
-        if dm: out['start_date'] = dm.group(1)
+    for el in soup.find_all(['div', 'i', 'p', 'table']):
+        if el.name == 'div' and 'font-size:20px' in (el.get('style') or '').replace(' ', ''):
+            in_header = False
+            title = el.get_text(strip=True)
+            current = {'title': title, 'items': []} if title in _INFO_SECTIONS else None
+            if current:
+                sections.append(current)
+            if title == '課程大綱':
+                table = el.find_next('table')
+                if table:
+                    outline = _parse_outline(table)
+                    if outline:
+                        out['outline'] = outline
+            continue
 
-        wm = _WEEKS_RE.search(card_text)
-        if wm: out['weeks'] = int(wm.group(1))
+        # Teacher name line: <p class="w3-left"><img …/> 楊心美 講師</p>
+        if el.name == 'p' and current and current['title'] == '講師介紹' and 'w3-left' in (el.get('class') or []):
+            name = el.get_text(' ', strip=True)
+            if name:
+                current['items'].append({'label': '講師', 'value': name})
+            continue
 
-        # 上課時間：每星期一 下午 2點0分~5點0分
-        time_m = re.search(r'上課時間：(.+?)(?:\n|上課地點)', card_text, re.DOTALL)
-        if time_m:
-            schedule_raw = time_m.group(1).strip()
-            out['schedule'] = schedule_raw
-            # Derive day_of_week from 星期X
-            dm2 = re.search(r'星期([日一二三四五六])', schedule_raw)
-            if dm2:
-                out['day_of_week'] = _DAY_MAP.get(dm2.group(1), 0)
-            out['time_slot'] = _parse_day_slot(schedule_raw)[1]
+        if el.name != 'i' or 'fa' not in (el.get('class') or []):
+            continue
+        label = _clean_label(el.get_text())
+        if not label or label in _SKIP_LABELS:
+            continue
 
-        loc_m = re.search(r'上課地點：(.+?)(?:\n|$)', card_text)
-        if loc_m: out['location'] = loc_m.group(1).strip()
+        if in_header:
+            # value is the rest of the parent <div>'s text
+            parent = el.parent
+            value = _clean_value(parent).replace(el.get_text(strip=True), '', 1).strip() if parent else ''
+            card[re.sub(r'\(\d+\)$', '', label)] = value
+        elif current is not None:
+            value_div = el.find_next_sibling('div')
+            value = _clean_value(value_div) if value_div else ''
+            if value and value not in ('無', '-'):
+                current['items'].append({'label': label, 'value': value})
 
-    # ── city div: description, fee, outline, teacher bio ─────────────────────
-    city = soup.find('div', class_='city')
-    if city:
-        city_text = city.get_text(separator='\n', strip=True)
+    # ── top card → typed fields ──────────────────────────────────────────────
+    for key, field in (('招生人數', 'quota'), ('報名人數', 'enrolled'), ('繳費人數', 'paid')):
+        n = _NUMBER_RE.search(card.get(key, ''))
+        if n:
+            out[field] = int(n.group(1))
+    date_text = card.get('上課日期', '')
+    dm = _DATE_RE.search(date_text)
+    if dm:
+        out['start_date'] = dm.group(1)
+    wm = _WEEKS_RE.search(date_text)
+    if wm:
+        out['weeks'] = int(wm.group(1))
+    if card.get('上課時間'):
+        out['schedule'] = card['上課時間']
+        day_m = re.search(r'星期([日一二三四五六])', card['上課時間'])
+        if day_m:
+            out['day_of_week'] = _DAY_MAP[day_m.group(1)]
+        out['time_slot'] = _parse_day_slot(card['上課時間'])[1]
+    if card.get('招生狀態'):
+        out['enrollment_status'] = card['招生狀態']
+    if card.get('上課地點'):
+        out['location'] = card['上課地點']
+    if card.get('上課地址'):
+        out['address'] = card['上課地址']
 
-        # Fee: "學分費 N 學分，XXXX元"
-        fee_m = re.search(r'學分費[^\n]*\n([^\n]+)', city_text)
-        if fee_m:
-            fee_line = fee_m.group(1)
-            credits_m = re.search(r'(\d+)\s*學分', fee_line)
-            fee_val_m = _FEE_RE.search(fee_line.replace(',', ''))
-            if credits_m: out['credits'] = int(credits_m.group(1))
-            if fee_val_m: out['fee'] = int(fee_val_m.group(1).replace(',', ''))
+    sections = [sec for sec in sections if sec['items']]
+    if sections:
+        out['info_sections'] = sections
 
-        # 這門課適合誰?
-        ta_m = re.search(r'這門課適合誰\??\n(.+?)(?:\n[^\n]*\?|\n課程)', city_text, re.DOTALL)
-        if ta_m:
-            out['target_audience'] = ta_m.group(1).strip()
-
-        # 課程大綱 (if table exists)
-        outline_table = city.find('table')
-        if outline_table:
-            rows: list[dict] = []
-            last_week = ''
-            for tr in outline_table.find_all('tr'):
-                # Skip header rows (th only)
-                tds = tr.find_all('td')
-                if not tds:
-                    continue
-                if len(tds) >= 3:
-                    # Normal row: week | topic | content
-                    week = tds[0].get_text(strip=True) or last_week
-                    topic = tds[1].get_text(strip=True)
-                    content = tds[2].get_text(strip=True)
-                    if week:
-                        last_week = week
-                elif len(tds) == 2:
-                    # Continuation row: week cell has rowspan, only topic | content
-                    week = last_week
-                    topic = tds[0].get_text(strip=True)
-                    content = tds[1].get_text(strip=True)
-                else:
-                    continue
-                if topic:
-                    rows.append({'week': week, 'topic': topic, 'content': content})
-            if rows:
-                out['outline'] = rows
-
-        # 講師介紹
-        teacher_m = re.search(r'講師介紹\n(.+?)(?:\n課程|\Z)', city_text, re.DOTALL)
-        if teacher_m:
-            bio = teacher_m.group(1).strip()
-            if bio and '圖片' not in bio:
-                out['teacher_bio'] = bio[:500]
-
-        # 課程理念 / 課程目標 → description
-        desc_parts = []
-        for label in ('課程理念', '課程目標', '課程簡介'):
-            dm = re.search(re.escape(label) + r'\n(.+?)(?:\n[^\n]{0,20}\n|\Z)', city_text, re.DOTALL)
-            if dm:
-                text = dm.group(1).strip()
-                if text and len(text) > 10:
-                    desc_parts.append(text[:300])
-        if desc_parts:
-            out['description'] = '\n'.join(desc_parts)
+    # ── sections → typed fields used elsewhere (fee filter, compare, search) ─
+    items = {it['label']: it['value'] for sec in sections for it in sec['items']}
+    fee_line = items.get('學分費', '')
+    credits_m = re.search(r'(\d+)\s*學分', fee_line)
+    fee_m = _FEE_RE.search(fee_line.replace(',', ''))
+    if credits_m:
+        out['credits'] = int(credits_m.group(1))
+    if fee_m:
+        out['fee'] = int(fee_m.group(1).replace(',', ''))
+    if items.get('這門課適合誰'):
+        out['target_audience'] = items['這門課適合誰']
+    desc = '\n'.join(items[k] for k in ('課程理念', '課程目標') if items.get(k))
+    if desc:
+        out['description'] = desc
+    bio = '\n'.join(f'{k}：{items[k]}' for k in ('現職', '簡介', '專長') if items.get(k))
+    if bio:
+        out['teacher_bio'] = bio
 
     return out

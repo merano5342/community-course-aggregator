@@ -5,6 +5,7 @@ import { Badge } from '@/components/core/Badge';
 import { Button } from '@/components/core/Button';
 import { useIsMobile } from '@/hooks/useIsMobile';
 import { useCourseDetail } from '@/hooks/useCourses';
+import { CourseInfoSections } from '@/components/courses/CourseInfoSections';
 import {
   getSchoolInfo, STATUS_INFO, DAY_LABELS, TIME_SLOT_LABELS,
   DISCOUNT_MAP, formatFee, formatOriginalFee, formatDate, getSemesterColors,
@@ -56,7 +57,7 @@ export function CourseDetailModal({
   const status = STATUS_INFO[course.status];
   const semesterStyle = course.semester ? getSemesterColors(course.semester) : null;
   const hasDiscount = !!course.discount && !!DISCOUNT_MAP[course.discount];
-  const hasRichContent = detailLoading || !!(full.description || full.outline?.length || full.targetAudience || full.teacherBio || full.notes);
+  const hasRichContent = detailLoading || !!(full.infoSections?.length || full.description || full.outline?.length || full.targetAudience || full.teacherBio || full.notes);
   const hasOutline = !!(full.outline && full.outline.length > 0);
 
   // Desktop: two columns only when there's an outline (or still loading)
@@ -131,7 +132,9 @@ export function CourseDetailModal({
       </InfoRow>
 
       <InfoRow icon={<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>}>
-        <span style={{ color: 'var(--color-text-muted)', fontSize: 'var(--text-sm)' }}>學分費</span><br/>
+        <span style={{ color: 'var(--color-text-muted)', fontSize: 'var(--text-sm)' }}>
+          學分費{full.credits ? `（${full.credits} 學分）` : ''}
+        </span><br/>
         {hasDiscount
           ? <><s style={{ opacity: 0.5 }}>{formatOriginalFee(course.fee)}</s>{' '}
               <strong style={{ color: 'var(--color-accent)' }}>{formatFee(course.fee, course.discount)}</strong>
@@ -149,7 +152,10 @@ export function CourseDetailModal({
 
       <InfoRow icon={<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>}>
         <span style={{ color: 'var(--color-text-muted)', fontSize: 'var(--text-sm)' }}>上課地點</span><br/>
-        {course.location}
+        {full.location || '—'}
+        {full.address && (
+          <span style={{ display: 'block', color: 'var(--color-text-muted)', fontSize: 'var(--text-sm)' }}>{full.address}</span>
+        )}
       </InfoRow>
 
       <InfoRow icon={<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>}>
@@ -157,6 +163,9 @@ export function CourseDetailModal({
         <span style={{ color: status.variant === 'error' ? 'var(--color-error)' : 'var(--color-text-primary)' }}>
           {status.label}
         </span>
+        {full.enrollmentStatus && full.enrollmentStatus !== status.label && (
+          <span style={{ color: 'var(--color-text-muted)', fontSize: 'var(--text-sm)' }}>（校方：{full.enrollmentStatus}）</span>
+        )}
       </InfoRow>
     </div>
   );
@@ -188,6 +197,9 @@ export function CourseDetailModal({
     }}>
       載入詳細資料中…
     </div>
+  ) : full.infoSections?.length ? (
+    // Full detail page content (fees, tools, assessment, teacher…) when the scraper captured it
+    <CourseInfoSections sections={full.infoSections} />
   ) : (
     <>
       {full.description && (
@@ -195,7 +207,7 @@ export function CourseDetailModal({
           <SectionLabel>課程介紹</SectionLabel>
           <p style={{
             margin: 0,
-            fontSize: 'var(--text-base)', lineHeight: 'var(--leading-relaxed)',
+            fontSize: 'var(--text-base)', lineHeight: 'var(--leading-loose)',
             color: 'var(--color-text-primary)',
             whiteSpace: 'pre-line',
           }}>
@@ -237,7 +249,7 @@ export function CourseDetailModal({
             </div>
             <p style={{
               margin: 0,
-              fontSize: 'var(--text-sm)', lineHeight: 'var(--leading-relaxed)',
+              fontSize: 'var(--text-sm)', lineHeight: 'var(--leading-loose)',
               color: 'var(--color-text-primary)',
               whiteSpace: 'pre-line',
             }}>

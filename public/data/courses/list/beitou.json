@@ -14,11 +14,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "美學與藝術-音樂歌唱類",
+    "code": "152105",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 31,
-    "schedule": "每星期一 早上 9點0分~12點0分"
+    "schedule": "每星期一 早上 9點0分~12點0分",
+    "location": "校本部 樂群樓204",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "beitou_caa7f87261cce5ff315e7bfddde77f85",
@@ -35,11 +40,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "自然與生態",
+    "code": "152131",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 22,
-    "schedule": "每星期二 早上 9點0分~12點0分"
+    "schedule": "每星期二 早上 9點0分~12點0分",
+    "location": "校本部 樂群樓304",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "beitou_9b5073dc128cf2a86a5bf483ecf0d0a4",
@@ -56,11 +66,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "美學與藝術-音樂歌唱類",
+    "code": "152104",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 31,
-    "schedule": "每星期三 早上 9點0分~12點0分"
+    "schedule": "每星期三 早上 9點0分~12點0分",
+    "location": "校本部 樂群樓204",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "beitou_a906523f9f9e300350b522ff89b2c102",
@@ -77,11 +92,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "美學與藝術-音樂歌唱類",
+    "code": "152106",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 18,
-    "schedule": "每星期四 早上 9點0分~12點0分"
+    "schedule": "每星期四 早上 9點0分~12點0分",
+    "location": "校本部 樂群樓402",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "beitou_4564f908507def672538e2d4b0c5eaab",
@@ -98,11 +118,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "美學與藝術-音樂歌唱類",
+    "code": "152103",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 31,
-    "schedule": "每星期五 早上 9點0分~12點0分"
+    "schedule": "每星期五 早上 9點0分~12點0分",
+    "location": "校本部 樂群樓204",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "beitou_b597e79888b90bde4c81e7274914c894",
@@ -119,11 +144,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "社會與文化",
+    "code": "152101",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期六 早上 9點0分~12點0分"
+    "schedule": "每星期六 早上 9點0分~12點0分",
+    "location": "校本部 樂群樓303",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "beitou_77db4069bab772f9d1a5c275e6dcd581",
@@ -140,11 +170,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "社會與文化",
+    "code": "152129",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期一 早上 9點0分~12點0分"
+    "schedule": "每星期一 早上 9點0分~12點0分",
+    "location": "校本部 樂群樓405",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "beitou_432bb3bbb28fcbb085203539667a3ac5",
@@ -161,11 +196,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "社會與文化",
+    "code": "152204",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 18,
-    "schedule": "每星期二 早上 9點0分~12點0分"
+    "schedule": "每星期二 早上 9點0分~12點0分",
+    "location": "校本部 樂群樓405",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "beitou_440ed351a13daf284d49f3d1ac110660",
@@ -182,11 +222,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "社會與文化",
+    "code": "152109",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 20,
-    "schedule": "每星期三 早上 9點0分~12點0分"
+    "schedule": "每星期三 早上 9點0分~12點0分",
+    "location": "校本部 樂群樓303",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "beitou_a3bac939cfcae3ebd882d72501bee8db",
@@ -203,11 +248,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "社會與文化",
+    "code": "152132",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 22,
-    "schedule": "每星期四 早上 9點0分~12點0分"
+    "schedule": "每星期四 早上 9點0分~12點0分",
+    "location": "校本部 樂群樓301",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "beitou_af451b81e9f707fefbdcedcdb3d284be",
@@ -224,11 +274,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "美學與藝術-音樂歌唱類",
+    "code": "152107",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 18,
-    "schedule": "每星期五 早上 9點0分~12點0分"
+    "schedule": "每星期五 早上 9點0分~12點0分",
+    "location": "校本部 樂群樓402",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "beitou_ac69deaa80de606c862c059268934034",
@@ -245,11 +300,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "美學與藝術-視覺藝術類",
+    "code": "152102",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 25,
-    "schedule": "每星期六 早上 9點0分~12點0分"
+    "schedule": "每星期六 早上 9點0分~12點0分",
+    "location": "校本部 樂群樓403",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "beitou_a1255bfebdf6365fcbe2a874995bdc09",
@@ -266,11 +326,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "社會與文化",
+    "code": "152130",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 20,
-    "schedule": "每星期一 早上 9點0分~12點0分"
+    "schedule": "每星期一 早上 9點0分~12點0分",
+    "location": "校本部 樂群樓205",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "停招"
   },
   {
     "id": "beitou_d82406498162c93a8740beec4a0204cc",
@@ -287,11 +352,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "社會與文化",
+    "code": "152206",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 23,
-    "schedule": "每星期二 早上 9點0分~12點0分"
+    "schedule": "每星期二 早上 9點0分~12點0分",
+    "location": "校本部 樂群樓205",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "beitou_0ab427bc5142476b3497257119afc500",
@@ -308,11 +378,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "語言文化",
+    "code": "152147",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 20,
-    "schedule": "每星期三 早上 9點0分~12點0分"
+    "schedule": "每星期三 早上 9點0分~12點0分",
+    "location": "校本部 樂群樓405",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "beitou_54a897829b8fb1701fbef2168e40fe7e",
@@ -329,11 +404,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "美學與藝術-視覺藝術類",
+    "code": "152133",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 20,
-    "schedule": "每星期四 早上 9點0分~12點0分"
+    "schedule": "每星期四 早上 9點0分~12點0分",
+    "location": "校本部 樂群樓204",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "beitou_641dff4bc2a55b4347a0ada14b581036",
@@ -350,11 +430,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "語言文化",
+    "code": "152151",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期五 早上 9點0分~12點0分"
+    "schedule": "每星期五 早上 9點0分~12點0分",
+    "location": "校本部 樂群樓303",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "beitou_a3a5b6e62e5dcd1cca78f8c3a02f7900",
@@ -371,11 +456,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "社會與文化",
+    "code": "152134",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 26,
-    "schedule": "每星期六 早上 9點0分~12點0分"
+    "schedule": "每星期六 早上 9點0分~12點0分",
+    "location": "校本部 樂群樓402",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "beitou_260c7c716ae6d4db345772a87f5dc193",
@@ -392,11 +482,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "美學與藝術-視覺藝術類",
+    "code": "152201",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 22,
-    "schedule": "每星期一 早上 9點0分~12點0分"
+    "schedule": "每星期一 早上 9點0分~12點0分",
+    "location": "校本部 樂群樓404",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "beitou_82348dbcea7b50b171b9de848e06b89e",
@@ -413,11 +508,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "健康養生",
+    "code": "152301",
     "credits": 2,
     "fee": 2000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期二 早上 9點0分~11點0分"
+    "schedule": "每星期二 早上 9點0分~11點0分",
+    "location": "校本部 樂群樓402",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "beitou_fb4e1c3a6450d0efe23185403a6f2074",
@@ -434,11 +534,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "生活百科",
+    "code": "152222",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 20,
-    "schedule": "每星期三 早上 9點0分~12點0分"
+    "schedule": "每星期三 早上 9點0分~12點0分",
+    "location": "校本部 樂群樓304",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "beitou_bedb4abe3111c214dab597ca0296939b",
@@ -455,11 +560,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "自然與生態",
+    "code": "152306",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 22,
-    "schedule": "每星期四 早上 9點0分~12點0分"
+    "schedule": "每星期四 早上 9點0分~12點0分",
+    "location": "校本部 樂群樓302",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "beitou_84bc73a56a8e07b50f02c65aee02f047",
@@ -476,11 +586,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "社會與文化",
+    "code": "152205",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期五 早上 9點0分~12點0分"
+    "schedule": "每星期五 早上 9點0分~12點0分",
+    "location": "校本部 樂群樓405",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "停招"
   },
   {
     "id": "beitou_c6abc0a109d72897609b7ec7eb25a0b6",
@@ -497,11 +612,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "社會與文化",
+    "code": "152203",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期六 早上 9點0分~12點0分"
+    "schedule": "每星期六 早上 9點0分~12點0分",
+    "location": "校本部 樂群樓405",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "停招"
   },
   {
     "id": "beitou_e18896705bc3593c3d73c371252165e7",
@@ -518,11 +638,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "生活百科",
+    "code": "152221",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期一 早上 9點0分~12點0分"
+    "schedule": "每星期一 早上 9點0分~12點0分",
+    "location": "校本部 樂群樓303",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "beitou_c2950bedab29e3dcbb581ec168ce0023",
@@ -539,11 +664,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "自然與生態",
+    "code": "152313",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 23,
-    "schedule": "每星期二 早上 9點0分~12點0分"
+    "schedule": "每星期二 早上 9點0分~12點0分",
+    "location": "校本部 樂群樓303",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "beitou_5145f749adaeb5c5e6c45a0ef1bb2afb",
@@ -560,11 +690,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "自然與生態",
+    "code": "152303",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期三 早上 9點0分~12點0分"
+    "schedule": "每星期三 早上 9點0分~12點0分",
+    "location": "校本部 樂群樓402",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "beitou_90340a1e2cb6630c69366b4310365956",
@@ -581,11 +716,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "自然與生態",
+    "code": "152311",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 25,
-    "schedule": "每星期四 早上 9點0分~12點0分"
+    "schedule": "每星期四 早上 9點0分~12點0分",
+    "location": "校本部 樂群樓405",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "beitou_1a6452bc567e2087834e882047406f8a",
@@ -602,11 +742,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "自然與生態",
+    "code": "152304",
     "credits": 2,
     "fee": 2000,
     "weeks": 12,
     "quota": 22,
-    "schedule": "每星期五 早上 9點0分~12點0分"
+    "schedule": "每星期五 早上 9點0分~12點0分",
+    "location": "校本部 樂群樓302",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "beitou_1f1497157bfd13f7affd96c3a38cdba9",
@@ -623,11 +768,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "自然與生態",
+    "code": "152302",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期六 早上 9點0分~12點0分"
+    "schedule": "每星期六 早上 9點0分~12點0分",
+    "location": "校本部 樂群樓404",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "beitou_afaafde3908f1689ddee9e1a70b24466",
@@ -644,11 +794,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "自然與生態",
+    "code": "152308",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 22,
-    "schedule": "每星期一 早上 9點0分~12點0分"
+    "schedule": "每星期一 早上 9點0分~12點0分",
+    "location": "校本部 樂群樓302",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "beitou_980aed9a46b8d12e756e6fad4a7c0c81",
@@ -665,11 +820,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "自然與生態",
+    "code": "152323",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 25,
-    "schedule": "每星期二 早上 9點0分~12點0分"
+    "schedule": "每星期二 早上 9點0分~12點0分",
+    "location": "校本部 樂群樓403",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "beitou_ce4b3b73d9deef8c994eb02dd4cd4ba0",
@@ -686,11 +846,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "自然與生態",
+    "code": "152305",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 22,
-    "schedule": "每星期三 早上 9點0分~12點0分"
+    "schedule": "每星期三 早上 9點0分~12點0分",
+    "location": "凱達格蘭文化館 7F701",
+    "address": "臺北市北投區中山路3-1號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "beitou_321f61b774e729db06b16e4f3d75c30a",
@@ -707,11 +872,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "美學與藝術-手工藝類",
+    "code": "152325",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 20,
-    "schedule": "每星期四 早上 9點0分~12點0分"
+    "schedule": "每星期四 早上 9點0分~12點0分",
+    "location": "校本部 樂群樓404",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "beitou_4d56b53048ad3796e8a9a7c87525efee",
@@ -728,11 +898,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "自然與生態",
+    "code": "152307",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 22,
-    "schedule": "每星期五 早上 9點0分~12點0分"
+    "schedule": "每星期五 早上 9點0分~12點0分",
+    "location": "校本部 樂群樓403",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "beitou_c40e1af467ab9fb8da940831bd859967",
@@ -749,11 +924,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "自然與生態",
+    "code": "152324",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 24,
-    "schedule": "每星期六 早上 9點0分~12點0分"
+    "schedule": "每星期六 早上 9點0分~12點0分",
+    "location": "校本部 樂群樓301",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "beitou_88d4edbe56819910c1007d9ca92319e5",
@@ -770,11 +950,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "美學與藝術-手工藝類",
+    "code": "152309",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 24,
-    "schedule": "每星期一 早上 9點0分~12點0分"
+    "schedule": "每星期一 早上 9點0分~12點0分",
+    "location": "校本部 樂群樓305",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "beitou_2175e4e478b14dee9f03318d1642e50c",
@@ -791,11 +976,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "美學與藝術-視覺藝術類",
+    "code": "152336",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 22,
-    "schedule": "每星期二 早上 9點0分~12點0分"
+    "schedule": "每星期二 早上 9點0分~12點0分",
+    "location": "校本部 樂群樓302",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "beitou_57425f27b26dab6a7e72548c0affe594",
@@ -812,11 +1002,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "美學與藝術-視覺藝術類",
+    "code": "152334",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 18,
-    "schedule": "每星期三 早上 9點0分~12點0分"
+    "schedule": "每星期三 早上 9點0分~12點0分",
+    "location": "凱達格蘭文化館 7F702",
+    "address": "臺北市北投區中山路3-1號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "beitou_2a03503c5a776b54510cf3256d1ba9e3",
@@ -833,11 +1028,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "美學與藝術-視覺藝術類",
+    "code": "152366",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 22,
-    "schedule": "每星期四 早上 9點0分~12點0分"
+    "schedule": "每星期四 早上 9點0分~12點0分",
+    "location": "校本部 樂群樓304",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "beitou_4f5a3f81701cd26419716e863d7b0e35",
@@ -854,11 +1054,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "自然與生態",
+    "code": "152312",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 25,
-    "schedule": "每星期五 早上 9點0分~12點0分"
+    "schedule": "每星期五 早上 9點0分~12點0分",
+    "location": "校本部 樂群樓305",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "beitou_96218fe43d84bb31b119e8cc3773899d",
@@ -875,11 +1080,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "美學與藝術-視覺藝術類",
+    "code": "152331",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 20,
-    "schedule": "每星期六 早上 9點0分~12點0分"
+    "schedule": "每星期六 早上 9點0分~12點0分",
+    "location": "校本部 樂群樓304",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "beitou_551b6bf5f66d56b6a4ef7c7ec86e9851",
@@ -896,11 +1106,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "美學與藝術-視覺藝術類",
+    "code": "152329",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 24,
-    "schedule": "每星期一 早上 9點0分~12點0分"
+    "schedule": "每星期一 早上 9點0分~12點0分",
+    "location": "校本部 樂群樓402",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "beitou_dd1ec1be005eab9ed318a8c4ed1d07fe",
@@ -917,11 +1132,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "美學與藝術-音樂歌唱類",
+    "code": "152406",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 21,
-    "schedule": "每星期二 早上 9點0分~12點0分"
+    "schedule": "每星期二 早上 9點0分~12點0分",
+    "location": "校本部 樂群樓404",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "beitou_644446f70a51ff777575b6ecbefd2192",
@@ -938,11 +1158,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "美學與藝術-手工藝類",
+    "code": "152364",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 20,
-    "schedule": "每星期三 早上 9點0分~12點0分"
+    "schedule": "每星期三 早上 9點0分~12點0分",
+    "location": "校本部 樂群樓305",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "停招"
   },
   {
     "id": "beitou_c60e1a19bbbc66b976171bcc11fa5eae",
@@ -959,11 +1184,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "美學與藝術-視覺藝術類",
+    "code": "152373",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 20,
-    "schedule": "每星期四 早上 9點0分~12點0分"
+    "schedule": "每星期四 早上 9點0分~12點0分",
+    "location": "校本部 樂群樓305",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "beitou_be92a032dcde55ee57ac9f5910178b28",
@@ -980,11 +1210,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "美學與藝術-手工藝類",
+    "code": "152326",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 20,
-    "schedule": "每星期五 早上 9點0分~12點0分"
+    "schedule": "每星期五 早上 9點0分~12點0分",
+    "location": "凱達格蘭文化館 7F702",
+    "address": "臺北市北投區中山路3-1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "beitou_8e677c8eafffa04841065a2fd4cf99b1",
@@ -1001,11 +1236,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "美學與藝術-視覺藝術類",
+    "code": "152332",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 19,
-    "schedule": "每星期六 早上 9點0分~12點0分"
+    "schedule": "每星期六 早上 9點0分~12點0分",
+    "location": "校本部 樂群樓305",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "beitou_ad8b3a77bbde88ec68f37e3b4b6e5f2a",
@@ -1022,11 +1262,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "美學與藝術-視覺藝術類",
+    "code": "152365",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 20,
-    "schedule": "每星期一 早上 9點0分~12點0分"
+    "schedule": "每星期一 早上 9點0分~12點0分",
+    "location": "校本部 樂群樓403",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "beitou_56081a72bd0b67a3a33c94402b48df7f",
@@ -1043,11 +1288,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "美學與藝術-音樂歌唱類",
+    "code": "152445",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 25,
-    "schedule": "每星期二 早上 9點0分~12點0分"
+    "schedule": "每星期二 早上 9點0分~12點0分",
+    "location": "校本部 樂群樓204",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "beitou_5130d0b72a4cd194adee9431d8debe54",
@@ -1064,11 +1314,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "美學與藝術-視覺藝術類",
+    "code": "152368",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 20,
-    "schedule": "每星期三 早上 9點0分~12點0分"
+    "schedule": "每星期三 早上 9點0分~12點0分",
+    "location": "校本部 樂群樓205",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "beitou_de145b4d8fb362b37477d05d2ad91c93",
@@ -1085,11 +1340,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "美學與藝術-音樂歌唱類",
+    "code": "152405",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 22,
-    "schedule": "每星期四 早上 9點0分~12點0分"
+    "schedule": "每星期四 早上 9點0分~12點0分",
+    "location": "校本部 樂群樓303",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "beitou_101cb7e82e5a896250fd11e24025bc87",
@@ -1106,11 +1366,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "美學與藝術-視覺藝術類",
+    "code": "152335",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 20,
-    "schedule": "每星期五 早上 9點0分~12點0分"
+    "schedule": "每星期五 早上 9點0分~12點0分",
+    "location": "校本部 樂群樓404",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "beitou_8c420ae55c26a2391364897de29c3b67",
@@ -1127,11 +1392,15 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "美學與藝術-視覺藝術類",
+    "code": "152333",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 18,
-    "schedule": "每星期六 早上 9點0分~12點0分"
+    "schedule": "每星期六 早上 9點0分~12點0分",
+    "location": "線上 線上線上",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "beitou_d62ed938c3dfdb79acc045f67ef01b50",
@@ -1148,11 +1417,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "美學與藝術-視覺藝術類",
+    "code": "152369",
     "credits": 1,
     "fee": 1000,
     "weeks": 18,
     "quota": 20,
-    "schedule": "每星期一 早上 9點0分~12點0分"
+    "schedule": "每星期一 早上 9點0分~12點0分",
+    "location": "校本部 樂群樓105",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "beitou_7a4d96dece1d50de299986fd2516c5c1",
@@ -1169,11 +1443,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "自然與生態",
+    "code": "152607",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 25,
-    "schedule": "每星期二 早上 9點0分~12點0分"
+    "schedule": "每星期二 早上 9點0分~12點0分",
+    "location": "校本部 樂群樓301",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "beitou_d9d11da86038193459b1d3a3f18ad24e",
@@ -1190,11 +1469,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "美學與藝術-視覺藝術類",
+    "code": "152502",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 18,
-    "schedule": "每星期三 早上 9點0分~12點0分"
+    "schedule": "每星期三 早上 9點0分~12點0分",
+    "location": "校本部 樂群樓403",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "beitou_7f9367fa2ed6748ef6af3cb9f8bfdd8d",
@@ -1211,11 +1495,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "美學與藝術-表演藝術類",
+    "code": "152407",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 22,
-    "schedule": "每星期四 早上 9點0分~12點0分"
+    "schedule": "每星期四 早上 9點0分~12點0分",
+    "location": "凱達格蘭文化館 7F701",
+    "address": "臺北市北投區中山路3-1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "beitou_3795e108c49cd93a98f057f410916536",
@@ -1232,11 +1521,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "美學與藝術-視覺藝術類",
+    "code": "152363",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 20,
-    "schedule": "每星期五 早上 9點0分~12點0分"
+    "schedule": "每星期五 早上 9點0分~12點0分",
+    "location": "校本部 樂群樓301",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "停招"
   },
   {
     "id": "beitou_853a9262694f94587b4793b9108dc4e6",
@@ -1253,11 +1547,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "美學與藝術-手工藝類",
+    "code": "152337",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 32,
-    "schedule": "每星期六 早上 9點0分~12點0分"
+    "schedule": "每星期六 早上 9點0分~12點0分",
+    "location": "校本部 工藝樓陶藝教室",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "beitou_6d53d2e85d7c081c27b4c8c828dbd451",
@@ -1274,11 +1573,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "美學與藝術-視覺藝術類",
+    "code": "152501",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期一 早上 9點0分~12點0分"
+    "schedule": "每星期一 早上 9點0分~12點0分",
+    "location": "校本部 樂群樓304",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "beitou_94239e05e101e7d6cba63f86aa62b1f6",
@@ -1295,11 +1599,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "健康養生",
+    "code": "152627",
     "credits": 2,
     "fee": 2000,
     "weeks": 18,
     "quota": 45,
-    "schedule": "每星期二 早上 9點0分~11點0分"
+    "schedule": "每星期二 早上 9點0分~11點0分",
+    "location": "校本部 樂群樓503",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "beitou_86c19e62034422935d41c1496ac60895",
@@ -1316,11 +1625,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "健康養生",
+    "code": "152604",
     "credits": 2,
     "fee": 2000,
     "weeks": 18,
     "quota": 35,
-    "schedule": "每星期三 早上 9點0分~11點0分"
+    "schedule": "每星期三 早上 9點0分~11點0分",
+    "location": "校本部 科學樓",
+    "address": "會議室",
+    "enrollmentStatus": "停招"
   },
   {
     "id": "beitou_fb6286143c421516f3c411f43894f88f",
@@ -1337,11 +1651,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "健康養生",
+    "code": "152603",
     "credits": 2,
     "fee": 2000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期四 早上 9點0分~11點0分"
+    "schedule": "每星期四 早上 9點0分~11點0分",
+    "location": "校本部 樂群樓403",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "beitou_2ce03529a18a4de60e35496a949d641e",
@@ -1358,11 +1677,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "美學與藝術-視覺藝術類",
+    "code": "152367",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 32,
-    "schedule": "每星期五 早上 9點0分~12點0分"
+    "schedule": "每星期五 早上 9點0分~12點0分",
+    "location": "校本部 樂群樓304",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "beitou_2ade076065b63f61712587e9be9c0d95",
@@ -1379,11 +1703,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "美學與藝術-音樂歌唱類",
+    "code": "152401",
     "credits": 2,
     "fee": 2000,
     "weeks": 18,
     "quota": 33,
-    "schedule": "每星期六 早上 9點0分~11點0分"
+    "schedule": "每星期六 早上 9點0分~11點0分",
+    "location": "校本部 樂群樓204",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "beitou_fab33bccbaa3c9a3ec0d8541903dfc9e",
@@ -1400,11 +1729,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "健康養生",
+    "code": "152602",
     "credits": 2,
     "fee": 2000,
     "weeks": 18,
     "quota": 40,
-    "schedule": "每星期一 早上 9點0分~11點0分"
+    "schedule": "每星期一 早上 9點0分~11點0分",
+    "location": "校本部 樂群樓503",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "beitou_813f37d1df276f37668018fc672ef4d9",
@@ -1421,11 +1755,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "健康養生",
+    "code": "152628",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期二 早上 9點0分~12點0分"
+    "schedule": "每星期二 早上 9點0分~12點0分",
+    "location": "校本部 樂群樓502",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "beitou_8b666bf31a1ef6a46a62a799b077f886",
@@ -1442,11 +1781,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "美學與藝術-表演藝術類",
+    "code": "152608",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 25,
-    "schedule": "每星期三 早上 9點0分~12點0分"
+    "schedule": "每星期三 早上 9點0分~12點0分",
+    "location": "校本部 樂群樓502",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "beitou_67179d52144759515db7170d6d272f63",
@@ -1463,11 +1807,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "健康養生",
+    "code": "152605",
     "credits": 2,
     "fee": 2000,
     "weeks": 18,
     "quota": 45,
-    "schedule": "每星期四 早上 9點0分~11點0分"
+    "schedule": "每星期四 早上 9點0分~11點0分",
+    "location": "校本部 樂群樓503",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "beitou_cc1bf61eb27b237bb5559ff7a50eb5bf",
@@ -1484,11 +1833,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "美學與藝術-音樂歌唱類",
+    "code": "152403",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 21,
-    "schedule": "每星期五 早上 9點0分~12點0分"
+    "schedule": "每星期五 早上 9點0分~12點0分",
+    "location": "校本部 樂群樓105",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "beitou_47a30e4251390e2efea1ec2eb168c3b1",
@@ -1505,11 +1859,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "美學與藝術-音樂歌唱類",
+    "code": "152404",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 20,
-    "schedule": "每星期六 早上 9點0分~12點0分"
+    "schedule": "每星期六 早上 9點0分~12點0分",
+    "location": "校本部 樂群樓302",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "beitou_667c0062516f2f7d94db70e94b05092e",
@@ -1526,11 +1885,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "健康養生",
+    "code": "152702",
     "credits": 2,
     "fee": 2000,
     "weeks": 18,
     "quota": 50,
-    "schedule": "每星期一 早上 9點0分~11點0分"
+    "schedule": "每星期一 早上 9點0分~11點0分",
+    "location": "校本部 樂群樓502",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "beitou_3a0cc81f70441daed00b20222df92201",
@@ -1547,11 +1911,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "自然與生態",
+    "code": "152803",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期二 早上 9點0分~12點0分"
+    "schedule": "每星期二 早上 9點0分~12點0分",
+    "location": "校本部 樂群樓305",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "停招"
   },
   {
     "id": "beitou_4f468d219ac041eacc77b6614b14fe62",
@@ -1568,11 +1937,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "社會與文化",
+    "code": "152802",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 26,
-    "schedule": "每星期三 早上 9點0分~12點0分"
+    "schedule": "每星期三 早上 9點0分~12點0分",
+    "location": "校本部 樂群樓404",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "beitou_2ffcda02f1ea05160878e39c5d1c8a52",
@@ -1589,11 +1963,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "健康養生",
+    "code": "152709",
     "credits": 2,
     "fee": 2000,
     "weeks": 18,
     "quota": 45,
-    "schedule": "每星期四 早上 9點0分~11點0分"
+    "schedule": "每星期四 早上 9點0分~11點0分",
+    "location": "校本部 樂群樓502",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "beitou_e893d2788f116c26e55037114e9a7ebf",
@@ -1610,11 +1989,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "健康養生",
+    "code": "152609",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期五 早上 9點0分~12點0分"
+    "schedule": "每星期五 早上 9點0分~12點0分",
+    "location": "校本部 樂群樓503",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "beitou_99ff28a161af1669b9407991387e0151",
@@ -1631,11 +2015,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "健康養生",
+    "code": "152601",
     "credits": 2,
     "fee": 2000,
     "weeks": 18,
     "quota": 32,
-    "schedule": "每星期六 早上 9點0分~11點0分"
+    "schedule": "每星期六 早上 9點0分~11點0分",
+    "location": "校本部 樂群樓502",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "beitou_8cff4742990493b15ea88c240f88c8e0",
@@ -1652,11 +2041,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "美學與藝術-手工藝類",
+    "code": "152814",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 20,
-    "schedule": "每星期一 早上 9點0分~12點0分"
+    "schedule": "每星期一 早上 9點0分~12點0分",
+    "location": "校本部 樂群樓301",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "beitou_50615625c2a3bd8c8b364282b4fa07e2",
@@ -1673,11 +2067,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "健康養生",
+    "code": "152910",
     "credits": 1,
     "fee": 1000,
     "weeks": 18,
     "quota": 20,
-    "schedule": "每星期二 早上 9點0分~12點0分"
+    "schedule": "每星期二 早上 9點0分~12點0分",
+    "location": "校本部 樂群樓104",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "beitou_8669e4012b431f0062874363422e7be8",
@@ -1694,11 +2093,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "健康養生",
+    "code": "152901",
     "credits": 1,
     "fee": 1000,
     "weeks": 18,
     "quota": 20,
-    "schedule": "每星期三 早上 9點0分~12點0分"
+    "schedule": "每星期三 早上 9點0分~12點0分",
+    "location": "校本部 樂群樓104",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "beitou_48ad98f7c87ebee56b6d812a9f19abb8",
@@ -1715,11 +2119,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "自然與生態",
+    "code": "152816",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 20,
-    "schedule": "每星期四 早上 9點0分~12點0分"
+    "schedule": "每星期四 早上 9點0分~12點0分",
+    "location": "校本部 樂群樓205",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "停招"
   },
   {
     "id": "beitou_6fe0e3c5c8dae782c66cd74e027ac2bf",
@@ -1736,11 +2145,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "健康養生",
+    "code": "152626",
     "credits": 2,
     "fee": 2000,
     "weeks": 18,
     "quota": 45,
-    "schedule": "每星期五 早上 9點0分~11點0分"
+    "schedule": "每星期五 早上 9點0分~11點0分",
+    "location": "校本部 樂群樓502",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "beitou_e60f1cb3b7b23559e72e19f4892032ed",
@@ -1757,11 +2171,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "健康養生",
+    "code": "152606",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 25,
-    "schedule": "每星期六 早上 9點0分~12點0分"
+    "schedule": "每星期六 早上 9點0分~12點0分",
+    "location": "校本部 樂群樓503",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "beitou_563c0f5471ca31cffac72f24203edb60",
@@ -1778,11 +2197,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "健康養生",
+    "code": "152902",
     "credits": 1,
     "fee": 1000,
     "weeks": 18,
     "quota": 20,
-    "schedule": "每星期一 早上 9點0分~12點0分"
+    "schedule": "每星期一 早上 9點0分~12點0分",
+    "location": "校本部 樂群樓104",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "beitou_9751eace4cfe1191a517c54d01998054",
@@ -1799,11 +2223,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "自然與生態",
+    "code": "152903",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 20,
-    "schedule": "每星期三 早上 9點0分~12點0分"
+    "schedule": "每星期三 早上 9點0分~12點0分",
+    "location": "校本部 樂群樓302",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "beitou_61007af61c80164162e66cbcdfe7374a",
@@ -1820,11 +2249,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "健康養生",
+    "code": "152701",
     "credits": 2,
     "fee": 2000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期五 早上 9點0分~11點0分"
+    "schedule": "每星期五 早上 9點0分~11點0分",
+    "location": "凱達格蘭文化館 9F地板教室901",
+    "address": "臺北市北投區中山路3-1號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "beitou_2749e31b2d11b196b26c148e6adabd70",
@@ -1841,11 +2275,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "健康養生",
+    "code": "152904",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 20,
-    "schedule": "每星期六 早上 9點0分~12點0分"
+    "schedule": "每星期六 早上 9點0分~12點0分",
+    "location": "淳覺植饌咖啡坊 淳覺植饌咖啡坊淳覺植饌咖啡坊",
+    "address": "台北市北投區育仁路16號3樓",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "beitou_47de9433541b70a8afacedfbba2139fa",
@@ -1862,11 +2301,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "健康養生",
+    "code": "152909",
     "credits": 1,
     "fee": 1000,
     "weeks": 18,
     "quota": 25,
-    "schedule": "每星期六 早上 9點0分~12點0分"
+    "schedule": "每星期六 早上 9點0分~12點0分",
+    "location": "校本部 樂群樓104",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "beitou_e095d114d37aecb649403c654931ceab",
@@ -1883,11 +2327,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "美學與藝術-表演藝術類",
+    "code": "152141",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 20,
-    "schedule": "每星期一 下午 2點0分~5點0分"
+    "schedule": "每星期一 下午 2點0分~5點0分",
+    "location": "校本部 樂群樓502",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "beitou_543f2bc9e9c9adff4c02cfdf2cfee1bf",
@@ -1904,11 +2353,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "語言文化",
+    "code": "152112",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 20,
-    "schedule": "每星期二 下午 2點0分~5點0分"
+    "schedule": "每星期二 下午 2點0分~5點0分",
+    "location": "校本部 樂群樓302",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "beitou_a95a81fb5e29ed6862978fc69a34ccd0",
@@ -1925,11 +2379,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "語言文化",
+    "code": "152148",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 25,
-    "schedule": "每星期三 下午 2點0分~5點0分"
+    "schedule": "每星期三 下午 2點0分~5點0分",
+    "location": "校本部 樂群樓204",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "beitou_03bdb27b9352690448538a92824ab8ac",
@@ -1946,11 +2405,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "美學與藝術-視覺藝術類",
+    "code": "152113",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 24,
-    "schedule": "每星期四 下午 2點0分~5點0分"
+    "schedule": "每星期四 下午 2點0分~5點0分",
+    "location": "校本部 樂群樓404",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "beitou_840ac899096cdbe53b101a453d726d21",
@@ -1967,11 +2431,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "語言文化",
+    "code": "152110",
     "credits": 2,
     "fee": 2000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期五 下午 2點0分~4點0分"
+    "schedule": "每星期五 下午 2點0分~4點0分",
+    "location": "校本部 樂群樓303",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "beitou_211173bfd057fad5de05212bcbe9930d",
@@ -1988,11 +2457,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "美學與藝術-手工藝類",
+    "code": "152315",
     "credits": 1,
     "fee": 1000,
     "weeks": 18,
     "quota": 20,
-    "schedule": "每星期一 下午 2點0分~5點0分"
+    "schedule": "每星期一 下午 2點0分~5點0分",
+    "location": "校本部 樂群樓305",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "beitou_75607899a73d1e86e42f91993b1ebb1a",
@@ -2009,11 +2483,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "美學與藝術-視覺藝術類",
+    "code": "152137",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 20,
-    "schedule": "每星期二 下午 2點0分~5點0分"
+    "schedule": "每星期二 下午 2點0分~5點0分",
+    "location": "凱達格蘭文化館 7F702",
+    "address": "臺北市北投區中山路3-1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "beitou_828bd9e8063e997d417bce3ce242ef08",
@@ -2030,11 +2509,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "語言文化",
+    "code": "152153",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 20,
-    "schedule": "每星期三 下午 2點0分~5點0分"
+    "schedule": "每星期三 下午 2點0分~5點0分",
+    "location": "校本部 樂群樓405",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "beitou_62249bc1e8d4ef82a1366d47cb98279d",
@@ -2051,11 +2535,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "美學與藝術-表演藝術類",
+    "code": "152142",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 25,
-    "schedule": "每星期四 下午 2點0分~5點0分"
+    "schedule": "每星期四 下午 2點0分~5點0分",
+    "location": "凱達格蘭文化館 9F地板教室901",
+    "address": "臺北市北投區中山路3-1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "beitou_e751eac9dfda3f6adf551afb8a0e033d",
@@ -2072,11 +2561,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "美學與藝術-音樂歌唱類",
+    "code": "152111",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 18,
-    "schedule": "每星期五 下午 2點0分~5點0分"
+    "schedule": "每星期五 下午 2點0分~5點0分",
+    "location": "校本部 樂群樓402",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "beitou_aeb4699957da886a33c25be10d54eb97",
@@ -2093,11 +2587,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "美學與藝術-視覺藝術類",
+    "code": "152342",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 20,
-    "schedule": "每星期一 下午 2點0分~5點0分"
+    "schedule": "每星期一 下午 2點0分~5點0分",
+    "location": "校本部 樂群樓204",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "beitou_f0672c6fb24e94277df4fc81556fd990",
@@ -2114,11 +2613,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "健康養生",
+    "code": "152138",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期二 下午 2點0分~5點0分"
+    "schedule": "每星期二 下午 2點0分~5點0分",
+    "location": "校本部 樂群樓303",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "停招"
   },
   {
     "id": "beitou_bb0686625f3ae5a90d65b67cd232b114",
@@ -2135,11 +2639,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "生活百科",
+    "code": "152207",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 26,
-    "schedule": "每星期三 下午 2點0分~5點0分"
+    "schedule": "每星期三 下午 2點0分~5點0分",
+    "location": "校本部 樂群樓301",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "beitou_61cbc0540abfb3d99a66886fd45222ec",
@@ -2156,11 +2665,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "健康養生",
+    "code": "152218",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 21,
-    "schedule": "每星期四 下午 2點0分~5點0分"
+    "schedule": "每星期四 下午 2點0分~5點0分",
+    "location": "校本部 樂群樓304",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "beitou_d350036a29e16ca546739b783b00a201",
@@ -2177,11 +2691,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "語言文化",
+    "code": "152152",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 25,
-    "schedule": "每星期五 下午 2點0分~5點0分"
+    "schedule": "每星期五 下午 2點0分~5點0分",
+    "location": "校本部 樂群樓405",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "beitou_565e61177d5eb7cf88f8b965a5d92dc8",
@@ -2198,11 +2717,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "美學與藝術-視覺藝術類",
+    "code": "152343",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期一 下午 2點0分~5點0分"
+    "schedule": "每星期一 下午 2點0分~5點0分",
+    "location": "校本部 樂群樓105",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "beitou_be04f3173fd624ed90fa46571e435828",
@@ -2219,11 +2743,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "社會與文化",
+    "code": "152214",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 32,
-    "schedule": "每星期二 下午 2點0分~5點0分"
+    "schedule": "每星期二 下午 2點0分~5點0分",
+    "location": "校本部 樂群樓303",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "beitou_8d4aabb0cdc7cab92a2ef1823f687db8",
@@ -2240,11 +2769,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "健康養生",
+    "code": "152217",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 24,
-    "schedule": "每星期三 下午 2點0分~5點0分"
+    "schedule": "每星期三 下午 2點0分~5點0分",
+    "location": "校本部 樂群樓304",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "beitou_5025c10ef772ec247655136d6a7a1890",
@@ -2261,11 +2795,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "自然與生態",
+    "code": "152314",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期四 下午 2點0分~5點0分"
+    "schedule": "每星期四 下午 2點0分~5點0分",
+    "location": "校本部 樂群樓205",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "停招"
   },
   {
     "id": "beitou_3809c1a55a16a36c1a8e5086aca60b03",
@@ -2282,11 +2821,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "生活百科",
+    "code": "152208",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 26,
-    "schedule": "每星期五 下午 2點0分~5點0分"
+    "schedule": "每星期五 下午 2點0分~5點0分",
+    "location": "校本部 樂群樓301",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "beitou_1991a53ac3416ed20b7ed1f52ce57cc5",
@@ -2303,11 +2847,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "美學與藝術-視覺藝術類",
+    "code": "152348",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 22,
-    "schedule": "每星期一 下午 2點0分~5點0分"
+    "schedule": "每星期一 下午 2點0分~5點0分",
+    "location": "校本部 樂群樓302",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "beitou_c45985b3abb1be8bbd406dc9ff2c507e",
@@ -2324,11 +2873,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "生活百科",
+    "code": "152316",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 20,
-    "schedule": "每星期二 下午 2點0分~5點0分"
+    "schedule": "每星期二 下午 2點0分~5點0分",
+    "location": "校本部 樂群樓305",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "beitou_e1873255b1ae4c05a698b57507271988",
@@ -2345,11 +2899,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "美學與藝術-視覺藝術類",
+    "code": "152344",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 25,
-    "schedule": "每星期三 下午 2點0分~5點0分"
+    "schedule": "每星期三 下午 2點0分~5點0分",
+    "location": "凱達格蘭文化館 7F701",
+    "address": "臺北市北投區中山路3-1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "beitou_e1389c754b8e91d4c09b13a0474a12aa",
@@ -2366,11 +2925,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "美學與藝術-手工藝類",
+    "code": "152339",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 20,
-    "schedule": "每星期四 下午 2點0分~5點0分"
+    "schedule": "每星期四 下午 2點0分~5點0分",
+    "location": "校本部 樂群樓303",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "beitou_b6692ef2985830f38d385647281c4cbc",
@@ -2387,11 +2951,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "社會與文化",
+    "code": "152219",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 32,
-    "schedule": "每星期五 下午 2點0分~5點0分"
+    "schedule": "每星期五 下午 2點0分~5點0分",
+    "location": "校本部 樂群樓302",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "beitou_30e299f9f5c599d14ac2f11b9e43624f",
@@ -2408,11 +2977,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "美學與藝術-視覺藝術類",
+    "code": "152353",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 25,
-    "schedule": "每星期一 下午 2點0分~5點0分"
+    "schedule": "每星期一 下午 2點0分~5點0分",
+    "location": "校本部 樂群樓304",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "beitou_b76bf303fb5ea1ed62e1d4b501ab6e3b",
@@ -2429,11 +3003,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "美學與藝術-視覺藝術類",
+    "code": "152349",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 18,
-    "schedule": "每星期二 下午 2點0分~5點0分"
+    "schedule": "每星期二 下午 2點0分~5點0分",
+    "location": "凱達格蘭文化館 7F701",
+    "address": "臺北市北投區中山路3-1號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "beitou_f8702e6e5459d34825ee10320a38ff1e",
@@ -2450,11 +3029,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "美學與藝術-視覺藝術類",
+    "code": "152346",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 19,
-    "schedule": "每星期三 下午 2點0分~5點0分"
+    "schedule": "每星期三 下午 2點0分~5點0分",
+    "location": "校本部 樂群樓404",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "beitou_d6b9962509f53d5dbdc5a7d4a9dc06fb",
@@ -2471,11 +3055,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "美學與藝術-視覺藝術類",
+    "code": "152345",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 25,
-    "schedule": "每星期四 下午 2點0分~5點0分"
+    "schedule": "每星期四 下午 2點0分~5點0分",
+    "location": "凱達格蘭文化館 7F701",
+    "address": "臺北市北投區中山路3-1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "beitou_1e681112ccaedd0c74e3c6aa4026d5b8",
@@ -2492,11 +3081,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "美學與藝術-手工藝類",
+    "code": "152340",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 20,
-    "schedule": "每星期五 下午 2點0分~5點0分"
+    "schedule": "每星期五 下午 2點0分~5點0分",
+    "location": "凱達格蘭文化館 7F701",
+    "address": "臺北市北投區中山路3-1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "beitou_12fa4171d3602fadbd11e7450f627558",
@@ -2513,11 +3107,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "美學與藝術-音樂歌唱類",
+    "code": "152410",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期一 下午 2點0分~5點0分"
+    "schedule": "每星期一 下午 2點0分~5點0分",
+    "location": "校本部 樂群樓402",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "beitou_3d123ed7ba7c200a8fab5138ef8b5692",
@@ -2534,11 +3133,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "美學與藝術-視覺藝術類",
+    "code": "152351",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 20,
-    "schedule": "每星期二 下午 2點0分~5點0分"
+    "schedule": "每星期二 下午 2點0分~5點0分",
+    "location": "校本部 樂群樓304",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "beitou_96068ff1e18e52ec17bef4ce5ba9dd4e",
@@ -2555,11 +3159,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "美學與藝術-視覺藝術類",
+    "code": "152354",
     "credits": 1,
     "fee": 1000,
     "weeks": 18,
     "quota": 18,
-    "schedule": "每星期三 下午 2點0分~5點0分"
+    "schedule": "每星期三 下午 2點0分~5點0分",
+    "location": "校本部 樂群樓403",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "beitou_dbd391c513026d3d8195b366a1d11b08",
@@ -2576,11 +3185,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "美學與藝術-視覺藝術類",
+    "code": "152347",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 19,
-    "schedule": "每星期四 下午 2點0分~5點0分"
+    "schedule": "每星期四 下午 2點0分~5點0分",
+    "location": "校本部 樂群樓305",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "beitou_f6f80e3c693d098d92e9eef68cdd089b",
@@ -2597,11 +3211,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "美學與藝術-視覺藝術類",
+    "code": "152352",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期五 下午 2點0分~5點0分"
+    "schedule": "每星期五 下午 2點0分~5點0分",
+    "location": "校本部 樂群樓105",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "beitou_fe0269664198898341577cac06e831a8",
@@ -2618,11 +3237,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "美學與藝術-音樂歌唱類",
+    "code": "152415",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 40,
-    "schedule": "每星期一 下午 2點0分~5點0分"
+    "schedule": "每星期一 下午 2點0分~5點0分",
+    "location": "校本部 樂群樓405",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "beitou_8d027f31621c52180feff452ec4b31f7",
@@ -2639,11 +3263,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "美學與藝術-視覺藝術類",
+    "code": "152355",
     "credits": 1,
     "fee": 1000,
     "weeks": 18,
     "quota": 18,
-    "schedule": "每星期二 下午 2點0分~5點0分"
+    "schedule": "每星期二 下午 2點0分~5點0分",
+    "location": "校本部 樂群樓",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "停招"
   },
   {
     "id": "beitou_2b092d106bf562713b89a10370a20627",
@@ -2660,11 +3289,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "美學與藝術-手工藝類",
+    "code": "152356",
     "credits": 1,
     "fee": 1000,
     "weeks": 18,
     "quota": 18,
-    "schedule": "每星期三 下午 2點0分~5點0分"
+    "schedule": "每星期三 下午 2點0分~5點0分",
+    "location": "校本部 樂群樓105",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "beitou_6e4a9059ea11cb386ae512c13dc4fb27",
@@ -2681,11 +3315,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "美學與藝術-音樂歌唱類",
+    "code": "152411",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 22,
-    "schedule": "每星期四 下午 2點0分~5點0分"
+    "schedule": "每星期四 下午 2點0分~5點0分",
+    "location": "校本部 樂群樓402",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "beitou_ab12547d4e3894198241922f4ec8ebd9",
@@ -2702,11 +3341,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "美學與藝術-視覺藝術類",
+    "code": "152370",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 22,
-    "schedule": "每星期五 下午 2點0分~5點0分"
+    "schedule": "每星期五 下午 2點0分~5點0分",
+    "location": "校本部 樂群樓304",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "beitou_8b4d53865492b901a91446e80e1d62b3",
@@ -2723,11 +3367,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "健康養生",
+    "code": "152630",
     "credits": 1,
     "fee": 1000,
     "weeks": 18,
     "quota": 24,
-    "schedule": "每星期一 下午 2點0分~5點0分"
+    "schedule": "每星期一 下午 2點0分~5點0分",
+    "location": "校本部 樂群樓503",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "beitou_fdb5f8262e6416c9d24ab4e40f170a09",
@@ -2744,11 +3393,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "美學與藝術-視覺藝術類",
+    "code": "152374",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 20,
-    "schedule": "每星期二 下午 2點0分~5點0分"
+    "schedule": "每星期二 下午 2點0分~5點0分",
+    "location": "校本部 樂群樓403",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "beitou_a41e329b2cdb38f32b22d1f568e4a1bb",
@@ -2765,11 +3419,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "美學與藝術-音樂歌唱類",
+    "code": "152418",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 20,
-    "schedule": "每星期三 下午 2點0分~5點0分"
+    "schedule": "每星期三 下午 2點0分~5點0分",
+    "location": "校本部 樂群樓302",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "beitou_50b9ab8c9933f3065c70656e79ae1146",
@@ -2786,11 +3445,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "美學與藝術-音樂歌唱類",
+    "code": "152417",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 20,
-    "schedule": "每星期四 下午 2點0分~5點0分"
+    "schedule": "每星期四 下午 2點0分~5點0分",
+    "location": "校本部 樂群樓105",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "beitou_f9123fbc04d6b6bd86674eefbce927c4",
@@ -2807,11 +3471,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "美學與藝術-手工藝類",
+    "code": "152375",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 20,
-    "schedule": "每星期五 下午 2點0分~5點0分"
+    "schedule": "每星期五 下午 2點0分~5點0分",
+    "location": "校本部 樂群樓305",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "beitou_44079c12fd2ed01df80b3c38c9ae8778",
@@ -2828,11 +3497,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "自然與生態",
+    "code": "152807",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期一 下午 2點0分~5點0分"
+    "schedule": "每星期一 下午 2點0分~5點0分",
+    "location": "校本部 樂群樓403",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "beitou_7c8e59e3cf40bb42e120dacb83cca637",
@@ -2849,11 +3523,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "美學與藝術-音樂歌唱類",
+    "code": "152413",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 26,
-    "schedule": "每星期二 下午 2點0分~5點0分"
+    "schedule": "每星期二 下午 2點0分~5點0分",
+    "location": "校本部 樂群樓204",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "beitou_f5577f93f134722705a224dfb517f81c",
@@ -2870,11 +3549,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "美學與藝術-音樂歌唱類",
+    "code": "152447",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 18,
-    "schedule": "每星期三 下午 2點0分~5點0分"
+    "schedule": "每星期三 下午 2點0分~5點0分",
+    "location": "校本部 樂群樓205",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "停招"
   },
   {
     "id": "beitou_1d78d59e234e5bc282ad1d2cdc322762",
@@ -2891,11 +3575,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "美學與藝術-音樂歌唱類",
+    "code": "152419",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期四 下午 2點0分~5點0分"
+    "schedule": "每星期四 下午 2點0分~5點0分",
+    "location": "校本部 樂群樓204",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "beitou_4a0dba88d640920b839b65facba1810a",
@@ -2912,11 +3601,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "美學與藝術-視覺藝術類",
+    "code": "152381",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 18,
-    "schedule": "每星期五 下午 2點0分~5點0分"
+    "schedule": "每星期五 下午 2點0分~5點0分",
+    "location": "凱達格蘭文化館 7F702",
+    "address": "臺北市北投區中山路3-1號",
+    "enrollmentStatus": "停招"
   },
   {
     "id": "beitou_2bcff098a77bb955ae0928e9b15589f6",
@@ -2933,11 +3627,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "美學與藝術-手工藝類",
+    "code": "152817",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 20,
-    "schedule": "每星期一 下午 2點0分~5點0分"
+    "schedule": "每星期一 下午 2點0分~5點0分",
+    "location": "校本部 樂群樓301",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "beitou_7b6ab5f99bc4b9bb435eef28fbb380f8",
@@ -2954,11 +3653,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "美學與藝術-音樂歌唱類",
+    "code": "152416",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 22,
-    "schedule": "每星期二 下午 2點0分~5點0分"
+    "schedule": "每星期二 下午 2點0分~5點0分",
+    "location": "校本部 樂群樓105",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "beitou_e9be3519b42e498ac8aaaba3377a485d",
@@ -2975,11 +3679,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "美學與藝術-視覺藝術類",
+    "code": "152503",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 20,
-    "schedule": "每星期三 下午 2點0分~5點0分"
+    "schedule": "每星期三 下午 2點0分~5點0分",
+    "location": "校本部 樂群樓303",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "beitou_e19aff5006731422d87cdca6142d7b06",
@@ -2996,11 +3705,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "美學與藝術-音樂歌唱類",
+    "code": "152422",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 20,
-    "schedule": "每星期四 下午 2點0分~5點0分"
+    "schedule": "每星期四 下午 2點0分~5點0分",
+    "location": "校本部 樂群樓301",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "beitou_8daf21e46338e52e0a3f757640a063f5",
@@ -3017,11 +3731,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "美學與藝術-音樂歌唱類",
+    "code": "152408",
     "credits": 2,
     "fee": 2000,
     "weeks": 18,
     "quota": 33,
-    "schedule": "每星期五 下午 2點0分~4點0分"
+    "schedule": "每星期五 下午 2點0分~4點0分",
+    "location": "校本部 樂群樓204",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "beitou_d3a0775a0c1600f825cd95fa7629ffd4",
@@ -3038,11 +3757,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "社會與文化",
+    "code": "152819",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 31,
-    "schedule": "每星期一 下午 2點0分~5點0分"
+    "schedule": "每星期一 下午 2點0分~5點0分",
+    "location": "校本部 樂群樓404",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "beitou_d2966793f4de2d69eb268d1c661f08e7",
@@ -3059,11 +3783,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "美學與藝術-音樂歌唱類",
+    "code": "152420",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期二 下午 2點0分~5點0分"
+    "schedule": "每星期二 下午 2點0分~5點0分",
+    "location": "校本部 樂群樓405",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "beitou_f5449a6dee7532e034a612b213ce26c6",
@@ -3080,11 +3809,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "美學與藝術-表演藝術類",
+    "code": "152611",
     "credits": 1,
     "fee": 1000,
     "weeks": 18,
     "quota": 25,
-    "schedule": "每星期三 下午 2點0分~5點0分"
+    "schedule": "每星期三 下午 2點0分~5點0分",
+    "location": "校本部 樂群樓502",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "beitou_9a2a2cb269791f63689b38e372931464",
@@ -3101,11 +3835,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "美學與藝術-音樂歌唱類",
+    "code": "152446",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 31,
-    "schedule": "每星期四 下午 2點0分~5點0分"
+    "schedule": "每星期四 下午 2點0分~5點0分",
+    "location": "校本部 樂群樓405",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "beitou_bead97a9b0bf3c20f3c122024181627f",
@@ -3122,11 +3861,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "美學與藝術-音樂歌唱類",
+    "code": "152409",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期五 下午 2點0分~5點0分"
+    "schedule": "每星期五 下午 2點0分~5點0分",
+    "location": "校本部 樂群樓403",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "停招"
   },
   {
     "id": "beitou_3abd5cf55db2581e4ffb9513df6fe56f",
@@ -3143,11 +3887,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "健康養生",
+    "code": "152907",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期一 下午 2點0分~5點0分"
+    "schedule": "每星期一 下午 2點0分~5點0分",
+    "location": "校本部 樂群樓104",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "beitou_c58f42cda492bf4ed72e1577e850c607",
@@ -3164,11 +3913,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "健康養生",
+    "code": "152629",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 20,
-    "schedule": "每星期二 下午 2點0分~5點0分"
+    "schedule": "每星期二 下午 2點0分~5點0分",
+    "location": "校本部 樂群樓501",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "beitou_11b4a708fd3df18554cd64ef9baa7bca",
@@ -3185,11 +3939,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "語言文化",
+    "code": "152804",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 20,
-    "schedule": "每星期三 下午 2點0分~5點0分"
+    "schedule": "每星期三 下午 2點0分~5點0分",
+    "location": "校本部 樂群樓305",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "beitou_7efaf3b06e8c9c57af59d4f9526a72e6",
@@ -3206,11 +3965,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "美學與藝術-表演藝術類",
+    "code": "152610",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 22,
-    "schedule": "每星期四 下午 2點0分~5點0分"
+    "schedule": "每星期四 下午 2點0分~5點0分",
+    "location": "校本部 樂群樓502",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "beitou_a83ebabedd743e5762ceab15fa472473",
@@ -3227,11 +3991,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "美學與藝術-表演藝術類",
+    "code": "152612",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 25,
-    "schedule": "每星期五 下午 2點0分~5點0分"
+    "schedule": "每星期五 下午 2點0分~5點0分",
+    "location": "校本部 樂群樓502",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "beitou_6818c96b63d99bc1aa4d768e6d4bc4cf",
@@ -3248,11 +4017,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "社會與文化",
+    "code": "152820",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 21,
-    "schedule": "每星期二 下午 2點0分~5點0分"
+    "schedule": "每星期二 下午 2點0分~5點0分",
+    "location": "校本部 樂群樓402",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "beitou_5b5f8ae219e15bf7068c5bef245af8cd",
@@ -3269,11 +4043,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "社會與文化",
+    "code": "152809",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 32,
-    "schedule": "每星期三 下午 2點0分~5點0分"
+    "schedule": "每星期三 下午 2點0分~5點0分",
+    "location": "校本部 樂群樓402",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "beitou_ffd3d9bcc38cc745cf297f5ce8177643",
@@ -3290,11 +4069,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "美學與藝術-手工藝類",
+    "code": "152808",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 25,
-    "schedule": "每星期四 下午 2點0分~5點0分"
+    "schedule": "每星期四 下午 2點0分~5點0分",
+    "location": "校本部 樂群樓302",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "beitou_6ce8f1ef59f85976a5dc25fcaad4b57b",
@@ -3311,11 +4095,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "生活百科",
+    "code": "152805",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期五 下午 2點0分~5點0分"
+    "schedule": "每星期五 下午 2點0分~5點0分",
+    "location": "校本部 樂群樓205",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "停招"
   },
   {
     "id": "beitou_a513749d6bf7d9eac3f0d46fafb1f395",
@@ -3332,11 +4121,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "健康養生",
+    "code": "152906",
     "credits": 1,
     "fee": 1000,
     "weeks": 18,
     "quota": 19,
-    "schedule": "每星期二 下午 2點0分~5點0分"
+    "schedule": "每星期二 下午 2點0分~5點0分",
+    "location": "校本部 樂群樓104",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "beitou_fea0d649d014f5116200b3058dd4655a",
@@ -3353,11 +4147,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "生活百科",
+    "code": "152810",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 20,
-    "schedule": "每星期四 下午 2點0分~5點0分"
+    "schedule": "每星期四 下午 2點0分~5點0分",
+    "location": "校本部 樂群樓403",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "beitou_56a3c0a6ad418acd05038ae4b9bdef63",
@@ -3374,11 +4173,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "生活百科",
+    "code": "152806",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 24,
-    "schedule": "每星期五 下午 2點0分~5點0分"
+    "schedule": "每星期五 下午 2點0分~5點0分",
+    "location": "校本部 樂群樓404",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "停招"
   },
   {
     "id": "beitou_0b7fadd65414062733ed64e387f30ec2",
@@ -3395,11 +4199,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "健康養生",
+    "code": "152905",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 19,
-    "schedule": "每星期五 下午 2點0分~5點0分"
+    "schedule": "每星期五 下午 2點0分~5點0分",
+    "location": "校本部 樂群樓104",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "停招"
   },
   {
     "id": "beitou_ce42681a6907b08a7e3bbec49c7538d7",
@@ -3416,11 +4225,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "美學與藝術-音樂歌唱類",
+    "code": "152425",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 12,
-    "schedule": "每星期一 晚上 6點20分~9點0分"
+    "schedule": "每星期一 晚上 6點20分~9點0分",
+    "location": "關中 關渡國中4樓行動數位學習教室",
+    "address": "台北市北投區知行路212號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "beitou_82df7db2a23e660524d2ba5972de501a",
@@ -3437,11 +4251,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "語言文化",
+    "code": "152121",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 48,
-    "schedule": "每星期二 晚上 7點0分~10點0分"
+    "schedule": "每星期二 晚上 7點0分~10點0分",
+    "location": "北小 明德樓406A",
+    "address": "台北市北投區中央北路一段73號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "beitou_3648951a540671cd0f945b368e5ca894",
@@ -3458,11 +4277,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "美學與藝術-音樂歌唱類",
+    "code": "152424",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期三 晚上 6點20分~9點0分"
+    "schedule": "每星期三 晚上 6點20分~9點0分",
+    "location": "凱達格蘭文化館 9F地板教室901",
+    "address": "臺北市北投區中山路3-1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "beitou_ac7453589bcfb9c2b00d7a4888c6dda8",
@@ -3479,11 +4303,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "美學與藝術-視覺藝術類",
+    "code": "152117",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 20,
-    "schedule": "每星期四 晚上 7點0分~10點0分"
+    "schedule": "每星期四 晚上 7點0分~10點0分",
+    "location": "校本部 樂群樓301",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "beitou_5d6a73a8dc9ddec9023306d17c190eb4",
@@ -3500,11 +4329,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "美學與藝術-音樂歌唱類",
+    "code": "152119",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期五 晚上 7點0分~10點0分"
+    "schedule": "每星期五 晚上 7點0分~10點0分",
+    "location": "校本部 樂群樓105",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "beitou_ab88f9480d2784bd2940e774804899d4",
@@ -3521,11 +4355,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "美學與藝術-手工藝類",
+    "code": "152114",
     "credits": 2,
     "fee": 2000,
     "weeks": 18,
     "quota": 20,
-    "schedule": "每星期一 晚上 7點0分~9點0分"
+    "schedule": "每星期一 晚上 7點0分~9點0分",
+    "location": "校本部 樂群樓301",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "beitou_0534ee19b8deed450d951e4040fd8276",
@@ -3542,11 +4381,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "美學與藝術-視覺藝術類",
+    "code": "152126",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 20,
-    "schedule": "每星期二 晚上 7點0分~10點0分"
+    "schedule": "每星期二 晚上 7點0分~10點0分",
+    "location": "校本部 樂群樓302",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "beitou_7f243544afe73a1dea5312743ce3b904",
@@ -3563,11 +4407,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "健康養生",
+    "code": "152703",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期三 晚上 6點20分~9點0分"
+    "schedule": "每星期三 晚上 6點20分~9點0分",
+    "location": "關中 關渡國中5樓韻律教室",
+    "address": "台北市北投區知行路212號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "beitou_9fdcdea8ab402c24dd95100b0b9b4aa4",
@@ -3584,11 +4433,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "語言文化",
+    "code": "152123",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 48,
-    "schedule": "每星期四 晚上 7點0分~10點0分"
+    "schedule": "每星期四 晚上 7點0分~10點0分",
+    "location": "校本部 樂群樓303",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "beitou_52c4388f8bffa6edf95a24b6773a3305",
@@ -3605,11 +4459,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "語言文化",
+    "code": "152124",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 48,
-    "schedule": "每星期五 晚上 7點0分~10點0分"
+    "schedule": "每星期五 晚上 7點0分~10點0分",
+    "location": "北小 明德樓406A",
+    "address": "台北市北投區中央北路一段73號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "beitou_2899abdcc379060f30a63174ae998fac",
@@ -3626,11 +4485,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "語言文化",
+    "code": "152120",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期一 晚上 7點0分~10點0分"
+    "schedule": "每星期一 晚上 7點0分~10點0分",
+    "location": "北小 明德樓406A",
+    "address": "台北市北投區中央北路一段73號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "beitou_c2ed1b403968cc4b9dea512da91f8f35",
@@ -3647,11 +4511,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "語言文化",
+    "code": "152139",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期二 晚上 7點0分~10點0分"
+    "schedule": "每星期二 晚上 7點0分~10點0分",
+    "location": "校本部 樂群樓303",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "beitou_7747aadc929d762c9a3ef5657b5b1389",
@@ -3668,11 +4537,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "美學與藝術-視覺藝術類",
+    "code": "152116",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期三 晚上 7點0分~10點0分"
+    "schedule": "每星期三 晚上 7點0分~10點0分",
+    "location": "北小 明德樓409A",
+    "address": "台北市北投區中央北路一段73號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "beitou_a686143828b9679e5f79a6e742cfb6f5",
@@ -3689,11 +4563,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "美學與藝術-視覺藝術類",
+    "code": "152125",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 24,
-    "schedule": "每星期四 晚上 7點0分~10點0分"
+    "schedule": "每星期四 晚上 7點0分~10點0分",
+    "location": "校本部 樂群樓404",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "beitou_f8e0bc26a3b96f8cda03cd6ce834d29e",
@@ -3710,11 +4589,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "生活百科",
+    "code": "152144",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 18,
-    "schedule": "每星期五 晚上 7點0分~10點0分"
+    "schedule": "每星期五 晚上 7點0分~10點0分",
+    "location": "校本部 樂群樓305",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "停招"
   },
   {
     "id": "beitou_40c2d880f4bdef65c4b9fcf92b041521",
@@ -3731,11 +4615,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "美學與藝術-手工藝類",
+    "code": "152128",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 25,
-    "schedule": "每星期一 晚上 7點0分~10點0分"
+    "schedule": "每星期一 晚上 7點0分~10點0分",
+    "location": "校本部 樂群樓305",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "beitou_988d9db45a772d11fbc47959a565fe0c",
@@ -3752,11 +4641,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "美學與藝術-手工藝類",
+    "code": "152146",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 18,
-    "schedule": "每星期二 晚上 7點0分~10點0分"
+    "schedule": "每星期二 晚上 7點0分~10點0分",
+    "location": "北小 至善樓410A",
+    "address": "台北市北投區中央北路一段73號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "beitou_8360ba7fb9243e66cadc7372b7358688",
@@ -3773,11 +4667,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "美學與藝術-視覺藝術類",
+    "code": "152118",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 25,
-    "schedule": "每星期三 晚上 7點0分~10點0分"
+    "schedule": "每星期三 晚上 7點0分~10點0分",
+    "location": "北小 至善樓411A",
+    "address": "台北市北投區中央北路一段73號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "beitou_79660be1df10dd53f76e4e1560d4e70e",
@@ -3794,11 +4693,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "美學與藝術-音樂歌唱類",
+    "code": "152143",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 20,
-    "schedule": "每星期四 晚上 7點0分~10點0分"
+    "schedule": "每星期四 晚上 7點0分~10點0分",
+    "location": "校本部 樂群樓402",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "beitou_1598cd718809e7dd58d9eb68031a9ded",
@@ -3815,11 +4719,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "社會與文化",
+    "code": "152202",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 20,
-    "schedule": "每星期五 晚上 7點0分~10點0分"
+    "schedule": "每星期五 晚上 7點0分~10點0分",
+    "location": "校本部 樂群樓403",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "停招"
   },
   {
     "id": "beitou_741d465340650ff2320ed6dc8ba6d0fe",
@@ -3836,11 +4745,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "美學與藝術-手工藝類",
+    "code": "152145",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 20,
-    "schedule": "每星期一 晚上 7點0分~10點0分"
+    "schedule": "每星期一 晚上 7點0分~10點0分",
+    "location": "校本部 科學樓2F-理化教室1",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "停招"
   },
   {
     "id": "beitou_d04685a02829fce860413a20972dd2d3",
@@ -3857,11 +4771,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "美學與藝術-手工藝類",
+    "code": "152358",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期二 晚上 7點0分~10點0分"
+    "schedule": "每星期二 晚上 7點0分~10點0分",
+    "location": "校本部 樂群樓305",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "停招"
   },
   {
     "id": "beitou_4e7e6dc705e2cbb4f11f4f3f146767c1",
@@ -3878,11 +4797,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "語言文化",
+    "code": "152122",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 53,
-    "schedule": "每星期三 晚上 7點0分~10點0分"
+    "schedule": "每星期三 晚上 7點0分~10點0分",
+    "location": "校本部 樂群樓303",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "beitou_cd86cc733730c8431498e993bed98a0a",
@@ -3899,11 +4823,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "健康養生",
+    "code": "152317",
     "credits": 2,
     "fee": 2000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期四 晚上 7點0分~9點0分"
+    "schedule": "每星期四 晚上 7點0分~9點0分",
+    "location": "關中 關渡國中5樓美術教室",
+    "address": "台北市北投區知行路212號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "beitou_173088a01c66329541e64040f6b649dd",
@@ -3920,11 +4849,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "美學與藝術-表演藝術類",
+    "code": "152215",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期五 晚上 7點0分~10點0分"
+    "schedule": "每星期五 晚上 7點0分~10點0分",
+    "location": "校本部 工藝樓表藝教室",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "停招"
   },
   {
     "id": "beitou_ee62177c94eb623070f39e9d805be580",
@@ -3941,11 +4875,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "社會與文化",
+    "code": "152210",
     "credits": 2,
     "fee": 2000,
     "weeks": 18,
     "quota": 20,
-    "schedule": "每星期一 晚上 7點0分~9點0分"
+    "schedule": "每星期一 晚上 7點0分~9點0分",
+    "location": "校本部 樂群樓204",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "停招"
   },
   {
     "id": "beitou_a1531780a800d715549dec04b762caa2",
@@ -3962,11 +4901,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "美學與藝術-視覺藝術類",
+    "code": "152376",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 20,
-    "schedule": "每星期二 晚上 7點0分~10點0分"
+    "schedule": "每星期二 晚上 7點0分~10點0分",
+    "location": "北小 明德樓409A",
+    "address": "台北市北投區中央北路一段73號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "beitou_208012a9b476def38bb3b2cd4e88d6ff",
@@ -3983,11 +4927,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "美學與藝術-表演藝術類",
+    "code": "152127",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期三 晚上 7點0分~10點0分"
+    "schedule": "每星期三 晚上 7點0分~10點0分",
+    "location": "北小 至善樓表演藝術教室",
+    "address": "台北市北投區中央北路一段73號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "beitou_c42ce2ba612624f1988beabf5aae4d3c",
@@ -4004,11 +4953,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "健康養生",
+    "code": "152320",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期四 晚上 7點0分~10點0分"
+    "schedule": "每星期四 晚上 7點0分~10點0分",
+    "location": "校本部 樂群樓403",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "beitou_f09f975bb8fd8783349660862e3f23ac",
@@ -4025,11 +4979,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "美學與藝術-手工藝類",
+    "code": "152330",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期五 晚上 7點0分~10點0分"
+    "schedule": "每星期五 晚上 7點0分~10點0分",
+    "location": "校本部 樂群樓404",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "停招"
   },
   {
     "id": "beitou_ff58235990e592c740fc02d0fe9189eb",
@@ -4046,11 +5005,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "美學與藝術-視覺藝術類",
+    "code": "152361",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 21,
-    "schedule": "每星期一 晚上 7點0分~10點0分"
+    "schedule": "每星期一 晚上 7點0分~10點0分",
+    "location": "校本部 樂群樓302",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "beitou_170436119bda04c3653926f6ead2563d",
@@ -4067,11 +5031,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "美學與藝術-手工藝類",
+    "code": "152377",
     "credits": 2,
     "fee": 2000,
     "weeks": 18,
     "quota": 20,
-    "schedule": "每星期二 晚上 7點0分~9點0分"
+    "schedule": "每星期二 晚上 7點0分~9點0分",
+    "location": "北中 2樓世外陶園教室2樓世外陶園教室",
+    "address": "臺北市 11241 北投區溫泉路 62 號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "beitou_958721570c2d006b496a04dfd3fb5c9f",
@@ -4088,11 +5057,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "語言文化",
+    "code": "152140",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期三 晚上 7點0分~10點0分"
+    "schedule": "每星期三 晚上 7點0分~10點0分",
+    "location": "北小 至善樓410A",
+    "address": "台北市北投區中央北路一段73號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "beitou_e06139bcce8e3c641a8a7c2976f94570",
@@ -4109,11 +5083,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "自然與生態",
+    "code": "152321",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 20,
-    "schedule": "每星期四 晚上 7點0分~10點0分"
+    "schedule": "每星期四 晚上 7點0分~10點0分",
+    "location": "校本部 樂群樓305",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "beitou_b4c20092a7015cdd4194e9d3e61ef5e4",
@@ -4130,11 +5109,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "美學與藝術-視覺藝術類",
+    "code": "152360",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 20,
-    "schedule": "每星期五 晚上 7點0分~10點0分"
+    "schedule": "每星期五 晚上 7點0分~10點0分",
+    "location": "校本部 樂群樓303",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "beitou_c0e58a79d609bb27fa75d3b543f93fa8",
@@ -4151,11 +5135,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "美學與藝術-視覺藝術類",
+    "code": "152371",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 20,
-    "schedule": "每星期一 晚上 7點0分~10點0分"
+    "schedule": "每星期一 晚上 7點0分~10點0分",
+    "location": "校本部 樂群樓303",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "停招"
   },
   {
     "id": "beitou_d860bd7bd2981931358f8b9f8377e8c1",
@@ -4172,11 +5161,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "美學與藝術-表演藝術類",
+    "code": "152427",
     "credits": 2,
     "fee": 2000,
     "weeks": 18,
     "quota": 20,
-    "schedule": "每星期二 晚上 7點0分~9點0分"
+    "schedule": "每星期二 晚上 7點0分~9點0分",
+    "location": "北小 至善樓411A",
+    "address": "台北市北投區中央北路一段73號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "beitou_5817a9e15b95e21d66e73fdadbb40ec7",
@@ -4193,11 +5187,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "語言文化",
+    "code": "152154",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 25,
-    "schedule": "每星期三 晚上 7點0分~10點0分"
+    "schedule": "每星期三 晚上 7點0分~10點0分",
+    "location": "北小 明德樓406A",
+    "address": "台北市北投區中央北路一段73號",
+    "enrollmentStatus": "停招"
   },
   {
     "id": "beitou_d77b76219717a5e8541b88dddd9f4131",
@@ -4214,11 +5213,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "美學與藝術-視覺藝術類",
+    "code": "152380",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 18,
-    "schedule": "每星期四 晚上 7點0分~10點0分"
+    "schedule": "每星期四 晚上 7點0分~10點0分",
+    "location": "校本部 樂群樓302",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "beitou_44de8f86347dbd609a733d73b97fe486",
@@ -4235,11 +5239,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "美學與藝術-手工藝類",
+    "code": "152362",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 36,
-    "schedule": "每星期五 晚上 7點0分~10點0分"
+    "schedule": "每星期五 晚上 7點0分~10點0分",
+    "location": "校本部 樂群樓304",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "beitou_af3c4cb4af1afb3e47c7ecef009bdfa5",
@@ -4256,11 +5265,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "美學與藝術-視覺藝術類",
+    "code": "152372",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 20,
-    "schedule": "每星期一 晚上 7點0分~10點0分"
+    "schedule": "每星期一 晚上 7點0分~10點0分",
+    "location": "北小 至善樓411A",
+    "address": "台北市北投區中央北路一段73號",
+    "enrollmentStatus": "停招"
   },
   {
     "id": "beitou_28984fdeac6bdb690bc3b89e93fd6d1e",
@@ -4277,11 +5291,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "美學與藝術-音樂歌唱類",
+    "code": "152440",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 19,
-    "schedule": "每星期二 晚上 7點0分~10點0分"
+    "schedule": "每星期二 晚上 7點0分~10點0分",
+    "location": "校本部 樂群樓205",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "beitou_de5cf4b2a0c33ac48a9f6b9266755db4",
@@ -4298,11 +5317,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "生活百科",
+    "code": "152209",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 26,
-    "schedule": "每星期三 晚上 7點0分~10點0分"
+    "schedule": "每星期三 晚上 7點0分~10點0分",
+    "location": "校本部 樂群樓302",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "beitou_ddbd5491e8235dae0ef6563a52dbb04a",
@@ -4319,11 +5343,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "美學與藝術-音樂歌唱類",
+    "code": "152426",
     "credits": 2,
     "fee": 2000,
     "weeks": 18,
     "quota": 34,
-    "schedule": "每星期四 晚上 7點0分~9點0分"
+    "schedule": "每星期四 晚上 7點0分~9點0分",
+    "location": "北小 至善樓411A",
+    "address": "台北市北投區中央北路一段73號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "beitou_2d55896679089166f6d3ad9fbda704d6",
@@ -4340,11 +5369,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "美學與藝術-視覺藝術類",
+    "code": "152379",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 20,
-    "schedule": "每星期五 晚上 7點0分~10點0分"
+    "schedule": "每星期五 晚上 7點0分~10點0分",
+    "location": "北小 明德樓409A",
+    "address": "台北市北投區中央北路一段73號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "beitou_f8b3b8c4996c20421d438da9bc8714b2",
@@ -4361,11 +5395,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "美學與藝術-音樂歌唱類",
+    "code": "152430",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 40,
-    "schedule": "每星期一 晚上 7點0分~10點0分"
+    "schedule": "每星期一 晚上 7點0分~10點0分",
+    "location": "校本部 樂群樓405",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "beitou_de35fb94c105b41fc23cc8bd18e3be32",
@@ -4382,11 +5421,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "美學與藝術-音樂歌唱類",
+    "code": "152443",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期二 晚上 7點0分~10點0分"
+    "schedule": "每星期二 晚上 7點0分~10點0分",
+    "location": "校本部 樂群樓204",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "beitou_04143579eb868a0b9ef5069d138d2c55",
@@ -4403,11 +5447,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "社會與文化",
+    "code": "152211",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期三 晚上 7點0分~10點0分"
+    "schedule": "每星期三 晚上 7點0分~10點0分",
+    "location": "校本部 樂群樓402",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "停招"
   },
   {
     "id": "beitou_6663f286a912eb30060779a8049af62d",
@@ -4424,11 +5473,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "美學與藝術-音樂歌唱類",
+    "code": "152431",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 20,
-    "schedule": "每星期四 晚上 7點0分~10點0分"
+    "schedule": "每星期四 晚上 7點0分~10點0分",
+    "location": "校本部 樂群樓204",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "beitou_a3594a3566a185a00bc024da40cb2d45",
@@ -4445,11 +5499,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "美學與藝術-音樂歌唱類",
+    "code": "152428",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期五 晚上 7點0分~10點0分"
+    "schedule": "每星期五 晚上 7點0分~10點0分",
+    "location": "校本部 樂群樓402",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "beitou_9a1561b0e424df947eb55cf162edfef3",
@@ -4466,11 +5525,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "美學與藝術-音樂歌唱類",
+    "code": "152439",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 19,
-    "schedule": "每星期一 晚上 7點0分~10點0分"
+    "schedule": "每星期一 晚上 7點0分~10點0分",
+    "location": "北小 明德樓409A",
+    "address": "台北市北投區中央北路一段73號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "beitou_96cbe56b64d098d2a5aa2b3ed64abfdb",
@@ -4487,11 +5551,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "美學與藝術-音樂歌唱類",
+    "code": "152444",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 20,
-    "schedule": "每星期二 晚上 7點0分~10點0分"
+    "schedule": "每星期二 晚上 7點0分~10點0分",
+    "location": "校本部 樂群樓405",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "beitou_fb23c7e7bb49a02a0362d758a1f2ac16",
@@ -4508,11 +5577,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "自然與生態",
+    "code": "152318",
     "credits": 2,
     "fee": 2000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期三 晚上 7點0分~9點0分"
+    "schedule": "每星期三 晚上 7點0分~9點0分",
+    "location": "校本部 樂群樓403",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "停招"
   },
   {
     "id": "beitou_9e8cc2b1d9f8eb25ddc23d743a2ec986",
@@ -4529,11 +5603,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "美學與藝術-音樂歌唱類",
+    "code": "152433",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 20,
-    "schedule": "每星期四 晚上 7點0分~10點0分"
+    "schedule": "每星期四 晚上 7點0分~10點0分",
+    "location": "校本部 樂群樓105",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "beitou_447de280575ebf50a45dc3caf0c3b929",
@@ -4550,11 +5629,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "美學與藝術-音樂歌唱類",
+    "code": "152437",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 20,
-    "schedule": "每星期五 晚上 7點0分~10點0分"
+    "schedule": "每星期五 晚上 7點0分~10點0分",
+    "location": "校本部 樂群樓302",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "beitou_0c5f774354e6843728b894ab5e15f5c5",
@@ -4571,11 +5655,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "美學與藝術-音樂歌唱類",
+    "code": "152441",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 20,
-    "schedule": "每星期一 晚上 7點0分~10點0分"
+    "schedule": "每星期一 晚上 7點0分~10點0分",
+    "location": "校本部 樂群樓205",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "停招"
   },
   {
     "id": "beitou_36c2d0787110dcc88f324ed941704cba",
@@ -4592,11 +5681,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "美學與藝術-音樂歌唱類",
+    "code": "152450",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 24,
-    "schedule": "每星期二 晚上 7點0分~10點0分"
+    "schedule": "每星期二 晚上 7點0分~10點0分",
+    "location": "校本部 樂群樓105",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "停招"
   },
   {
     "id": "beitou_f1f6d1538660eb32f741b91d730b04e1",
@@ -4613,11 +5707,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "自然與生態",
+    "code": "152319",
     "credits": 2,
     "fee": 2000,
     "weeks": 18,
     "quota": 25,
-    "schedule": "每星期三 晚上 7點0分~9點0分"
+    "schedule": "每星期三 晚上 7點0分~9點0分",
+    "location": "凱達格蘭文化館 7F701",
+    "address": "臺北市北投區中山路3-1號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "beitou_eb7a803982393aaac71e7906ec245512",
@@ -4634,11 +5733,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "美學與藝術-音樂歌唱類",
+    "code": "152436",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 31,
-    "schedule": "每星期四 晚上 7點0分~10點0分"
+    "schedule": "每星期四 晚上 7點0分~10點0分",
+    "location": "校本部 樂群樓405",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "beitou_93df5690530a0c5006d3b932333bbb26",
@@ -4655,11 +5759,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "美學與藝術-音樂歌唱類",
+    "code": "152442",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 25,
-    "schedule": "每星期五 晚上 7點0分~10點0分"
+    "schedule": "每星期五 晚上 7點0分~10點0分",
+    "location": "校本部 樂群樓405",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "beitou_f3abaf63a24fa0e468a0d791389fa1bd",
@@ -4676,11 +5785,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "美學與藝術-表演藝術類",
+    "code": "152449",
     "credits": 2,
     "fee": 2000,
     "weeks": 18,
     "quota": 25,
-    "schedule": "每星期一 晚上 7點0分~9點0分"
+    "schedule": "每星期一 晚上 7點0分~9點0分",
+    "location": "關中 關渡國中5樓韻律教室",
+    "address": "台北市北投區知行路212號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "beitou_065148363fb50c52d6c6cce70df61213",
@@ -4697,11 +5811,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "美學與藝術-音樂歌唱類",
+    "code": "152452",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 20,
-    "schedule": "每星期二 晚上 7點0分~10點0分"
+    "schedule": "每星期二 晚上 7點0分~10點0分",
+    "location": "校本部 樂群樓403",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "beitou_d8b96ff4c4265d18a947d73abcea5fad",
@@ -4718,11 +5837,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "美學與藝術-手工藝類",
+    "code": "152359",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 20,
-    "schedule": "每星期三 晚上 7點0分~10點0分"
+    "schedule": "每星期三 晚上 7點0分~10點0分",
+    "location": "校本部 樂群樓305",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "beitou_133ce2bc6bb7bce8b3e1f50eeff76d4b",
@@ -4739,11 +5863,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "美學與藝術-音樂歌唱類",
+    "code": "152438",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 18,
-    "schedule": "每星期四 晚上 7點0分~10點0分"
+    "schedule": "每星期四 晚上 7點0分~10點0分",
+    "location": "北小 明德樓406A",
+    "address": "台北市北投區中央北路一段73號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "beitou_f0073d6735eebb0b2181a01e96a3baf1",
@@ -4760,11 +5889,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "健康養生",
+    "code": "152621",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期五 晚上 7點0分~10點0分"
+    "schedule": "每星期五 晚上 7點0分~10點0分",
+    "location": "校本部 樂群樓502",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "beitou_89225c486197cf214d2e71c9a68a7bfe",
@@ -4781,11 +5915,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "健康養生",
+    "code": "152615",
     "credits": 2,
     "fee": 2000,
     "weeks": 18,
     "quota": 35,
-    "schedule": "每星期一 晚上 7點0分~9點0分"
+    "schedule": "每星期一 晚上 7點0分~9點0分",
+    "location": "北中 8樓表演藝術教室8樓表演藝術教室",
+    "address": "臺北市 11241 北投區溫泉路 62 號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "beitou_ae27c70ac94ca3dc88c5546f143a621d",
@@ -4802,11 +5941,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "健康養生",
+    "code": "152613",
     "credits": 2,
     "fee": 2000,
     "weeks": 18,
     "quota": 25,
-    "schedule": "每星期二 晚上 7點0分~9點0分"
+    "schedule": "每星期二 晚上 7點0分~9點0分",
+    "location": "北中 8樓表演藝術教室8樓表演藝術教室",
+    "address": "臺北市 11241 北投區溫泉路 62 號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "beitou_5a30cdd3cd95e8ea05dc4a3bb331f9e5",
@@ -4823,11 +5967,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "美學與藝術-音樂歌唱類",
+    "code": "152429",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 40,
-    "schedule": "每星期三 晚上 7點0分~10點0分"
+    "schedule": "每星期三 晚上 7點0分~10點0分",
+    "location": "校本部 樂群樓405",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "beitou_00ae42c52e7ec969c4bdd1dc97f95298",
@@ -4844,11 +5993,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "美學與藝術-表演藝術類",
+    "code": "152451",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 23,
-    "schedule": "每星期四 晚上 7點0分~10點0分"
+    "schedule": "每星期四 晚上 7點0分~10點0分",
+    "location": "校本部 樂群樓502",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "beitou_6c4cbf40abc3c17125a073245746002f",
@@ -4865,11 +6019,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "美學與藝術-表演藝術類",
+    "code": "152623",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 20,
-    "schedule": "每星期五 晚上 7點0分~10點0分"
+    "schedule": "每星期五 晚上 7點0分~10點0分",
+    "location": "北小 至善樓表演藝術教室",
+    "address": "台北市北投區中央北路一段73號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "beitou_e738496574f6660a3b4cd7dab2344370",
@@ -4886,11 +6045,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "美學與藝術-表演藝術類",
+    "code": "152622",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 22,
-    "schedule": "每星期一 晚上 7點0分~10點0分"
+    "schedule": "每星期一 晚上 7點0分~10點0分",
+    "location": "校本部 樂群樓503",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "beitou_2c7a12df66003015e2ec948289c00e81",
@@ -4907,11 +6071,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "美學與藝術-表演藝術類",
+    "code": "152619",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 50,
-    "schedule": "每星期二 晚上 7點0分~10點0分"
+    "schedule": "每星期二 晚上 7點0分~10點0分",
+    "location": "校本部 樂群樓503",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "beitou_debdd2e9df6259232d2b5e61c0fe304a",
@@ -4928,11 +6097,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "美學與藝術-表演藝術類",
+    "code": "152432",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 50,
-    "schedule": "每星期三 晚上 7點0分~10點0分"
+    "schedule": "每星期三 晚上 7點0分~10點0分",
+    "location": "校本部 樂群樓503",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "beitou_99e0c1cd9e693016d1d8387ba18dfc1b",
@@ -4949,11 +6123,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "健康養生",
+    "code": "152614",
     "credits": 2,
     "fee": 2000,
     "weeks": 18,
     "quota": 40,
-    "schedule": "每星期四 晚上 7點0分~9點0分"
+    "schedule": "每星期四 晚上 7點0分~9點0分",
+    "location": "北中 6樓知動訓練室6知動訓練室",
+    "address": "臺北市 11241 北投區溫泉路 62 號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "beitou_07965d5c12ba0624f1431903c126c4b1",
@@ -4970,11 +6149,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "健康養生",
+    "code": "152708",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期五 晚上 7點0分~10點0分"
+    "schedule": "每星期五 晚上 7點0分~10點0分",
+    "location": "校本部 樂群樓503",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "beitou_dc048f67efba42ebada01c7f055a010a",
@@ -4991,11 +6175,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "健康養生",
+    "code": "152631",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 24,
-    "schedule": "每星期一 晚上 7點0分~10點0分"
+    "schedule": "每星期一 晚上 7點0分~10點0分",
+    "location": "北小 至善樓表演藝術教室",
+    "address": "台北市北投區中央北路一段73號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "beitou_4b3c7c6ea5064f20fd63282031b9287b",
@@ -5012,11 +6201,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "健康養生",
+    "code": "152624",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期二 晚上 7點0分~10點0分"
+    "schedule": "每星期二 晚上 7點0分~10點0分",
+    "location": "北小 至善樓表演藝術教室",
+    "address": "台北市北投區中央北路一段73號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "beitou_fc4e141e5489a79c6d059ebd49da7dfc",
@@ -5025,7 +6219,7 @@
     "name": "快樂學唱卡拉OK-A",
     "teacher": "陳郁婷",
     "semester": "115-秋季班",
-    "area": "中心",
+    "area": "校本",
     "startDate": "2026-09-02",
     "dayOfWeek": 3,
     "timeSlot": "evening",
@@ -5033,11 +6227,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "美學與藝術-音樂歌唱類",
+    "code": "152435",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 31,
-    "schedule": "每星期三 晚上 7點0分~10點0分"
+    "schedule": "每星期三 晚上 7點0分~10點0分",
+    "location": "校本部 樂群樓204",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "beitou_2fefffcd8a437c1d292251e4b9d095b4",
@@ -5054,11 +6253,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "美學與藝術-表演藝術類",
+    "code": "152616",
     "credits": 2,
     "fee": 2000,
     "weeks": 18,
     "quota": 25,
-    "schedule": "每星期四 晚上 7點0分~9點0分"
+    "schedule": "每星期四 晚上 7點0分~9點0分",
+    "location": "北中 8樓表演藝術教室8樓表演藝術教室",
+    "address": "臺北市 11241 北投區溫泉路 62 號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "beitou_fc5ea465d46b0c2a9c278828e1fea60b",
@@ -5075,11 +6279,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "健康養生",
+    "code": "152707",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期一 晚上 7點0分~10點0分"
+    "schedule": "每星期一 晚上 7點0分~10點0分",
+    "location": "校本部 樂群樓502",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "beitou_c61396a3633f8b34c0560d595167834d",
@@ -5096,11 +6305,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "健康養生",
+    "code": "152704",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 24,
-    "schedule": "每星期二 晚上 7點0分~10點0分"
+    "schedule": "每星期二 晚上 7點0分~10點0分",
+    "location": "校本部 樂群樓304",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "停招"
   },
   {
     "id": "beitou_28a6365537e030cdf105fdcdf7f87c9c",
@@ -5117,11 +6331,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "美學與藝術-音樂歌唱類",
+    "code": "152448",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 20,
-    "schedule": "每星期三 晚上 7點0分~10點0分"
+    "schedule": "每星期三 晚上 7點0分~10點0分",
+    "location": "校本部 樂群樓205",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "停招"
   },
   {
     "id": "beitou_3df997937b19879e8e3381d6783e06f3",
@@ -5138,11 +6357,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "健康養生",
+    "code": "152618",
     "credits": 2,
     "fee": 2000,
     "weeks": 18,
     "quota": 20,
-    "schedule": "每星期四 晚上 7點0分~9點0分"
+    "schedule": "每星期四 晚上 7點0分~9點0分",
+    "location": "關中 關渡國中5樓韻律教室",
+    "address": "台北市北投區知行路212號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "beitou_442fcb229e4d5c5773b02e191e07d0cd",
@@ -5159,11 +6383,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "社會與文化",
+    "code": "152821",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期一 晚上 7點0分~10點0分"
+    "schedule": "每星期一 晚上 7點0分~10點0分",
+    "location": "校本部 樂群樓304",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "停招"
   },
   {
     "id": "beitou_8449475cfa65d49faea863461118b1ee",
@@ -5180,11 +6409,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "健康養生",
+    "code": "152710",
     "credits": 2,
     "fee": 2000,
     "weeks": 18,
     "quota": 25,
-    "schedule": "每星期二 晚上 7點0分~9點0分"
+    "schedule": "每星期二 晚上 7點0分~9點0分",
+    "location": "北中 6樓知動訓練室6知動訓練室",
+    "address": "臺北市 11241 北投區溫泉路 62 號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "beitou_dcc3d01ef5a02493229ab9a1325b7895",
@@ -5201,11 +6435,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "健康養生",
+    "code": "152617",
     "credits": 2,
     "fee": 2000,
     "weeks": 18,
     "quota": 22,
-    "schedule": "每星期三 晚上 7點0分~9點0分"
+    "schedule": "每星期三 晚上 7點0分~9點0分",
+    "location": "北中 8樓表演藝術教室8樓表演藝術教室",
+    "address": "臺北市 11241 北投區溫泉路 62 號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "beitou_9789ffd0a74b070c90980012e4f51668",
@@ -5222,11 +6461,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "健康養生",
+    "code": "152625",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期四 晚上 7點0分~10點0分"
+    "schedule": "每星期四 晚上 7點0分~10點0分",
+    "location": "北小 至善樓表演藝術教室",
+    "address": "台北市北投區中央北路一段73號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "beitou_f9f8af4a87f443cf5549ea2d4c437cfc",
@@ -5243,11 +6487,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "健康養生",
+    "code": "152911",
     "credits": 1,
     "fee": 1000,
     "weeks": 18,
     "quota": 18,
-    "schedule": "每星期一 晚上 7點0分~10點0分"
+    "schedule": "每星期一 晚上 7點0分~10點0分",
+    "location": "校本部 樂群樓104",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "beitou_ad62d6fee1c1137bc369c164af43858b",
@@ -5264,11 +6513,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "美學與藝術-手工藝類",
+    "code": "152825",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 20,
-    "schedule": "每星期二 晚上 7點0分~10點0分"
+    "schedule": "每星期二 晚上 7點0分~10點0分",
+    "location": "校本部 樂群樓301",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "beitou_a6d7e3b7c1c97ce6d45a55a1fbf84c4b",
@@ -5285,11 +6539,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "健康養生",
+    "code": "152620",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期三 晚上 7點0分~10點0分"
+    "schedule": "每星期三 晚上 7點0分~10點0分",
+    "location": "校本部 工藝樓表藝教室",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "beitou_e0c2d56af0297806deea135b7929271e",
@@ -5306,11 +6565,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "美學與藝術-表演藝術類",
+    "code": "152706",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期四 晚上 7點0分~10點0分"
+    "schedule": "每星期四 晚上 7點0分~10點0分",
+    "location": "校本部 樂群樓503",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "beitou_a26cbaa57389009c2516ac99301f7093",
@@ -5327,11 +6591,16 @@
     "isMixed": false,
     "status": "full",
     "imageUrl": "",
+    "category": "健康養生",
+    "code": "152705",
     "credits": 2,
     "fee": 2000,
     "weeks": 18,
     "quota": 25,
-    "schedule": "每星期三 晚上 7點0分~9點0分"
+    "schedule": "每星期三 晚上 7點0分~9點0分",
+    "location": "北中 6樓知動訓練室6知動訓練室",
+    "address": "臺北市 11241 北投區溫泉路 62 號",
+    "enrollmentStatus": "額滿"
   },
   {
     "id": "beitou_f6d99a70f09509dcf067e4a17aeebbd9",
@@ -5348,11 +6617,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "美學與藝術-表演藝術類",
+    "code": "152812",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 20,
-    "schedule": "每星期四 晚上 7點0分~10點0分"
+    "schedule": "每星期四 晚上 7點0分~10點0分",
+    "location": "北小 明德樓409A",
+    "address": "台北市北投區中央北路一段73號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "beitou_3504f9ace194ddde89a8a9386cfe8a40",
@@ -5369,11 +6643,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "健康養生",
+    "code": "152711",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期三 晚上 7點0分~10點0分"
+    "schedule": "每星期三 晚上 7點0分~10點0分",
+    "location": "校本部 樂群樓502",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "beitou_bb3dd691fe56bc1bf1bb7c03b3f6c9a8",
@@ -5390,11 +6669,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "健康養生",
+    "code": "152813",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 20,
-    "schedule": "每星期四 晚上 7點0分~10點0分"
+    "schedule": "每星期四 晚上 7點0分~10點0分",
+    "location": "校本部 樂群樓304",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "停招"
   },
   {
     "id": "beitou_5928a959f9fc5fa59316bd32c45512f2",
@@ -5411,11 +6695,16 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "社會與文化",
+    "code": "152811",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 30,
-    "schedule": "每星期三 晚上 7點0分~10點0分"
+    "schedule": "每星期三 晚上 7點0分~10點0分",
+    "location": "校本部 樂群樓304",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "招生中"
   },
   {
     "id": "beitou_935d039e3c48a185765c8cfe9ccd93ae",
@@ -5432,10 +6721,15 @@
     "isMixed": false,
     "status": "open",
     "imageUrl": "",
+    "category": "健康養生",
+    "code": "152908",
     "credits": 3,
     "fee": 3000,
     "weeks": 18,
     "quota": 20,
-    "schedule": "每星期四 晚上 7點0分~10點0分"
+    "schedule": "每星期四 晚上 7點0分~10點0分",
+    "location": "校本部 樂群樓104",
+    "address": "臺北市北投區中山路5-12號",
+    "enrollmentStatus": "停招"
   }
 ]

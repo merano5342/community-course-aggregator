@@ -34,7 +34,7 @@ export function AboutPage() {
   }));
 
   return (
-    <PageContainer width="narrow" gap="xl">
+    <PageContainer gap="xl">
       {/* Hero */}
       <div>
         <h1 style={{ margin: '0 0 var(--space-2)', fontSize: 'var(--text-2xl)', fontWeight: 'var(--weight-bold)' }}>

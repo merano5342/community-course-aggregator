@@ -23,6 +23,8 @@ from urllib.parse import unquote
 
 from bs4 import BeautifulSoup
 
+from parser.frog import normalize_category
+
 _DAY_MAP = {'日': 0, '一': 1, '二': 2, '三': 3, '四': 4, '五': 5, '六': 6}
 _WEEK_LINE_RE = re.compile(r'^第[一二三四五六七八九十百\d]+週$')
 
@@ -134,9 +136,41 @@ def _section(lines: list[str], label: str, stop_prefixes: tuple[str, ...]) -> li
 _HEADINGS = ('📂', '📍', '📸', '📖', '🎯', '📝', '✅', '👥', '🛠', '📚', '👂', '💰', '👨‍🏫', '💬', '❓', '🗂', '📅', '🕒')
 
 
+# Bump when parse_detail_page gains fields; older records get re-scraped (output.find_new_hashes).
+DETAIL_VERSION = 2
+
+# (emoji heading on the page, label shown in our UI) per section, mirroring frog's section names
+_SECTION_MAP: list[tuple[str, list[tuple[str, str]]]] = [
+    ('課前資訊', [
+        ('👥 這門課適合誰', '這門課適合誰'),
+        ('🛠 需要準備的工具', '需要準備的工具/軟體'),
+        ('📝 上課會用甚麼方式進行', '上課會用甚麼方式進行呢?'),
+        ('✅ 評量方式', '評量方式'),
+    ]),
+    ('課程簡介', [
+        ('📖 課程理念', '課程理念'),
+        ('🎯 課程目標', '課程目標'),
+        ('📚 參考書目', '參考書目'),
+        ('👂 是否接受旁聽', '是否接受旁聽'),
+    ]),
+]
+
+
+def _label_value_pairs(lines: list[str]) -> list[dict]:
+    """['學分費：', '0 元', '保證金：', '500 元'] → [{label: 學分費, value: 0 元}, …]."""
+    items: list[dict] = []
+    for ln in lines:
+        head = ln.lstrip('🔥 ').strip()
+        if head.endswith('：') or head == '折扣後只需':
+            items.append({'label': head.rstrip('：'), 'value': ''})
+        elif items:
+            items[-1]['value'] = '\n'.join(filter(None, [items[-1]['value'], ln]))
+    return [it for it in items if it['value']]
+
+
 def parse_detail_page(html: str) -> dict:
     lines = _lines(html)
-    out: dict = {'code': ''}
+    out: dict = {'code': '', 'detail_version': DETAIL_VERSION}
 
     title = next((ln for ln in lines if re.match(r'^\d{3}-\S+班 - ', ln)), '')
     code_m = re.match(r'^\S+ - ([A-Z0-9]+)', title)
@@ -145,33 +179,59 @@ def parse_detail_page(html: str) -> dict:
 
     category = _section(lines, '📂 類別', _HEADINGS)
     if category:
-        out['category'] = category[0]
+        out['category'] = normalize_category(category[0])
 
     location = _section(lines, '📍 地點', _HEADINGS)
     if location:
         out['location'] = location[0].replace(' ‧ ', ' ')
+        if len(location) > 1:
+            out['address'] = location[1].replace('🔗', '').strip()
 
-    desc_parts = [
-        '\n'.join(_section(lines, label, _HEADINGS))[:300]
-        for label in ('📖 課程理念', '🎯 課程目標')
-    ]
-    desc = '\n'.join(p for p in desc_parts if len(p) > 10)
+    status = _section(lines, '🗂 狀態', _HEADINGS)
+    if status:
+        out['enrollment_status'] = status[0]
+
+    sections: list[dict] = []
+    for title_, fields in _SECTION_MAP:
+        items = []
+        for heading, label in fields:
+            value = '\n'.join(_section(lines, heading, _HEADINGS))
+            if value and value not in ('無', '尚無資料'):
+                items.append({'label': label, 'value': value})
+        if items:
+            sections.append({'title': title_, 'items': items})
+
+    fee_items = _label_value_pairs(_section(lines, '💰 課程相關費用', _HEADINGS))
+    if fee_items:
+        sections.append({'title': '課程相關費用', 'items': fee_items})
+
+    bio_lines = _section(lines, '👨‍🏫 講師介紹', _HEADINGS)
+    if bio_lines:
+        teacher_items = [{'label': '講師', 'value': bio_lines[0]}]
+        current = None
+        for ln in bio_lines[1:]:
+            if ln in ('現職', '簡介'):
+                current = {'label': ln, 'value': ''}
+                teacher_items.append(current)
+            elif current and ln not in ('授課講師', '👩‍🏫'):
+                current['value'] = '\n'.join(filter(None, [current['value'], ln]))
+        sections.append({'title': '講師介紹', 'items': [it for it in teacher_items if it['value']]})
+        out['teacher_bio'] = '\n'.join(
+            f"{it['label']}：{it['value']}" for it in teacher_items[1:] if it['value']
+        )[:500]
+
+    if sections:
+        out['info_sections'] = sections
+
+    flat = {it['label']: it['value'] for sec in sections for it in sec['items']}
+    desc = '\n'.join(flat[k] for k in ('課程理念', '課程目標') if flat.get(k))
     if desc:
         out['description'] = desc
-
-    audience = _section(lines, '👥 這門課適合誰', _HEADINGS)
-    if audience:
-        out['target_audience'] = '\n'.join(audience)
-
-    fee_block = '\n'.join(_section(lines, '💰 課程相關費用', _HEADINGS))
-    fee_m = re.search(r'學分費：\s*(\d[\d,]*)\s*元', fee_block)
+    if flat.get('這門課適合誰'):
+        out['target_audience'] = flat['這門課適合誰']
+    fee_m = re.search(r'(\d[\d,]*)\s*元', flat.get('學分費', ''))
     if fee_m:
         out['fee'] = int(fee_m.group(1).replace(',', ''))
-
-    bio = _section(lines, '👨‍🏫 講師介紹', _HEADINGS)
-    if bio:
-        text = '\n'.join(ln for ln in bio if ln not in ('授課講師', '👩‍🏫', '現職', '簡介'))
-        out['teacher_bio'] = text[:500]
 
     outline_lines = _section(lines, '📖 課程大綱', ('❓',))
     outline: list[dict] = []

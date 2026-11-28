@@ -104,7 +104,7 @@ export function CourseListPage() {
     }}>
       {/* Search bar + mobile filter toggle */}
       <div style={{
-        position: 'sticky', top: 'calc(var(--header-height) - 20px)', zIndex: 5,
+        position: 'sticky', top: 'var(--header-height)', zIndex: 5,
         background: 'var(--color-surface-bg)',
         paddingTop: 'var(--space-3)', paddingBottom: 'var(--space-3)',
       }}>
@@ -192,9 +192,9 @@ export function CourseListPage() {
         {!isMobile && (
           <div style={{
             position: 'sticky',
-            top: 'calc(var(--header-height) + 136px)',
+            top: 'calc(var(--header-height) + 160px)' /* below the sticky search + semester bar */,
             alignSelf: 'flex-start',
-            maxHeight: 'calc(100vh - var(--header-height) - 136px - var(--space-6))',
+            maxHeight: 'calc(100dvh - var(--header-height) - 160px - var(--space-4) - var(--bottom-bars-height, 0px))',
             overflowY: 'auto',
             flexShrink: 0,
           }}>

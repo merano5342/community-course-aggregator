@@ -3,11 +3,8 @@ import { useCompareStore } from '@/stores/useCompareStore';
 import { useCourses } from '@/hooks/useCourses';
 import { useIsMobile } from '@/hooks/useIsMobile';
 
-interface CompareBarProps {
-  bottomOffset?: number;
-}
-
-export function CompareBar({ bottomOffset = 0 }: CompareBarProps) {
+/** Bottom bar listing the courses picked for comparison. Layout places it as a flex row (not fixed). */
+export function CompareBar() {
   const navigate = useNavigate();
   const isMobile = useIsMobile();
   const { ids, clear } = useCompareStore();
@@ -19,11 +16,10 @@ export function CompareBar({ bottomOffset = 0 }: CompareBarProps) {
 
   return (
     <div style={{
-      position: 'fixed', bottom: bottomOffset, left: isMobile ? 0 : 'var(--sidebar-width)', right: 0,
-      zIndex: 200,
+      flexShrink: 0,
       background: 'var(--color-dark)',
       borderTop: 'var(--border-on-dark)',
-      padding: '0 var(--space-6)',
+      padding: isMobile ? '0 var(--space-4)' : '0 var(--space-6)',
       height: 64,
       display: 'flex', alignItems: 'center', gap: 'var(--space-4)',
     }}>
