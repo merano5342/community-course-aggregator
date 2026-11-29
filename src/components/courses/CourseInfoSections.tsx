@@ -1,12 +1,13 @@
 import type { CourseInfoSection } from '@/types/course';
+import { cn } from '@/lib/utils';
 
 const URL_RE = /(https?:\/\/[^\s]+)/g;
 
-/** Renders a value with line breaks kept and bare URLs turned into links. */
-function InfoValue({ value }: { value: string }) {
+/** Text with line breaks kept and bare URLs turned into links. */
+export function RichText({ value }: { value: string }) {
   const parts = value.split(URL_RE);
   return (
-    <dd className="m-0 text-(length:--text-sm) leading-(--leading-loose) break-words whitespace-pre-line text-(--color-text-primary)">
+    <>
       {parts.map((part, i) =>
         i % 2 === 1 ? (
           <a
@@ -22,32 +23,50 @@ function InfoValue({ value }: { value: string }) {
           part
         ),
       )}
-    </dd>
+    </>
+  );
+}
+
+/** Card shell shared by every block on the course page, with an h2 title. */
+export function DetailCard({
+  title, id, children, className,
+}: {
+  title: string;
+  id?: string;
+  children: React.ReactNode;
+  className?: string;
+}) {
+  return (
+    <section id={id} className={cn('scroll-mt-(--header-height) rounded-(--radius-lg) border border-black/6 bg-(--color-white)', className)}>
+      <h2 className="m-0 border-b border-black/6 px-5 py-3 text-(length:--text-base) font-semibold text-(--color-text-primary)">
+        {title}
+      </h2>
+      {children}
+    </section>
   );
 }
 
 /**
- * Every labelled block the school publishes for a course (課前資訊 / 課程簡介 / 課程相關費用 /
- * 講師介紹), shown as-is so details like 雜費、保證金、材料費 aren't lost.
+ * One labelled block the school publishes for a course (課前資訊 / 課程簡介 / 課程相關費用 / 講師介紹),
+ * shown as-is so details like 雜費、保證金、材料費 aren't lost. Label and value sit side by side
+ * from md up, stacked on phones.
  */
-export function CourseInfoSections({ sections }: { sections: CourseInfoSection[] }) {
+export function InfoSectionCard({ section, id }: { section: CourseInfoSection; id?: string }) {
   return (
-    <div className="flex flex-col gap-(--space-5)">
-      {sections.map((section) => (
-        <section key={section.title}>
-          <h3 className="m-0 mb-(--space-2) text-(length:--text-sm) font-semibold text-(--color-text-secondary)">
-            {section.title}
-          </h3>
-          <dl className="m-0 flex flex-col divide-y divide-black/5 rounded-(--radius-lg) bg-(--color-surface-card)">
-            {section.items.map((item, i) => (
-              <div key={`${item.label}-${i}`} className="flex flex-col gap-1 px-(--space-4) py-(--space-3)">
-                <dt className="text-(length:--text-xs) font-semibold text-(--color-text-muted)">{item.label}</dt>
-                <InfoValue value={item.value} />
-              </div>
-            ))}
-          </dl>
-        </section>
-      ))}
-    </div>
+    <DetailCard title={section.title} id={id}>
+      <dl className="m-0 divide-y divide-black/5">
+        {section.items.map((item, i) => (
+          <div
+            key={`${item.label}-${i}`}
+            className="flex flex-col gap-1 px-5 py-3 md:grid md:grid-cols-[9rem_1fr] md:gap-4"
+          >
+            <dt className="text-(length:--text-sm) font-medium text-(--color-text-secondary)">{item.label}</dt>
+            <dd className="m-0 text-(length:--text-base) leading-(--leading-loose) break-words whitespace-pre-line text-(--color-text-primary)">
+              <RichText value={item.value} />
+            </dd>
+          </div>
+        ))}
+      </dl>
+    </DetailCard>
   );
 }

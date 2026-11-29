@@ -1,10 +1,7 @@
-import { useState } from 'react';
-import { Link } from 'react-router-dom';
+import { Link, useNavigate } from 'react-router-dom';
 import type { Course, TimeSlot } from '@/types/course';
 import { useFavoritesStore } from '@/stores/useFavoritesStore';
-import { useCompareStore } from '@/stores/useCompareStore';
 import { useCourses } from '@/hooks/useCourses';
-import { CourseDetailModal } from '@/components/courses/CourseDetailModal';
 import { PageContainer } from '@/components/layout/PageContainer';
 import { getSchoolInfo, DAY_LABELS, TIME_SLOT_LABELS, detectConflicts } from '@/lib/courseUtils';
 
@@ -13,9 +10,8 @@ const DAYS = [0, 1, 2, 3, 4, 5, 6];
 
 export function SchedulePage() {
   const favorites = useFavoritesStore();
-  const compare = useCompareStore();
   const { courses: allCourses } = useCourses();
-  const [selectedCourse, setSelectedCourse] = useState<Course | null>(null);
+  const navigate = useNavigate();
 
   const favCourses = favorites.ids
     .map((id) => allCourses.find((c) => c.id === id))
@@ -164,7 +160,7 @@ export function SchedulePage() {
                     return (
                       <button
                         key={course.id}
-                        onClick={() => setSelectedCourse(course)}
+                        onClick={() => navigate(`/courses/${course.id}`)}
                         title={`${course.name}（${school.name}）`}
                         style={{
                           display: 'block', width: '100%', textAlign: 'left',
@@ -216,17 +212,6 @@ export function SchedulePage() {
         )}
       </div>
 
-      {selectedCourse && (
-        <CourseDetailModal
-          course={selectedCourse}
-          isFavorite={favorites.has(selectedCourse.id)}
-          isInCompare={compare.has(selectedCourse.id)}
-          isCompareFull={compare.isFull()}
-          onClose={() => setSelectedCourse(null)}
-          onToggleFavorite={favorites.toggle}
-          onToggleCompare={(id) => compare.toggle(id)}
-        />
-      )}
     </PageContainer>
   );
 }

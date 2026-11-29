@@ -17,12 +17,15 @@ export const useFilterStore = create<FilterStore>()(
     }),
     {
       name: 'cca_filters',
-      // v1 replaced `excludeSpring` with `hideEnded`; fill in any fields missing from older saves.
-      version: 1,
-      migrate: (persisted) => {
+      // v1 replaced `excludeSpring` with `hideEnded`.
+      // v2 made 全部時段 the default (was 晚上 only), so drop the old implicit evening-only default.
+      // Fields missing from older saves are filled from DEFAULT_FILTERS.
+      version: 2,
+      migrate: (persisted, version) => {
         const old = (persisted as { filters?: Partial<FilterState> & { excludeSpring?: boolean } } | undefined)?.filters ?? {};
         const { excludeSpring: _dropped, ...rest } = old;
         void _dropped;
+        if (version < 2 && rest.timeSlots?.length === 1 && rest.timeSlots[0] === 'evening') rest.timeSlots = [];
         return { filters: { ...DEFAULT_FILTERS, ...rest } } as FilterStore;
       },
     }

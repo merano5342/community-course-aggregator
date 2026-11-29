@@ -1,4 +1,5 @@
-import { NavLink, Outlet, useLocation } from 'react-router-dom';
+import { useLayoutEffect, useRef } from 'react';
+import { NavLink, Outlet, useLocation, useNavigationType } from 'react-router-dom';
 import { Header } from '@/components/layout/Header';
 import { CompareBar } from '@/components/courses/CompareBar';
 import { useFavoritesStore } from '@/stores/useFavoritesStore';
@@ -31,12 +32,28 @@ const MOBILE_NAV: { id: MobileNavId; to: string; label: string; icon: React.Reac
   },
 ];
 
+/** Scroll offset of the page area per history entry, so Back returns to where you were. */
+const scrollPositions = new Map<string, number>();
+
 export function Layout() {
   const location = useLocation();
+  const navigationType = useNavigationType();
+  const scrollRef = useRef<HTMLDivElement>(null);
   const isMobile = useIsMobile();
   const favCount = useFavoritesStore((s) => s.ids.length);
   const compareCount = useCompareStore((s) => s.ids.length);
   const showCompareBar = compareCount > 0 && location.pathname !== '/compare';
+
+  // The page scrolls inside our own container (not window), so the browser can't restore it:
+  // new pages start at the top, Back/Forward return to the saved offset.
+  useLayoutEffect(() => {
+    const el = scrollRef.current;
+    if (!el) return;
+    el.scrollTop = navigationType === 'POP' ? (scrollPositions.get(location.key) ?? 0) : 0;
+    const onScroll = () => scrollPositions.set(location.key, el.scrollTop);
+    el.addEventListener('scroll', onScroll, { passive: true });
+    return () => el.removeEventListener('scroll', onScroll);
+  }, [location.key, navigationType]);
 
   return (
     // App shell: [scroll area (sticky header + page)] / [compare bar] / [mobile nav].
@@ -46,7 +63,7 @@ export function Layout() {
       // Height taken by the bottom bars, for sticky elements that size themselves to the viewport
       style={{ '--bottom-bars-height': `${(showCompareBar ? 64 : 0) + (isMobile ? 60 : 0)}px` } as React.CSSProperties}
     >
-      <div className="flex min-h-0 flex-1 flex-col overflow-y-auto">
+      <div ref={scrollRef} className="flex min-h-0 flex-1 flex-col overflow-y-auto">
         <Header favoritesCount={favCount} compareCount={compareCount} />
         <main className="flex-1 p-(--space-4) md:p-(--space-6)">
           {/* One max width for every page, so switching tabs never changes the content edge */}

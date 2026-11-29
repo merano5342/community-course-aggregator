@@ -1,5 +1,5 @@
 import { useState, useMemo } from 'react';
-import type { Course } from '@/types/course';
+import { useNavigate } from 'react-router-dom';
 import { useCourses } from '@/hooks/useCourses';
 import { useFavoritesStore } from '@/stores/useFavoritesStore';
 import { useCompareStore } from '@/stores/useCompareStore';
@@ -9,10 +9,9 @@ import { useIsMobile } from '@/hooks/useIsMobile';
 import { useToday } from '@/hooks/useToday';
 import { Input } from '@/components/core/Input';
 import { CourseCard } from '@/components/courses/CourseCard';
-import { CourseDetailModal } from '@/components/courses/CourseDetailModal';
 import { FilterSidebar } from '@/components/courses/FilterSidebar';
 import { SemesterTabs } from '@/components/courses/SemesterTabs';
-import { DEFAULT_FILTERS } from '@/components/courses/filterState';
+import { countSidebarFilters, type FilterState } from '@/components/courses/filterState';
 import { getUniqueCategories, getUniqueSchools, getUniqueSemesters, normalizeSchoolOrder, applySchoolOrder, isCourseEnded } from '@/lib/courseUtils';
 
 export function CourseListPage() {
@@ -23,7 +22,7 @@ export function CourseListPage() {
   const { schoolOrder } = useSchoolOrderStore();
   const isMobile = useIsMobile();
   const today = useToday();
-  const [selectedCourse, setSelectedCourse] = useState<Course | null>(null);
+  const navigate = useNavigate();
   const [showMobileFilter, setShowMobileFilter] = useState(false);
 
   const normalizedSchoolOrder = useMemo(() => normalizeSchoolOrder(schoolOrder), [schoolOrder]);
@@ -84,18 +83,7 @@ export function CourseListPage() {
     return compare.toggle(id);
   };
 
-  const defaultTimeSlots = [...DEFAULT_FILTERS.timeSlots].sort().join(',');
-  const activeFilterCount = [
-    filters.semesters.length > 0,
-    filters.schools.length > 0,
-    filters.days.length > 0,
-    [...filters.timeSlots].sort().join(',') !== defaultTimeSlots,
-    filters.categories.length > 0,
-    filters.statuses.length > 0,
-    filters.onlyNew,
-    !filters.hideEnded,
-    filters.search.trim() !== '',
-  ].filter(Boolean).length;
+  const sidebarFilterCount = countSidebarFilters(filters);
 
   return (
     <div style={{
@@ -133,41 +121,23 @@ export function CourseListPage() {
               }
             />
           </div>
-          {activeFilterCount > 0 && (
-            <button
-              onClick={() => resetFilters()}
-              style={{
-                display: 'flex', alignItems: 'center', gap: 5,
-                padding: '0 12px', height: 40, flexShrink: 0,
-                border: 'var(--border-medium)', borderRadius: 'var(--radius-md)',
-                background: 'var(--color-white)', cursor: 'pointer',
-                fontSize: 'var(--text-sm)', fontWeight: 'var(--weight-medium)',
-                color: 'var(--color-text-secondary)',
-              }}
-            >
-              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round">
-                <line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/>
-              </svg>
-              清除篩選
-            </button>
-          )}
           {isMobile && (
             <button
               onClick={() => setShowMobileFilter(true)}
               style={{
                 display: 'flex', alignItems: 'center', gap: 6,
                 padding: '0 14px', height: 40, flexShrink: 0,
-                border: activeFilterCount > 0 ? '1.5px solid var(--color-accent)' : 'var(--border-medium)',
-                borderRadius: 'var(--radius-md)', background: activeFilterCount > 0 ? 'var(--color-accent-subtle)' : 'var(--color-white)',
+                border: sidebarFilterCount > 0 ? '1.5px solid var(--color-accent)' : 'var(--border-medium)',
+                borderRadius: 'var(--radius-md)', background: sidebarFilterCount > 0 ? 'var(--color-accent-subtle)' : 'var(--color-white)',
                 cursor: 'pointer', fontSize: 'var(--text-sm)',
-                color: activeFilterCount > 0 ? 'var(--color-accent)' : 'var(--color-text-secondary)',
+                color: sidebarFilterCount > 0 ? 'var(--color-accent)' : 'var(--color-text-secondary)',
                 fontWeight: 'var(--weight-medium)',
               }}
             >
               <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round">
                 <line x1="4" y1="6" x2="20" y2="6"/><line x1="8" y1="12" x2="16" y2="12"/><line x1="11" y1="18" x2="13" y2="18"/>
               </svg>
-              篩選{activeFilterCount > 0 ? ` (${activeFilterCount})` : ''}
+              篩選{sidebarFilterCount > 0 ? ` (${sidebarFilterCount})` : ''}
             </button>
           )}
         </div>
@@ -181,8 +151,23 @@ export function CourseListPage() {
             />
           </div>
         )}
-        <div style={{ fontSize: 'var(--text-sm)', color: 'var(--color-text-muted)', paddingTop: 'var(--space-2)' }}>
-          {isLoading ? '載入中…' : `共找到 ${filtered.length} 門課程`}
+        <div className="flex items-center justify-between gap-3 pt-2">
+          <span className="text-sm text-(--color-text-muted)">
+            {isLoading ? '載入中…' : `共找到 ${filtered.length} 門課程`}
+          </span>
+          <label className="flex items-center gap-2 text-sm text-(--color-text-muted)">
+            排序
+            <select
+              value={filters.sortBy}
+              onChange={(e) => setFilters({ ...filters, sortBy: e.target.value as FilterState['sortBy'] })}
+              className="h-8 cursor-pointer rounded-(--radius-md) border border-black/12 bg-(--color-white) px-2 text-sm text-(--color-text-primary)"
+            >
+              <option value="date">開課日期（早→晚）</option>
+              <option value="fee-asc">費用（低→高）</option>
+              <option value="fee-desc">費用（高→低）</option>
+              <option value="school">學校</option>
+            </select>
+          </label>
         </div>
       </div>
 
@@ -249,7 +234,7 @@ export function CourseListPage() {
                   isFavorite={favorites.has(course.id)}
                   isInCompare={compare.has(course.id)}
                   isCompareFull={compare.isFull()}
-                  onViewDetail={setSelectedCourse}
+                  onViewDetail={(c) => navigate(`/courses/${c.id}`)}
                   onToggleFavorite={favorites.toggle}
                   onToggleCompare={handleToggleCompare}
                   compact={isMobile}
@@ -276,29 +261,14 @@ export function CourseListPage() {
             }}
             onClick={(e) => e.stopPropagation()}
           >
-            <div style={{
-              display: 'flex', alignItems: 'center', justifyContent: 'space-between',
-              padding: 'var(--space-4)', borderBottom: 'var(--border-subtle)',
-            }}>
-              <span style={{ fontWeight: 'var(--weight-semibold)', fontSize: 'var(--text-base)' }}>篩選</span>
-              <button
-                onClick={() => setShowMobileFilter(false)}
-                style={{ background: 'none', border: 'none', cursor: 'pointer', color: 'var(--color-text-muted)' }}
-              >
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round">
-                  <line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/>
-                </svg>
-              </button>
-            </div>
-            <div style={{ padding: 'var(--space-2) 0' }}>
-              <FilterSidebar
-                filters={filters}
-                onChange={(f) => { setFilters(f); }}
-                availableSchools={availableSchools}
-                availableCategories={availableCategories}
-                  embedded
-              />
-            </div>
+            <FilterSidebar
+              filters={filters}
+              onChange={setFilters}
+              availableSchools={availableSchools}
+              availableCategories={availableCategories}
+              embedded
+              onClose={() => setShowMobileFilter(false)}
+            />
             <div style={{ padding: 'var(--space-4)', borderTop: 'var(--border-subtle)' }}>
               <button
                 onClick={() => setShowMobileFilter(false)}
@@ -315,18 +285,6 @@ export function CourseListPage() {
         </div>
       )}
 
-      {/* Course Detail Modal */}
-      {selectedCourse && (
-        <CourseDetailModal
-          course={selectedCourse}
-          isFavorite={favorites.has(selectedCourse.id)}
-          isInCompare={compare.has(selectedCourse.id)}
-          isCompareFull={compare.isFull()}
-          onClose={() => setSelectedCourse(null)}
-          onToggleFavorite={favorites.toggle}
-          onToggleCompare={handleToggleCompare}
-        />
-      )}
     </div>
   );
 }

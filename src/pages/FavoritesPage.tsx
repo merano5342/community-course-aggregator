@@ -1,11 +1,10 @@
 import { useState, useEffect, useMemo } from 'react';
-import { Link } from 'react-router-dom';
+import { Link, useNavigate } from 'react-router-dom';
 import type { Course } from '@/types/course';
 import { useFavoritesStore } from '@/stores/useFavoritesStore';
 import { useCompareStore } from '@/stores/useCompareStore';
 import { useSchoolOrderStore } from '@/stores/useSchoolOrderStore';
 import { useCourses } from '@/hooks/useCourses';
-import { CourseDetailModal } from '@/components/courses/CourseDetailModal';
 import { Badge } from '@/components/core/Badge';
 import {
   getSchoolInfo, STATUS_INFO, detectConflicts, formatFee, formatDaySlot, DISCOUNT_MAP,
@@ -18,7 +17,7 @@ export function FavoritesPage() {
   const compare = useCompareStore();
   const { schoolOrder, setOrder, reset: resetOrder } = useSchoolOrderStore();
   const { courses: allCourses, isRealData } = useCourses();
-  const [selectedCourse, setSelectedCourse] = useState<Course | null>(null);
+  const navigate = useNavigate();
   const [showSchoolOrder, setShowSchoolOrder] = useState(false);
 
   // Remove stale favorite IDs (e.g. from mock data) once real course data is available.
@@ -299,7 +298,7 @@ export function FavoritesPage() {
                   {/* Info */}
                   <div
                     style={{ flex: 1, cursor: 'pointer', minWidth: 0 }}
-                    onClick={() => setSelectedCourse(course)}
+                    onClick={() => navigate(`/courses/${course.id}`)}
                   >
                     <div style={{ display: 'flex', alignItems: 'center', gap: 8, flexWrap: 'wrap', marginBottom: 4 }}>
                       <span style={{
@@ -370,17 +369,6 @@ export function FavoritesPage() {
         </>
       )}
 
-      {selectedCourse && (
-        <CourseDetailModal
-          course={selectedCourse}
-          isFavorite={favorites.has(selectedCourse.id)}
-          isInCompare={compare.has(selectedCourse.id)}
-          isCompareFull={compare.isFull()}
-          onClose={() => setSelectedCourse(null)}
-          onToggleFavorite={favorites.toggle}
-          onToggleCompare={(id) => compare.toggle(id)}
-        />
-      )}
     </PageContainer>
   );
 }
