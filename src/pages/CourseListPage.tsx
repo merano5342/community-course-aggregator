@@ -1,29 +1,28 @@
 import { useState, useMemo } from 'react';
-import { useNavigate } from 'react-router-dom';
 import { useCourses } from '@/hooks/useCourses';
-import { useFavoritesStore } from '@/stores/useFavoritesStore';
-import { useCompareStore } from '@/stores/useCompareStore';
 import { useFilterStore } from '@/stores/useFilterStore';
 import { useSchoolOrderStore } from '@/stores/useSchoolOrderStore';
 import { useIsMobile } from '@/hooks/useIsMobile';
 import { useToday } from '@/hooks/useToday';
 import { Input } from '@/components/core/Input';
-import { CourseCard } from '@/components/courses/CourseCard';
+import { CourseResults } from '@/components/courses/CourseResults';
 import { FilterSidebar } from '@/components/courses/FilterSidebar';
 import { SemesterTabs } from '@/components/courses/SemesterTabs';
+import { SchoolOrderDialog } from '@/components/courses/SchoolOrderDialog';
 import { countSidebarFilters, type FilterState } from '@/components/courses/filterState';
+import { cn } from '@/lib/utils';
 import { getUniqueCategories, getUniqueSchools, getUniqueSemesters, normalizeSchoolOrder, applySchoolOrder, isCourseEnded } from '@/lib/courseUtils';
 
 export function CourseListPage() {
   const { courses, isLoading } = useCourses();
-  const favorites = useFavoritesStore();
-  const compare = useCompareStore();
-  const { filters, setFilters, reset: resetFilters } = useFilterStore();
+  const { filters, setFilters, reset: resetFilters, view, setView } = useFilterStore();
   const { schoolOrder } = useSchoolOrderStore();
   const isMobile = useIsMobile();
   const today = useToday();
-  const navigate = useNavigate();
   const [showMobileFilter, setShowMobileFilter] = useState(false);
+  const [showSchoolOrder, setShowSchoolOrder] = useState(false);
+  // The mobile drawer sits above the dialog's layer, so close it first
+  const openSchoolOrder = () => { setShowMobileFilter(false); setShowSchoolOrder(true); };
 
   const normalizedSchoolOrder = useMemo(() => normalizeSchoolOrder(schoolOrder), [schoolOrder]);
   const availableSchools = useMemo(
@@ -79,11 +78,9 @@ export function CourseListPage() {
     }
   }, [filteredExceptSemester, filters.semesters, filters.sortBy, normalizedSchoolOrder]);
 
-  const handleToggleCompare = (id: string) => {
-    return compare.toggle(id);
-  };
-
   const sidebarFilterCount = countSidebarFilters(filters);
+  // Changing any filter or the sort restarts the batched rendering from the top
+  const filterKey = JSON.stringify(filters);
 
   return (
     <div style={{
@@ -155,19 +152,47 @@ export function CourseListPage() {
           <span className="text-sm text-(--color-text-muted)">
             {isLoading ? '載入中…' : `共找到 ${filtered.length} 門課程`}
           </span>
-          <label className="flex items-center gap-2 text-sm text-(--color-text-muted)">
-            排序
-            <select
-              value={filters.sortBy}
-              onChange={(e) => setFilters({ ...filters, sortBy: e.target.value as FilterState['sortBy'] })}
-              className="h-8 cursor-pointer rounded-(--radius-md) border border-black/12 bg-(--color-white) px-2 text-sm text-(--color-text-primary)"
-            >
-              <option value="date">開課日期（早→晚）</option>
-              <option value="fee-asc">費用（低→高）</option>
-              <option value="fee-desc">費用（高→低）</option>
-              <option value="school">學校</option>
-            </select>
-          </label>
+          <div className="flex items-center gap-3">
+            {!isMobile && (
+              <div className="flex rounded-(--radius-md) bg-(--color-surface-card) p-0.5" role="group" aria-label="檢視方式">
+                {([
+                  ['grid', '卡片', 'M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z'],
+                  ['list', '清單', 'M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01'],
+                ] as const).map(([v, label, d]) => (
+                  <button
+                    key={v}
+                    type="button"
+                    aria-pressed={view === v}
+                    onClick={() => setView(v)}
+                    className={cn(
+                      'flex h-7 cursor-pointer items-center gap-1 rounded-(--radius-sm) border-0 px-2.5 text-(length:--text-sm)',
+                      view === v
+                        ? 'bg-(--color-white) font-semibold text-(--color-text-primary)'
+                        : 'bg-transparent text-(--color-text-secondary) hover:text-(--color-text-primary)',
+                    )}
+                  >
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden>
+                      <path d={d} />
+                    </svg>
+                    {label}
+                  </button>
+                ))}
+              </div>
+            )}
+            <label className="flex items-center gap-2 text-sm text-(--color-text-muted)">
+              排序
+              <select
+                value={filters.sortBy}
+                onChange={(e) => setFilters({ ...filters, sortBy: e.target.value as FilterState['sortBy'] })}
+                className="h-8 cursor-pointer rounded-(--radius-md) border border-black/12 bg-(--color-white) px-2 text-sm text-(--color-text-primary)"
+              >
+                <option value="date">開課日期（早→晚）</option>
+                <option value="fee-asc">費用（低→高）</option>
+                <option value="fee-desc">費用（高→低）</option>
+                <option value="school">學校</option>
+              </select>
+            </label>
+          </div>
         </div>
       </div>
 
@@ -188,6 +213,7 @@ export function CourseListPage() {
               onChange={setFilters}
               availableSchools={availableSchools}
               availableCategories={availableCategories}
+              onEditSchoolOrder={openSchoolOrder}
             />
           </div>
         )}
@@ -222,26 +248,13 @@ export function CourseListPage() {
               </button>
             </div>
           ) : (
-            <div style={{
-              display: 'grid',
-              gridTemplateColumns: isMobile ? '1fr' : 'repeat(auto-fill, minmax(260px, 1fr))',
-              gap: isMobile ? 6 : 'var(--card-gap)',
-            }}>
-              {filtered.map((course, i) => (
-                <CourseCard
-                  key={course.id}
-                  course={course}
-                  isFavorite={favorites.has(course.id)}
-                  isInCompare={compare.has(course.id)}
-                  isCompareFull={compare.isFull()}
-                  onViewDetail={(c) => navigate(`/courses/${c.id}`)}
-                  onToggleFavorite={favorites.toggle}
-                  onToggleCompare={handleToggleCompare}
-                  compact={isMobile}
-                  index={i}
-                />
-              ))}
-            </div>
+            <CourseResults
+              key={filterKey}
+              filterKey={filterKey}
+              courses={filtered}
+              view={view}
+              isMobile={isMobile}
+            />
           )}
         </div>
       </div>
@@ -266,6 +279,7 @@ export function CourseListPage() {
               onChange={setFilters}
               availableSchools={availableSchools}
               availableCategories={availableCategories}
+              onEditSchoolOrder={openSchoolOrder}
               embedded
               onClose={() => setShowMobileFilter(false)}
             />
@@ -285,6 +299,7 @@ export function CourseListPage() {
         </div>
       )}
 
+      <SchoolOrderDialog open={showSchoolOrder} onOpenChange={setShowSchoolOrder} schools={availableSchools} />
     </div>
   );
 }

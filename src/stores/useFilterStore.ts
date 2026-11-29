@@ -2,9 +2,14 @@ import { create } from 'zustand';
 import { persist } from 'zustand/middleware';
 import { DEFAULT_FILTERS, type FilterState } from '@/components/courses/filterState';
 
+export type CourseView = 'grid' | 'list';
+
 interface FilterStore {
   filters: FilterState;
+  /** Card grid or compact list on desktop (phones always use the compact list). */
+  view: CourseView;
   setFilters: (f: FilterState) => void;
+  setView: (v: CourseView) => void;
   reset: () => void;
 }
 
@@ -12,7 +17,9 @@ export const useFilterStore = create<FilterStore>()(
   persist(
     (set) => ({
       filters: DEFAULT_FILTERS,
+      view: 'grid',
       setFilters: (filters) => set({ filters }),
+      setView: (view) => set({ view }),
       reset: () => set({ filters: DEFAULT_FILTERS }),
     }),
     {

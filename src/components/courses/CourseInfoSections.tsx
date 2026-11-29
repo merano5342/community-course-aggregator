@@ -1,11 +1,12 @@
 import type { CourseInfoSection } from '@/types/course';
 import { cn } from '@/lib/utils';
+import { reflow } from '@/lib/text';
 
 const URL_RE = /(https?:\/\/[^\s]+)/g;
 
-/** Text with line breaks kept and bare URLs turned into links. */
+/** Text with real line breaks kept (hard wraps joined) and bare URLs turned into links. */
 export function RichText({ value }: { value: string }) {
-  const parts = value.split(URL_RE);
+  const parts = reflow(value).split(URL_RE);
   return (
     <>
       {parts.map((part, i) =>

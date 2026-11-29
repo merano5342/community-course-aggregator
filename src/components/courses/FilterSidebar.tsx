@@ -21,6 +21,8 @@ interface FilterSidebarProps {
   /** Inside the mobile drawer: full width, no card frame, and a close button in the header. */
   embedded?: boolean;
   onClose?: () => void;
+  /** Opens the school preference-order dialog. */
+  onEditSchoolOrder?: () => void;
 }
 
 /** Pill toggle. `activeClassName` / `activeStyle` let school chips use their own colours. */
@@ -80,12 +82,14 @@ function Check({ checked, onClick, children }: { checked: boolean; onClick: () =
  * The title row shows how many are picked plus a per-section 清除, right next to the options.
  */
 function Section({
-  title, picked, onClear, children,
+  title, picked, onClear, children, action,
 }: {
   title: string;
   picked: number;
   onClear: () => void;
   children: React.ReactNode;
+  /** Extra link shown at the right of the title row. */
+  action?: React.ReactNode;
 }) {
   return (
     <section className="flex flex-col gap-2 border-t border-black/6 pt-4 first:border-t-0 first:pt-0">
@@ -94,15 +98,18 @@ function Section({
           {title}
           {picked > 0 && <span className="ml-1.5 font-normal text-(--color-accent)">已選 {picked}</span>}
         </h3>
-        {picked > 0 && (
-          <button
-            type="button"
-            onClick={onClear}
-            className="cursor-pointer border-0 bg-transparent p-0 text-(length:--text-xs) text-(--color-text-muted) hover:text-(--color-text-primary)"
-          >
-            清除
-          </button>
-        )}
+        <div className="flex items-center gap-3">
+          {picked > 0 && (
+            <button
+              type="button"
+              onClick={onClear}
+              className="cursor-pointer border-0 bg-transparent p-0 text-(length:--text-xs) text-(--color-text-muted) hover:text-(--color-text-primary)"
+            >
+              清除
+            </button>
+          )}
+          {action}
+        </div>
       </div>
       {children}
     </section>
@@ -119,7 +126,7 @@ const ALL_TIME_SLOTS: TimeSlot[] = ['morning', 'afternoon', 'evening'];
 const WEEK_ORDER = [1, 2, 3, 4, 5, 6, 0];
 
 export function FilterSidebar({
-  filters: f, onChange, availableSchools, availableCategories, embedded, onClose,
+  filters: f, onChange, availableSchools, availableCategories, embedded, onClose, onEditSchoolOrder,
 }: FilterSidebarProps) {
   const set = (partial: Partial<FilterState>) => onChange({ ...f, ...partial });
   const activeCount = countSidebarFilters(f);
@@ -172,7 +179,23 @@ export function FilterSidebar({
 
       <div className="flex flex-col gap-4 p-4">
         {availableSchools.length > 0 && (
-          <Section title="學校" picked={f.schools.length} onClear={() => set({ schools: [] })}>
+          <Section
+            title="學校"
+            picked={f.schools.length}
+            onClear={() => set({ schools: [] })}
+            action={onEditSchoolOrder && (
+              <button
+                type="button"
+                onClick={onEditSchoolOrder}
+                className="inline-flex cursor-pointer items-center gap-1 border-0 bg-transparent p-0 text-(length:--text-xs) font-medium text-(--color-accent) hover:underline"
+              >
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden>
+                  <path d="M7 4v16M3 8l4-4 4 4M17 20V4M13 16l4 4 4-4" />
+                </svg>
+                調整順序
+              </button>
+            )}
+          >
             <div className="flex flex-wrap gap-1">
               <Chip active={f.schools.length === 0} onClick={() => set({ schools: [] })}>全部</Chip>
               {availableSchools.map((school) => {

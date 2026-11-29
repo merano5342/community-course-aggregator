@@ -78,7 +78,8 @@ function normalizeScrapedCourse(raw: RawCourse, school: string): Course {
     category: raw.category?.replace(/\s*[（(]\d+[)）]\s*$/, '') || UNCATEGORIZED,
     dayOfWeek,
     timeSlot,
-    startDate: raw.startDate ?? '',
+    // some schools publish '0000-00-00' for 未定; treat it like no date so it sorts last
+    startDate: raw.startDate && !raw.startDate.startsWith('0000') ? raw.startDate : '',
     location,
     fee: raw.fee ?? 0,
     status: (raw.status ?? 'open') as Course['status'],

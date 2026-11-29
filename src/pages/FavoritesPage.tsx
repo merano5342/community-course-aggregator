@@ -1,4 +1,4 @@
-import { useState, useEffect, useMemo } from 'react';
+import { useEffect, useMemo } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import type { Course } from '@/types/course';
 import { useFavoritesStore } from '@/stores/useFavoritesStore';
@@ -8,17 +8,16 @@ import { useCourses } from '@/hooks/useCourses';
 import { Badge } from '@/components/core/Badge';
 import {
   getSchoolInfo, STATUS_INFO, detectConflicts, formatFee, formatDaySlot, DISCOUNT_MAP,
-  DAY_LABELS, TIME_SLOT_LABELS, SCHOOL_INFO, normalizeSchoolOrder,
+  DAY_LABELS, TIME_SLOT_LABELS, normalizeSchoolOrder,
 } from '@/lib/courseUtils';
 import { PageContainer } from '@/components/layout/PageContainer';
 
 export function FavoritesPage() {
   const favorites = useFavoritesStore();
   const compare = useCompareStore();
-  const { schoolOrder, setOrder, reset: resetOrder } = useSchoolOrderStore();
+  const { schoolOrder } = useSchoolOrderStore();
   const { courses: allCourses, isRealData } = useCourses();
   const navigate = useNavigate();
-  const [showSchoolOrder, setShowSchoolOrder] = useState(false);
 
   // Remove stale favorite IDs (e.g. from mock data) once real course data is available.
   const { ids: favoriteIds, remove: removeFavorite } = favorites;
@@ -52,17 +51,7 @@ export function FavoritesPage() {
     }
   }
 
-  const defaultOrder = Object.keys(SCHOOL_INFO);
-  const isDefaultOrder = normalizedOrder.join(',') === defaultOrder.join(',');
 
-  function moveSchool(key: string, dir: -1 | 1) {
-    const idx = normalizedOrder.indexOf(key);
-    const next = [...normalizedOrder];
-    const target = idx + dir;
-    if (target < 0 || target >= next.length) return;
-    [next[idx], next[target]] = [next[target], next[idx]];
-    setOrder(next);
-  }
 
   return (
     <PageContainer>
@@ -102,121 +91,6 @@ export function FavoritesPage() {
             </button>
           )}
         </div>
-      </div>
-
-      {/* School order panel */}
-      <div style={{
-        background: 'var(--color-white)',
-        borderRadius: 'var(--radius-lg)',
-        border: 'var(--border-subtle)',
-        overflow: 'hidden',
-      }}>
-        <button
-          onClick={() => setShowSchoolOrder((v) => !v)}
-          style={{
-            width: '100%', padding: '12px var(--space-4)',
-            display: 'flex', alignItems: 'center', justifyContent: 'space-between',
-            background: 'none', border: 'none', cursor: 'pointer',
-          }}
-        >
-          <span style={{ display: 'flex', alignItems: 'center', gap: 8, fontSize: 'var(--text-sm)', fontWeight: 'var(--weight-semibold)' }}>
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round">
-              <circle cx="12" cy="12" r="3"/>
-              <path d="M19.07 4.93a10 10 0 0 1 0 14.14M4.93 4.93a10 10 0 0 0 0 14.14"/>
-              <path d="M12 2v2M12 20v2M2 12h2M20 12h2"/>
-            </svg>
-            學校排序偏好
-          </span>
-          <div style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
-            {!isDefaultOrder && (
-              <span
-                role="button"
-                onClick={(e) => { e.stopPropagation(); resetOrder(); }}
-                style={{
-                  fontSize: 'var(--text-xs)', color: 'var(--color-text-muted)',
-                  textDecoration: 'underline', cursor: 'pointer',
-                }}
-              >
-                重置
-              </span>
-            )}
-            <svg
-              width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round"
-              style={{ transform: showSchoolOrder ? 'rotate(180deg)' : 'none', transition: 'transform 120ms' }}
-            >
-              <polyline points="6 9 12 15 18 9"/>
-            </svg>
-          </div>
-        </button>
-
-        {showSchoolOrder && (
-          <div style={{
-            borderTop: 'var(--border-subtle)',
-            padding: 'var(--space-3) var(--space-4)',
-            display: 'flex', flexDirection: 'column', gap: 4,
-          }}>
-            <p style={{ margin: '0 0 8px', fontSize: 'var(--text-xs)', color: 'var(--color-text-muted)' }}>
-              拖拉順序影響課程列表的學校篩選排列，以及此頁面的課程分組順序。
-            </p>
-            {normalizedOrder.map((key, idx) => {
-              const info = getSchoolInfo(key);
-              return (
-                <div
-                  key={key}
-                  style={{
-                    display: 'flex', alignItems: 'center', justifyContent: 'space-between',
-                    padding: '6px 10px', borderRadius: 'var(--radius-md)',
-                    background: 'var(--color-surface-card)',
-                  }}
-                >
-                  <div style={{ display: 'flex', alignItems: 'center', gap: 10 }}>
-                    <span style={{
-                      display: 'inline-flex', alignItems: 'center',
-                      padding: '2px 8px', borderRadius: 'var(--radius-pill)',
-                      fontSize: 12, fontWeight: 'var(--weight-semibold)',
-                      background: info.bg, color: info.color,
-                    }}>
-                      {info.short}
-                    </span>
-                    <span style={{ fontSize: 'var(--text-sm)', color: 'var(--color-text-secondary)' }}>
-                      {info.name}
-                    </span>
-                  </div>
-                  <div style={{ display: 'flex', gap: 2, flexShrink: 0 }}>
-                    <button
-                      disabled={idx === 0}
-                      onClick={() => moveSchool(key, -1)}
-                      style={{
-                        width: 28, height: 28, display: 'flex', alignItems: 'center', justifyContent: 'center',
-                        border: 'none', borderRadius: 'var(--radius-sm)',
-                        background: 'transparent', cursor: idx === 0 ? 'not-allowed' : 'pointer',
-                        color: 'var(--color-text-muted)', opacity: idx === 0 ? 0.3 : 1,
-                      }}
-                    >
-                      <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round">
-                        <polyline points="18 15 12 9 6 15"/>
-                      </svg>
-                    </button>
-                    <button
-                      disabled={idx === normalizedOrder.length - 1}
-                      onClick={() => moveSchool(key, 1)}
-                      style={{
-                        width: 28, height: 28, display: 'flex', alignItems: 'center', justifyContent: 'center',
-                        border: 'none', borderRadius: 'var(--radius-sm)',
-                        background: 'transparent', cursor: idx === normalizedOrder.length - 1 ? 'not-allowed' : 'pointer',
-                        color: 'var(--color-text-muted)', opacity: idx === normalizedOrder.length - 1 ? 0.3 : 1,
-                      }}
-                    >
-                      <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round">
-                        <polyline points="6 9 12 15 18 9"/>
-                      </svg>
-                    </button>
-                  </div>
-                </div>
-              );
-            })}
-          </div>
-        )}
       </div>
 
       {/* Empty state */}
